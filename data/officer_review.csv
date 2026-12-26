@@ -1,0 +1,1766 @@
+review_id,visit_id,decision,basis,original_category,category,rank_changed
+O0001,,excluded,outside national command,army_chief,other_senior_officer,0
+O0002,,excluded,outside national command,chief_of_defence,other_senior_officer,0
+O0003,M-BRA-FS-JPN-20260901,retained,recorded rank,other_four_star,other_four_star,0
+O0004,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0005,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0006,M-CHN-FS-ARG-200509,retained,rank or title verified,other_four_star,other_four_star,1
+O0007,M-CHN-FS-ARG-200612,retained,rank or title verified,other_four_star,other_four_star,1
+O0008,M-CHN-FS-ARG-201408,retained,rank or title verified,other_four_star,other_four_star,1
+O0009,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0010,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0011,M-CHN-FS-AUS-201310,retained,rank or title verified,other_four_star,other_four_star,1
+O0012,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0013,M-CHN-FS-AUT-200606,retained,recorded rank,other_four_star,other_four_star,0
+O0014,M-CHN-FS-AUT-200905,retained,rank or title verified,other_four_star,other_four_star,1
+O0015,M-CHN-FS-BGD-200708,retained,rank or title verified,other_four_star,other_four_star,1
+O0016,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0017,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0018,M-CHN-FS-BGR-20071122,retained,rank or title verified,other_four_star,other_four_star,1
+O0019,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0020,M-CHN-FS-BLR-200309,retained,recorded rank,other_four_star,other_four_star,0
+O0021,M-CHN-FS-BLR-20050509,retained,recorded rank,other_four_star,other_four_star,0
+O0022,M-CHN-FS-BLR-200905,retained,rank or title verified,other_four_star,other_four_star,1
+O0023,M-CHN-FS-BLR-201007,retained,rank or title verified,other_four_star,other_four_star,1
+O0024,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0025,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0026,M-CHN-FS-BRA-201408,retained,rank or title verified,other_four_star,other_four_star,1
+O0027,M-CHN-FS-BRN-200708,retained,rank or title verified,other_four_star,other_four_star,1
+O0028,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0029,M-CHN-FS-CHE-201309,retained,rank or title verified,other_four_star,other_four_star,1
+O0030,M-CHN-FS-CHE-201407,retained,rank or title verified,other_four_star,other_four_star,1
+O0031,M-CHN-FS-CHL-200612,retained,rank or title verified,other_four_star,other_four_star,1
+O0032,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0033,M-CHN-FS-CHL-201008,retained,rank or title verified,other_four_star,other_four_star,1
+O0034,M-CHN-FS-CHL-201008,retained,rank or title verified,other_four_star,other_four_star,1
+O0035,M-CHN-FS-CHL-201111,retained,rank or title verified,other_four_star,other_four_star,1
+O0036,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0037,M-CHN-FS-CUB-20040411,retained,recorded rank,other_four_star,other_four_star,0
+O0038,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0039,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0040,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0041,M-CHN-FS-CUB-201905,retained,rank or title verified,other_four_star,other_four_star,1
+O0042,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0043,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0044,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0045,M-CHN-FS-DZA-200511,retained,rank or title verified,other_four_star,other_four_star,1
+O0046,M-CHN-FS-EGY-200311,retained,recorded rank,other_four_star,other_four_star,0
+O0047,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0048,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0049,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0050,M-CHN-FS-ESP-200311,retained,recorded rank,other_four_star,other_four_star,0
+O0051,M-CHN-FS-ESP-201309,retained,rank or title verified,other_four_star,other_four_star,1
+O0052,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0053,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0054,M-CHN-FS-FIN-200609,retained,rank or title verified,other_four_star,other_four_star,1
+O0055,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0056,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0057,M-CHN-FS-FRA-200206,retained,recorded rank,other_four_star,other_four_star,0
+O0058,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0059,M-CHN-FS-GBR-200311,retained,recorded rank,other_four_star,other_four_star,0
+O0060,M-CHN-FS-GBR-200505,retained,recorded rank,other_four_star,other_four_star,0
+O0061,M-CHN-FS-GRC-200609,retained,rank or title verified,other_four_star,other_four_star,1
+O0062,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0063,M-CHN-FS-HUN-200309,retained,recorded rank,other_four_star,other_four_star,0
+O0064,M-CHN-FS-HUN-200908,retained,rank or title verified,other_four_star,other_four_star,1
+O0065,M-CHN-FS-HUN-201007,retained,rank or title verified,other_four_star,other_four_star,1
+O0066,M-CHN-FS-HUN-20170523,retained,rank or title verified,other_four_star,other_four_star,1
+O0067,M-CHN-FS-IDN-200708,retained,rank or title verified,other_four_star,other_four_star,1
+O0068,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0069,M-CHN-FS-IDN-201206,retained,rank or title verified,other_four_star,other_four_star,1
+O0070,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0071,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0072,M-CHN-FS-ITA-200206,retained,recorded rank,other_four_star,other_four_star,0
+O0073,M-CHN-FS-ITA-200505,retained,recorded rank,other_four_star,other_four_star,0
+O0074,M-CHN-FS-ITA-200705,retained,rank or title verified,other_four_star,other_four_star,1
+O0075,M-CHN-FS-ITA-201005,retained,rank or title verified,other_four_star,other_four_star,1
+O0076,M-CHN-FS-ITA-201307,retained,rank or title verified,other_four_star,other_four_star,1
+O0077,M-CHN-FS-ITA-201605,retained,rank or title verified,other_four_star,other_four_star,1
+O0078,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0079,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0080,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0081,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0082,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0083,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0084,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0085,M-CHN-FS-LAO-200711,retained,rank or title verified,other_four_star,other_four_star,1
+O0086,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0087,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0088,M-CHN-FS-LAO-201901,retained,rank or title verified,other_four_star,other_four_star,1
+O0089,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0090,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0091,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0092,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0093,M-CHN-FS-MEX-200309,retained,recorded rank,other_four_star,other_four_star,0
+O0094,M-CHN-FS-MEX-20040411,retained,recorded rank,other_four_star,other_four_star,0
+O0095,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0096,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0097,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0098,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O0099,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0100,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0101,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0102,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0103,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0104,M-CHN-FS-NZL-201009,retained,rank or title verified,other_four_star,other_four_star,1
+O0105,M-CHN-FS-NZL-201310,retained,rank or title verified,other_four_star,other_four_star,1
+O0106,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0107,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0108,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0109,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0110,M-CHN-FS-POL-200908,retained,rank or title verified,other_four_star,other_four_star,1
+O0111,M-CHN-FS-PRK-200308,retained,recorded rank,other_four_star,other_four_star,0
+O0112,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0113,M-CHN-FS-PRK-20111115,retained,rank or title verified,other_four_star,other_four_star,1
+O0114,M-CHN-FS-PRK-201910,retained,rank or title verified,other_four_star,other_four_star,1
+O0115,M-CHN-FS-PRT-200311,retained,recorded rank,other_four_star,other_four_star,0
+O0116,M-CHN-FS-PRT-201407,retained,rank or title verified,other_four_star,other_four_star,1
+O0117,M-CHN-FS-ROU-200908,retained,rank or title verified,other_four_star,other_four_star,1
+O0118,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0119,M-CHN-FS-RUS-200905,retained,rank or title verified,other_four_star,other_four_star,1
+O0120,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0121,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0122,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0123,M-CHN-FS-RUS-20131029,retained,rank or title verified,other_four_star,other_four_star,1
+O0124,M-CHN-FS-RUS-201406,retained,rank or title verified,other_four_star,other_four_star,1
+O0125,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0126,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0127,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0128,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0129,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0130,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0131,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0132,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0133,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0134,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0135,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0136,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0137,M-CHN-FS-SWE-20071122,retained,rank or title verified,other_four_star,other_four_star,1
+O0138,M-CHN-FS-SWE-201011,retained,rank or title verified,other_four_star,other_four_star,1
+O0139,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0140,M-CHN-FS-THA-201206,retained,rank or title verified,other_four_star,other_four_star,1
+O0141,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0142,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0143,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0144,M-CHN-FS-TUN-200511,retained,rank or title verified,other_four_star,other_four_star,1
+O0145,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0146,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0147,M-CHN-FS-TZA-200311,retained,recorded rank,other_four_star,other_four_star,0
+O0148,M-CHN-FS-TZA-20081018,retained,rank or title verified,other_four_star,other_four_star,1
+O0149,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0150,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0151,M-CHN-FS-UGA-20081018,retained,rank or title verified,other_four_star,other_four_star,1
+O0152,M-CHN-FS-UKR-200907,retained,rank or title verified,other_four_star,other_four_star,1
+O0153,M-CHN-FS-USA-200305,retained,recorded rank,other_four_star,other_four_star,0
+O0154,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0155,M-CHN-FS-USA-200712,retained,rank or title verified,other_four_star,other_four_star,1
+O0156,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0157,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0158,M-CHN-FS-VEN-200509,retained,rank or title verified,other_four_star,other_four_star,1
+O0159,M-CHN-FS-VNM-200711,retained,rank or title verified,other_four_star,other_four_star,1
+O0160,M-CHN-FS-VNM-201005,retained,rank or title verified,other_four_star,other_four_star,1
+O0161,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0162,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0163,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0164,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0165,M-CHN-FS-ZAF-200206,retained,recorded rank,other_four_star,other_four_star,0
+O0166,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0167,M-CHN-FS-ZAF-200606,retained,recorded rank,other_four_star,other_four_star,0
+O0168,M-EU-FS-AUT-20060203,retained,recorded rank,other_four_star,other_four_star,0
+O0169,M-EU-FS-AUT-20181010,retained,rank or title verified,other_four_star,other_four_star,1
+O0170,M-EU-FS-AUT-20211110,retained,recorded rank,other_four_star,other_four_star,0
+O0171,M-EU-FS-BGR-20111208,retained,rank or title verified,other_four_star,other_four_star,1
+O0172,M-EU-FS-BGR-20130325,retained,rank or title verified,other_four_star,other_four_star,1
+O0173,M-EU-FS-BGR-20180124,retained,rank or title verified,other_four_star,other_four_star,1
+O0174,M-EU-FS-BGR-20210421,retained,recorded rank,other_four_star,other_four_star,0
+O0175,M-EU-FS-BIH-20181004,retained,recorded rank,other_four_star,other_four_star,0
+O0176,M-EU-FS-BIH-20211028,retained,recorded rank,other_four_star,other_four_star,0
+O0177,M-EU-FS-BIH-20260429,retained,recorded rank,other_four_star,other_four_star,0
+O0178,M-EU-FS-CAF-20140718,retained,recorded rank,other_four_star,other_four_star,0
+O0179,M-EU-FS-ESP-20210204,retained,recorded rank,other_four_star,other_four_star,0
+O0180,M-EU-FS-ESP-202303,retained,recorded rank,other_four_star,other_four_star,0
+O0181,M-EU-FS-ESP-20231017,retained,recorded rank,other_four_star,other_four_star,0
+O0182,M-EU-FS-ESP-202606,retained,recorded rank,other_four_star,other_four_star,0
+O0183,M-EU-FS-HUN-202404,retained,recorded rank,other_four_star,other_four_star,0
+O0184,M-EU-FS-ITA-2022,retained,recorded rank,other_four_star,other_four_star,0
+O0185,M-EU-FS-ITA-20250913,retained,recorded rank,other_four_star,other_four_star,0
+O0186,M-EU-FS-KOR-20210407,retained,recorded rank,other_four_star,other_four_star,0
+O0187,M-EU-FS-LTU-20211124,retained,recorded rank,other_four_star,other_four_star,0
+O0188,M-EU-FS-LTU-20221209,retained,recorded rank,other_four_star,other_four_star,0
+O0189,M-EU-FS-LVA-20110203,retained,rank or title verified,other_four_star,other_four_star,1
+O0190,M-EU-FS-LVA-20150504,retained,recorded rank,other_four_star,other_four_star,0
+O0191,M-EU-FS-LVA-20171211,retained,rank or title verified,other_four_star,other_four_star,1
+O0192,M-EU-FS-LVA-20241128,retained,recorded rank,other_four_star,other_four_star,0
+O0193,M-EU-FS-LVA-20260507,retained,recorded rank,other_four_star,other_four_star,0
+O0194,M-EU-FS-MLI-201811,retained,recorded rank,other_four_star,other_four_star,0
+O0195,M-EU-FS-MLT-20240904,retained,recorded rank,other_four_star,other_four_star,0
+O0196,M-EU-FS-PRT-20210524,retained,recorded rank,other_four_star,other_four_star,0
+O0197,M-EU-FS-ROU-20080213,retained,rank or title verified,other_four_star,other_four_star,1
+O0198,M-EU-FS-ROU-20100708,retained,rank or title verified,other_four_star,other_four_star,1
+O0199,M-EU-FS-ROU-20140320,retained,recorded rank,other_four_star,other_four_star,0
+O0200,M-EU-FS-ROU-20170302,retained,rank or title verified,other_four_star,other_four_star,1
+O0201,M-EU-FS-ROU-20240321,retained,recorded rank,other_four_star,other_four_star,0
+O0202,M-EU-FS-ROU-20261022,retained,recorded rank,other_four_star,other_four_star,0
+O0203,M-EU-FS-SRB-20110614,retained,rank or title verified,other_four_star,other_four_star,1
+O0204,M-EU-FS-SVN-202109,retained,recorded rank,other_four_star,other_four_star,0
+O0205,M-EU-FS-UKR-20190620,retained,recorded rank,other_four_star,other_four_star,0
+O0206,M-EU-FS-UKR-202507,retained,recorded rank,other_four_star,other_four_star,0
+O0207,M-EU-FS-USA-201907,retained,recorded rank,other_four_star,other_four_star,0
+O0208,M-EU-FS-XKX-20260428,retained,recorded rank,other_four_star,other_four_star,0
+O0209,M-FRA-FS-ROU-20040504,retained,rank or title verified,other_four_star,other_four_star,1
+O0210,M-GBR-CD-EST-20131015,retained,title verified,chief_of_defence,chief_of_defence,0
+O0211,M-GBR-FS-AFG-201008,retained,recorded rank,other_four_star,other_four_star,0
+O0212,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0213,M-GBR-FS-ARG-20220213,retained,rank or title verified,other_four_star,other_four_star,1
+O0214,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0215,M-GBR-FS-BEL-20100201,retained,recorded rank,other_four_star,other_four_star,0
+O0216,M-GBR-FS-BEL-20100425,retained,rank or title verified,other_four_star,other_four_star,1
+O0217,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0218,M-GBR-FS-BEL-20230626,retained,rank or title verified,other_four_star,other_four_star,1
+O0219,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0220,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0221,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0222,M-GBR-FS-BHR-20151004,retained,rank or title verified,other_four_star,other_four_star,1
+O0223,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0224,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0225,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0226,M-GBR-FS-CAN-20100509,retained,rank or title verified,other_four_star,other_four_star,1
+O0227,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0228,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0229,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0230,M-GBR-FS-CHE-20170128,retained,rank or title verified,other_four_star,other_four_star,1
+O0231,M-GBR-FS-CHL-20100118,retained,recorded rank,other_four_star,other_four_star,0
+O0232,M-GBR-FS-CHN-20170618,retained,rank or title verified,other_four_star,other_four_star,1
+O0233,M-GBR-FS-CYP-20130620,retained,rank or title verified,other_four_star,other_four_star,1
+O0234,M-GBR-FS-CYP-20170718,retained,rank or title verified,other_four_star,other_four_star,1
+O0235,M-GBR-FS-CYP-20201014,retained,rank or title verified,other_four_star,other_four_star,1
+O0236,M-GBR-FS-CYP-20211031,retained,rank or title verified,other_four_star,other_four_star,1
+O0237,M-GBR-FS-CYP-20220529,retained,rank or title verified,other_four_star,other_four_star,1
+O0238,M-GBR-FS-CYP-20240522,retained,rank or title verified,other_four_star,other_four_star,1
+O0239,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0240,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0241,M-GBR-FS-DEU-20100302,retained,recorded rank,other_four_star,other_four_star,0
+O0242,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0243,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0244,M-GBR-FS-DEU-20100618,retained,rank or title verified,other_four_star,other_four_star,1
+O0245,M-GBR-FS-DEU-20130828,retained,rank or title verified,other_four_star,other_four_star,1
+O0246,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0247,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0248,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0249,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0250,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0251,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0252,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0253,M-GBR-FS-DNK-20221109,retained,rank or title verified,other_four_star,other_four_star,1
+O0254,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0255,M-GBR-FS-EST-20220529,retained,rank or title verified,other_four_star,other_four_star,1
+O0256,M-GBR-FS-EST-20230529,retained,rank or title verified,other_four_star,other_four_star,1
+O0257,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0258,M-GBR-FS-FIN-20230201,retained,rank or title verified,other_four_star,other_four_star,1
+O0259,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0260,M-GBR-FS-FJI-20230814,retained,rank or title verified,other_four_star,other_four_star,1
+O0261,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0262,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0263,M-GBR-FS-FRA-20100319,retained,recorded rank,other_four_star,other_four_star,0
+O0264,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0265,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0266,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0267,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0268,M-GBR-FS-FRA-20100930-2,retained,rank or title verified,other_four_star,other_four_star,1
+O0269,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0270,,excluded,deputy or vice office,other_four_star,other_senior_officer,1
+O0271,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0272,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0273,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0274,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0275,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0276,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0277,M-GBR-FS-FRA-20240604,retained,rank or title verified,other_four_star,other_four_star,1
+O0278,M-GBR-FS-GRC-20230119,retained,rank or title verified,other_four_star,other_four_star,1
+O0279,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0280,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0281,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0282,M-GBR-FS-IRQ-20150428,retained,rank or title verified,other_four_star,other_four_star,1
+O0283,M-GBR-FS-ISR-20201101,retained,rank or title verified,other_four_star,other_four_star,1
+O0284,M-GBR-FS-ISR-20211007,retained,rank or title verified,other_four_star,other_four_star,1
+O0285,M-GBR-FS-ISR-20230312,retained,rank or title verified,other_four_star,other_four_star,1
+O0286,M-GBR-FS-ISR-20231228,retained,rank or title verified,other_four_star,other_four_star,1
+O0287,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0288,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0289,M-GBR-FS-JPN-20230828,retained,rank or title verified,other_four_star,other_four_star,1
+O0290,M-GBR-FS-JPN-20250826,retained,recorded rank,other_four_star,other_four_star,0
+O0291,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0292,M-GBR-FS-KOR-20170320,retained,rank or title verified,other_four_star,other_four_star,1
+O0293,M-GBR-FS-KWT-20150426,retained,rank or title verified,other_four_star,other_four_star,1
+O0294,M-GBR-FS-MYS-20060328,retained,recorded rank,other_four_star,other_four_star,0
+O0295,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0296,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0297,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0298,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0299,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0300,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0301,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0302,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0303,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0304,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0305,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0306,M-GBR-FS-OMN-20230227,retained,rank or title verified,other_four_star,other_four_star,1
+O0307,M-GBR-FS-PAK-20100713,retained,rank or title verified,other_four_star,other_four_star,1
+O0308,M-GBR-FS-PAK-20210322,retained,recorded rank,other_four_star,other_four_star,0
+O0309,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0310,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0311,M-GBR-FS-QAT-20241111,retained,rank or title verified,other_four_star,other_four_star,0
+O0312,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0313,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0314,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0315,M-GBR-FS-SGP-20130530,retained,rank or title verified,other_four_star,other_four_star,1
+O0316,M-GBR-FS-SGP-20150527,retained,rank or title verified,other_four_star,other_four_star,1
+O0317,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0318,M-GBR-FS-SGP-20160213,retained,rank or title verified,other_four_star,other_four_star,1
+O0319,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0320,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0321,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0322,M-GBR-FS-SGP-20240427,retained,rank or title verified,other_four_star,other_four_star,1
+O0323,M-GBR-FS-SGP-20250315,retained,rank or title verified,other_four_star,other_four_star,1
+O0324,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0325,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0326,M-GBR-FS-SWE-20100614,retained,recorded rank,other_four_star,other_four_star,0
+O0327,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0328,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0329,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0330,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0331,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0332,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0333,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0334,M-GBR-FS-USA-20100301-2,retained,rank or title verified,other_four_star,other_four_star,1
+O0335,M-GBR-FS-USA-20100701,retained,rank or title verified,other_four_star,other_four_star,1
+O0336,M-GBR-FS-USA-20100718,retained,recorded rank,other_four_star,other_four_star,0
+O0337,M-GBR-FS-USA-20130908,retained,rank or title verified,other_four_star,other_four_star,1
+O0338,M-GBR-FS-USA-20150503,retained,rank or title verified,other_four_star,other_four_star,1
+O0339,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0340,M-GBR-FS-USA-20150926,retained,rank or title verified,other_four_star,other_four_star,1
+O0341,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0342,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0343,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0344,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0345,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0346,M-GBR-FS-USA-20161113,retained,rank or title verified,other_four_star,other_four_star,1
+O0347,M-GBR-FS-USA-20170516,retained,rank or title verified,other_four_star,other_four_star,1
+O0348,M-GBR-FS-USA-20170705,retained,rank or title verified,other_four_star,other_four_star,1
+O0349,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0350,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0351,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0352,M-GBR-FS-USA-20211107,retained,rank or title verified,other_four_star,other_four_star,1
+O0353,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0354,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O0355,M-GBR-FS-USA-20220626,retained,rank or title verified,other_four_star,other_four_star,1
+O0356,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0357,M-GBR-FS-USA-20221115,retained,rank or title verified,other_four_star,other_four_star,1
+O0358,M-GBR-FS-USA-20230329,retained,rank or title verified,other_four_star,other_four_star,1
+O0359,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0360,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0361,M-GBR-FS-USA-20240414,retained,rank or title verified,other_four_star,other_four_star,1
+O0362,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0363,M-GBR-FS-USA-20240624,retained,rank or title verified,other_four_star,other_four_star,1
+O0364,M-GBR-FS-USA-20241024,retained,rank or title verified,other_four_star,other_four_star,1
+O0365,M-GBR-FS-USA-20250408,retained,rank or title verified,other_four_star,other_four_star,1
+O0366,M-GBR-FS-USA-20250826,retained,recorded rank,other_four_star,other_four_star,0
+O0367,M-GBR-FS-USA-20260204,retained,rank or title verified,other_four_star,other_four_star,1
+O0368,,excluded,outside national command,army_chief,other_senior_officer,1
+O0369,,excluded,outside national command,navy_chief,other_senior_officer,0
+O0370,,excluded,outside national command,navy_chief,other_senior_officer,0
+O0371,,excluded,outside national command,air_chief,other_senior_officer,0
+O0372,M-ITA-FS-ESP-201805,retained,recorded rank,other_four_star,other_four_star,0
+O0373,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O0374,M-ITA-FS-LTU-20181010,retained,recorded rank,other_four_star,other_four_star,0
+O0375,,excluded,outside national command,chief_of_defence,other_senior_officer,0
+O0376,,excluded,outside national command,army_chief,other_senior_officer,0
+O0377,,excluded,outside national command,chief_of_defence,other_senior_officer,0
+O0378,M-NATO-FS-AFG-20060904,retained,recorded rank,other_four_star,other_four_star,0
+O0379,M-NATO-FS-AFG-20060904-2,retained,recorded rank,other_four_star,other_four_star,0
+O0380,M-NATO-FS-AFG-20070416,retained,recorded rank,other_four_star,other_four_star,0
+O0381,M-NATO-FS-AFG-20070416-2,retained,recorded rank,other_four_star,other_four_star,0
+O0382,M-NATO-FS-AFG-20070529,retained,recorded rank,other_four_star,other_four_star,0
+O0383,M-NATO-FS-AFG-20100826,retained,recorded rank,other_four_star,other_four_star,0
+O0384,M-NATO-FS-AFG-201111,retained,recorded rank,other_four_star,other_four_star,0
+O0385,M-NATO-FS-AFG-20150218,retained,recorded rank,other_four_star,other_four_star,0
+O0386,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0387,M-NATO-FS-ALB-20121009,retained,recorded rank,other_four_star,other_four_star,0
+O0388,M-NATO-FS-ALB-20140205,retained,recorded rank,other_four_star,other_four_star,0
+O0389,M-NATO-FS-ALB-20140709,retained,recorded rank,other_four_star,other_four_star,0
+O0390,M-NATO-FS-ALB-20170915,retained,recorded rank,other_four_star,other_four_star,0
+O0391,M-NATO-FS-ALB-20170915-2,retained,recorded rank,other_four_star,other_four_star,0
+O0392,M-NATO-FS-ALB-20210607,retained,recorded rank,other_four_star,other_four_star,0
+O0393,M-NATO-FS-ALB-20230206,retained,recorded rank,other_four_star,other_four_star,0
+O0394,M-NATO-FS-ALB-20240917,retained,recorded rank,other_four_star,other_four_star,0
+O0395,M-NATO-FS-ALB-20250409,retained,recorded rank,other_four_star,other_four_star,0
+O0396,M-NATO-FS-ALB-20260514,retained,recorded rank,other_four_star,other_four_star,0
+O0397,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0398,M-NATO-FS-AUS-20150218,retained,recorded rank,other_four_star,other_four_star,0
+O0399,M-NATO-FS-AUS-20220725,retained,recorded rank,other_four_star,other_four_star,0
+O0400,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0401,M-NATO-FS-AUT-20010419,retained,recorded rank,other_four_star,other_four_star,0
+O0402,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0403,M-NATO-FS-AUT-202401,retained,recorded rank,other_four_star,other_four_star,0
+O0404,M-NATO-FS-AZE-20021016,retained,recorded rank,other_four_star,other_four_star,0
+O0405,M-NATO-FS-AZE-20170907,retained,recorded rank,other_four_star,other_four_star,0
+O0406,M-NATO-FS-AZE-20180419,retained,recorded rank,other_four_star,other_four_star,0
+O0407,M-NATO-FS-AZE-20181211,retained,recorded rank,other_four_star,other_four_star,0
+O0408,M-NATO-FS-AZE-20190710,retained,recorded rank,other_four_star,other_four_star,0
+O0409,M-NATO-FS-AZE-20191126,retained,recorded rank,other_four_star,other_four_star,0
+O0410,M-NATO-FS-AZE-20200206,retained,recorded rank,other_four_star,other_four_star,0
+O0411,M-NATO-FS-BGR-20021128,retained,recorded rank,other_four_star,other_four_star,0
+O0412,M-NATO-FS-BGR-20110628,retained,recorded rank,other_four_star,other_four_star,0
+O0413,M-NATO-FS-BGR-20140617,retained,rank or title verified,other_four_star,other_four_star,1
+O0414,M-NATO-FS-BGR-20141111,retained,recorded rank,other_four_star,other_four_star,0
+O0415,M-NATO-FS-BGR-20150902,retained,rank or title verified,other_four_star,other_four_star,1
+O0416,M-NATO-FS-BGR-20171130,retained,recorded rank,other_four_star,other_four_star,0
+O0417,M-NATO-FS-BGR-20180417,retained,recorded rank,other_four_star,other_four_star,0
+O0418,M-NATO-FS-BGR-20190923,retained,recorded rank,other_four_star,other_four_star,0
+O0419,M-NATO-FS-BGR-20211117,retained,rank or title verified,other_four_star,other_four_star,1
+O0420,M-NATO-FS-BGR-20220420,retained,recorded rank,other_four_star,other_four_star,0
+O0421,M-NATO-FS-BGR-20230925,retained,recorded rank,other_four_star,other_four_star,0
+O0422,M-NATO-FS-BGR-20240306,retained,recorded rank,other_four_star,other_four_star,0
+O0423,M-NATO-FS-BGR-20250714,retained,recorded rank,other_four_star,other_four_star,0
+O0424,M-NATO-FS-BGR-20260625,retained,recorded rank,other_four_star,other_four_star,0
+O0425,M-NATO-FS-BGR-20260701,retained,recorded rank,other_four_star,other_four_star,0
+O0426,M-NATO-FS-BIH-20020314,retained,recorded rank,other_four_star,other_four_star,0
+O0427,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0428,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0429,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0430,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0431,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0432,M-NATO-FS-BIH-20171114,retained,recorded rank,other_four_star,other_four_star,0
+O0433,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0434,M-NATO-FS-BIH-20220720,retained,recorded rank,other_four_star,other_four_star,0
+O0435,M-NATO-FS-BIH-20230602,retained,recorded rank,other_four_star,other_four_star,0
+O0436,M-NATO-FS-BIH-20250310,retained,recorded rank,other_four_star,other_four_star,0
+O0437,M-NATO-FS-BIH-20260227,retained,recorded rank,other_four_star,other_four_star,0
+O0438,M-NATO-FS-BIH-20260417,retained,recorded rank,other_four_star,other_four_star,0
+O0439,M-NATO-FS-BIH-20260429,retained,recorded rank,other_four_star,other_four_star,0
+O0440,M-NATO-FS-BWA-20240624,retained,recorded rank,other_four_star,other_four_star,0
+O0441,M-NATO-FS-CAN-20021007,retained,recorded rank,other_four_star,other_four_star,0
+O0442,M-NATO-FS-CAN-20151121,retained,recorded rank,other_four_star,other_four_star,0
+O0443,M-NATO-FS-CAN-20161118,retained,recorded rank,other_four_star,other_four_star,0
+O0444,M-NATO-FS-CAN-20180313,retained,recorded rank,other_four_star,other_four_star,0
+O0445,M-NATO-FS-CAN-20181117,retained,recorded rank,other_four_star,other_four_star,0
+O0446,M-NATO-FS-CAN-20221116,retained,recorded rank,other_four_star,other_four_star,0
+O0447,M-NATO-FS-CAN-20260831,retained,recorded rank,other_four_star,other_four_star,0
+O0448,M-NATO-FS-CHE-20201015,retained,recorded rank,other_four_star,other_four_star,0
+O0449,M-NATO-FS-CHE-20231205,retained,recorded rank,other_four_star,other_four_star,0
+O0450,M-NATO-FS-COL-20240519,retained,recorded rank,other_four_star,other_four_star,0
+O0451,M-NATO-FS-CZE-20020911,retained,recorded rank,other_four_star,other_four_star,0
+O0452,M-NATO-FS-CZE-20110421,retained,recorded rank,other_four_star,other_four_star,0
+O0453,M-NATO-FS-CZE-20160622,retained,recorded rank,other_four_star,other_four_star,0
+O0454,M-NATO-FS-CZE-20210507,retained,recorded rank,other_four_star,other_four_star,0
+O0455,M-NATO-FS-CZE-20231123,retained,recorded rank,other_four_star,other_four_star,0
+O0456,M-NATO-FS-CZE-20240913,retained,rank or title verified,other_four_star,other_four_star,1
+O0457,M-NATO-FS-DEU-20020909,retained,recorded rank,other_four_star,other_four_star,0
+O0458,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0459,M-NATO-FS-DEU-20110624,retained,recorded rank,other_four_star,other_four_star,0
+O0460,M-NATO-FS-DEU-20130802,retained,recorded rank,other_four_star,other_four_star,0
+O0461,M-NATO-FS-DEU-20161208,retained,recorded rank,other_four_star,other_four_star,0
+O0462,M-NATO-FS-DEU-20200129,retained,recorded rank,other_four_star,other_four_star,0
+O0463,M-NATO-FS-DEU-20220829,retained,recorded rank,other_four_star,other_four_star,0
+O0464,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0465,M-NATO-FS-DEU-20231010,retained,recorded rank,other_four_star,other_four_star,0
+O0466,M-NATO-FS-DEU-20231025,retained,recorded rank,other_four_star,other_four_star,0
+O0467,M-NATO-FS-DEU-20231122,retained,recorded rank,other_four_star,other_four_star,0
+O0468,M-NATO-FS-DEU-20231129,retained,recorded rank,other_four_star,other_four_star,0
+O0469,M-NATO-FS-DEU-20251105,retained,recorded rank,other_four_star,other_four_star,0
+O0470,M-NATO-FS-DEU-20260325,retained,recorded rank,other_four_star,other_four_star,0
+O0471,M-NATO-FS-DEU-20260616,retained,recorded rank,other_four_star,other_four_star,0
+O0472,M-NATO-FS-DNK-20101004,retained,recorded rank,other_four_star,other_four_star,0
+O0473,M-NATO-FS-DNK-20110112,retained,recorded rank,other_four_star,other_four_star,0
+O0474,M-NATO-FS-DNK-20140529,retained,recorded rank,other_four_star,other_four_star,0
+O0475,M-NATO-FS-DNK-20210512,retained,recorded rank,other_four_star,other_four_star,0
+O0476,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0477,M-NATO-FS-DNK-20230628,retained,recorded rank,other_four_star,other_four_star,0
+O0478,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0479,M-NATO-FS-DNK-20260918,retained,recorded rank,other_four_star,other_four_star,0
+O0480,M-NATO-FS-DNK-20260918-2,retained,recorded rank,other_four_star,other_four_star,0
+O0481,M-NATO-FS-DNK-20260918-3,retained,recorded rank,other_four_star,other_four_star,0
+O0482,M-NATO-FS-DNK-20261113,retained,recorded rank,other_four_star,other_four_star,0
+O0483,M-NATO-FS-DZA-20240419,retained,recorded rank,other_four_star,other_four_star,0
+O0484,M-NATO-FS-EGY-20170308,retained,recorded rank,other_four_star,other_four_star,0
+O0485,M-NATO-FS-EGY-20230925,retained,recorded rank,other_four_star,other_four_star,0
+O0486,M-NATO-FS-ESP-20110603,retained,recorded rank,other_four_star,other_four_star,0
+O0487,M-NATO-FS-ESP-20110916,retained,recorded rank,other_four_star,other_four_star,0
+O0488,M-NATO-FS-ESP-20110917,retained,recorded rank,other_four_star,other_four_star,0
+O0489,M-NATO-FS-ESP-20110917-2,retained,recorded rank,other_four_star,other_four_star,0
+O0490,M-NATO-FS-ESP-20170315,retained,recorded rank,other_four_star,other_four_star,0
+O0491,M-NATO-FS-ESP-201802,retained,recorded rank,other_four_star,other_four_star,0
+O0492,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0493,M-NATO-FS-ESP-202007,retained,recorded rank,other_four_star,other_four_star,0
+O0494,M-NATO-FS-ESP-20220630,retained,recorded rank,other_four_star,other_four_star,0
+O0495,M-NATO-FS-ESP-20230301,retained,recorded rank,other_four_star,other_four_star,0
+O0496,M-NATO-FS-ESP-20260203,retained,recorded rank,other_four_star,other_four_star,0
+O0497,M-NATO-FS-ESP-202603,retained,recorded rank,other_four_star,other_four_star,0
+O0498,M-NATO-FS-ESP-202610,retained,recorded rank,other_four_star,other_four_star,0
+O0499,M-NATO-FS-EST-20140324,retained,recorded rank,other_four_star,other_four_star,0
+O0500,M-NATO-FS-EST-20140411,retained,recorded rank,other_four_star,other_four_star,0
+O0501,M-NATO-FS-EST-20140528,retained,recorded rank,other_four_star,other_four_star,0
+O0502,M-NATO-FS-EST-20150216,retained,recorded rank,other_four_star,other_four_star,0
+O0503,M-NATO-FS-EST-20171215,retained,recorded rank,other_four_star,other_four_star,0
+O0504,M-NATO-FS-EST-20180406,retained,recorded rank,other_four_star,other_four_star,0
+O0505,M-NATO-FS-EST-20201026,retained,recorded rank,other_four_star,other_four_star,0
+O0506,M-NATO-FS-EST-20210211,retained,rank or title verified,other_four_star,other_four_star,1
+O0507,M-NATO-FS-EST-20220914,retained,recorded rank,other_four_star,other_four_star,0
+O0508,M-NATO-FS-EST-20260220,retained,recorded rank,other_four_star,other_four_star,0
+O0509,M-NATO-FS-FIN-20160425,retained,recorded rank,other_four_star,other_four_star,0
+O0510,M-NATO-FS-FIN-20160623,retained,rank or title verified,other_four_star,other_four_star,1
+O0511,M-NATO-FS-FIN-20220617,retained,recorded rank,other_four_star,other_four_star,0
+O0512,M-NATO-FS-FIN-20240527,retained,recorded rank,other_four_star,other_four_star,0
+O0513,M-NATO-FS-FIN-20241024,retained,recorded rank,other_four_star,other_four_star,0
+O0514,M-NATO-FS-FJI-20230814,retained,recorded rank,other_four_star,other_four_star,0
+O0515,M-NATO-FS-FRA-20111014,retained,recorded rank,other_four_star,other_four_star,0
+O0516,M-NATO-FS-FRA-20151006,retained,recorded rank,other_four_star,other_four_star,0
+O0517,M-NATO-FS-FRA-20160502,retained,recorded rank,other_four_star,other_four_star,0
+O0518,M-NATO-FS-FRA-20211217,retained,recorded rank,other_four_star,other_four_star,0
+O0519,M-NATO-FS-FRA-20220714,retained,recorded rank,other_four_star,other_four_star,0
+O0520,M-NATO-FS-FRA-20260323,retained,recorded rank,other_four_star,other_four_star,0
+O0521,M-NATO-FS-GBR-20031104,retained,rank or title verified,other_four_star,other_four_star,1
+O0522,M-NATO-FS-GBR-20110304,retained,recorded rank,other_four_star,other_four_star,0
+O0523,M-NATO-FS-GBR-20140213,retained,recorded rank,other_four_star,other_four_star,0
+O0524,M-NATO-FS-GBR-20150701,retained,recorded rank,other_four_star,other_four_star,0
+O0525,M-NATO-FS-GBR-20190322,retained,recorded rank,other_four_star,other_four_star,0
+O0526,M-NATO-FS-GBR-20190718,retained,recorded rank,other_four_star,other_four_star,0
+O0527,M-NATO-FS-GBR-20191122,retained,recorded rank,other_four_star,other_four_star,0
+O0528,M-NATO-FS-GBR-20191213,retained,recorded rank,other_four_star,other_four_star,0
+O0529,M-NATO-FS-GBR-20220707,retained,recorded rank,other_four_star,other_four_star,0
+O0530,M-NATO-FS-GEO-20020604,retained,recorded rank,other_four_star,other_four_star,0
+O0531,M-NATO-FS-GEO-20021017,retained,recorded rank,other_four_star,other_four_star,0
+O0532,M-NATO-FS-GEO-20030810,retained,recorded rank,other_four_star,other_four_star,0
+O0533,M-NATO-FS-GEO-20140211,retained,recorded rank,other_four_star,other_four_star,0
+O0534,M-NATO-FS-GEO-20170302,retained,recorded rank,other_four_star,other_four_star,0
+O0535,M-NATO-FS-GEO-20190327,retained,recorded rank,other_four_star,other_four_star,0
+O0536,M-NATO-FS-GEO-20210428,retained,recorded rank,other_four_star,other_four_star,0
+O0537,M-NATO-FS-GEO-20211007,retained,recorded rank,other_four_star,other_four_star,0
+O0538,M-NATO-FS-GEO-20231108,retained,recorded rank,other_four_star,other_four_star,0
+O0539,M-NATO-FS-GRC-20000911,retained,recorded rank,other_four_star,other_four_star,0
+O0540,M-NATO-FS-GRC-20000911-2,retained,rank or title verified,other_four_star,other_four_star,1
+O0541,M-NATO-FS-GRC-20130419,retained,recorded rank,other_four_star,other_four_star,0
+O0542,M-NATO-FS-GRC-20210916,retained,recorded rank,other_four_star,other_four_star,0
+O0543,M-NATO-FS-GRC-20210917,retained,rank or title verified,other_four_star,other_four_star,1
+O0544,M-NATO-FS-GRC-20210917-2,retained,rank or title verified,other_four_star,other_four_star,1
+O0545,M-NATO-FS-GRC-20250613,retained,recorded rank,other_four_star,other_four_star,0
+O0546,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0547,M-NATO-FS-HRV-20160916,retained,recorded rank,other_four_star,other_four_star,0
+O0548,M-NATO-FS-HRV-20190917,retained,recorded rank,other_four_star,other_four_star,0
+O0549,M-NATO-FS-HRV-20220527,retained,recorded rank,other_four_star,other_four_star,0
+O0550,M-NATO-FS-HRV-20240610,retained,recorded rank,other_four_star,other_four_star,0
+O0551,M-NATO-FS-HRV-20260916,retained,recorded rank,other_four_star,other_four_star,0
+O0552,M-NATO-FS-HUN-20111211,retained,recorded rank,other_four_star,other_four_star,0
+O0553,M-NATO-FS-HUN-20130913,retained,recorded rank,other_four_star,other_four_star,0
+O0554,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0555,M-NATO-FS-HUN-20150706,retained,recorded rank,other_four_star,other_four_star,0
+O0556,M-NATO-FS-HUN-20160928,retained,recorded rank,other_four_star,other_four_star,0
+O0557,M-NATO-FS-HUN-20170321,retained,recorded rank,other_four_star,other_four_star,0
+O0558,M-NATO-FS-HUN-20170321-2,retained,recorded rank,other_four_star,other_four_star,0
+O0559,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0560,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0561,M-NATO-FS-HUN-20200710,retained,recorded rank,other_four_star,other_four_star,0
+O0562,M-NATO-FS-HUN-20220308,retained,recorded rank,other_four_star,other_four_star,0
+O0563,M-NATO-FS-HUN-202509,retained,recorded rank,other_four_star,other_four_star,0
+O0564,M-NATO-FS-HUN-202605,retained,recorded rank,other_four_star,other_four_star,0
+O0565,M-NATO-FS-HUN-20261026,retained,recorded rank,other_four_star,other_four_star,0
+O0566,M-NATO-FS-HUN-20261111,retained,recorded rank,other_four_star,other_four_star,0
+O0567,M-NATO-FS-IRL-20240228,retained,recorded rank,other_four_star,other_four_star,0
+O0568,M-NATO-FS-IRQ-20060717,retained,recorded rank,other_four_star,other_four_star,0
+O0569,M-NATO-FS-IRQ-20230124,retained,recorded rank,other_four_star,other_four_star,0
+O0570,M-NATO-FS-IRQ-20230322,retained,recorded rank,other_four_star,other_four_star,0
+O0571,M-NATO-FS-IRQ-20230322-2,retained,recorded rank,other_four_star,other_four_star,0
+O0572,M-NATO-FS-IRQ-20250204,retained,recorded rank,other_four_star,other_four_star,0
+O0573,M-NATO-FS-IRQ-20251219,retained,recorded rank,other_four_star,other_four_star,0
+O0574,M-NATO-FS-ISL-20161121,retained,recorded rank,other_four_star,other_four_star,0
+O0575,M-NATO-FS-ISL-20191112,retained,recorded rank,other_four_star,other_four_star,0
+O0576,M-NATO-FS-ISL-20211015,retained,recorded rank,other_four_star,other_four_star,0
+O0577,M-NATO-FS-ISL-20221014,retained,recorded rank,other_four_star,other_four_star,0
+O0578,M-NATO-FS-ISL-20231020,retained,recorded rank,other_four_star,other_four_star,0
+O0579,M-NATO-FS-ISL-20241019,retained,recorded rank,other_four_star,other_four_star,0
+O0580,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O0581,M-NATO-FS-ISR-20230928,retained,recorded rank,other_four_star,other_four_star,0
+O0582,M-NATO-FS-ITA-20010719,retained,recorded rank,other_four_star,other_four_star,0
+O0583,M-NATO-FS-ITA-20010910,retained,recorded rank,other_four_star,other_four_star,0
+O0584,M-NATO-FS-ITA-20110419,retained,recorded rank,other_four_star,other_four_star,0
+O0585,M-NATO-FS-ITA-20110701,retained,recorded rank,other_four_star,other_four_star,0
+O0586,M-NATO-FS-ITA-20110722,retained,recorded rank,other_four_star,other_four_star,0
+O0587,M-NATO-FS-ITA-20111104,retained,recorded rank,other_four_star,other_four_star,0
+O0588,M-NATO-FS-ITA-20130930,retained,recorded rank,other_four_star,other_four_star,0
+O0589,M-NATO-FS-ITA-20130930-2,retained,recorded rank,other_four_star,other_four_star,0
+O0590,M-NATO-FS-ITA-20140725,retained,recorded rank,other_four_star,other_four_star,0
+O0591,M-NATO-FS-ITA-20161012,retained,recorded rank,other_four_star,other_four_star,0
+O0592,M-NATO-FS-ITA-20190125,retained,recorded rank,other_four_star,other_four_star,0
+O0593,M-NATO-FS-ITA-20200219,retained,recorded rank,other_four_star,other_four_star,0
+O0594,M-NATO-FS-ITA-20230328,retained,recorded rank,other_four_star,other_four_star,0
+O0595,M-NATO-FS-ITA-202402,retained,recorded rank,other_four_star,other_four_star,0
+O0596,M-NATO-FS-ITA-20240620,retained,recorded rank,other_four_star,other_four_star,0
+O0597,M-NATO-FS-ITA-202411,retained,recorded rank,other_four_star,other_four_star,0
+O0598,M-NATO-FS-ITA-20250225,retained,recorded rank,other_four_star,other_four_star,0
+O0599,M-NATO-FS-ITA-20250930,retained,recorded rank,other_four_star,other_four_star,0
+O0600,M-NATO-FS-ITA-20251204,retained,recorded rank,other_four_star,other_four_star,0
+O0601,M-NATO-FS-ITA-20260527,retained,recorded rank,other_four_star,other_four_star,0
+O0602,M-NATO-FS-ITA-20260625,retained,recorded rank,other_four_star,other_four_star,0
+O0603,M-NATO-FS-ITA-20260715,retained,recorded rank,other_four_star,other_four_star,0
+O0604,M-NATO-FS-ITA-20260722,retained,recorded rank,other_four_star,other_four_star,0
+O0605,M-NATO-FS-JOR-20131001,retained,recorded rank,other_four_star,other_four_star,0
+O0606,M-NATO-FS-JOR-20170307,retained,recorded rank,other_four_star,other_four_star,0
+O0607,M-NATO-FS-JOR-20230927,retained,recorded rank,other_four_star,other_four_star,0
+O0608,M-NATO-FS-JPN-201706,retained,recorded rank,other_four_star,other_four_star,0
+O0609,M-NATO-FS-JPN-201906,retained,recorded rank,other_four_star,other_four_star,0
+O0610,M-NATO-FS-JPN-20220605,retained,recorded rank,other_four_star,other_four_star,0
+O0611,M-NATO-FS-JPN-20240301,retained,recorded rank,other_four_star,other_four_star,0
+O0612,M-NATO-FS-JPN-20250905,retained,recorded rank,other_four_star,other_four_star,0
+O0613,M-NATO-FS-KOR-20220412,retained,recorded rank,other_four_star,other_four_star,0
+O0614,M-NATO-FS-KOR-20240228,retained,recorded rank,other_four_star,other_four_star,0
+O0615,M-NATO-FS-KOR-20240912,retained,recorded rank,other_four_star,other_four_star,0
+O0616,M-NATO-FS-KOR-20250910,retained,recorded rank,other_four_star,other_four_star,0
+O0617,M-NATO-FS-KWT-20250423,retained,recorded rank,other_four_star,other_four_star,0
+O0618,M-NATO-FS-LTU-20030414,retained,rank or title verified,other_four_star,other_four_star,0
+O0619,M-NATO-FS-LTU-20100714,retained,recorded rank,other_four_star,other_four_star,0
+O0620,M-NATO-FS-LTU-20110315,retained,recorded rank,other_four_star,other_four_star,0
+O0621,M-NATO-FS-LTU-20110511,retained,recorded rank,other_four_star,other_four_star,0
+O0622,M-NATO-FS-LTU-20111104,retained,recorded rank,other_four_star,other_four_star,0
+O0623,M-NATO-FS-LTU-20120621,retained,rank or title verified,other_four_star,other_four_star,1
+O0624,M-NATO-FS-LTU-20140919,retained,recorded rank,other_four_star,other_four_star,0
+O0625,M-NATO-FS-LTU-20150217,retained,recorded rank,other_four_star,other_four_star,0
+O0626,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0627,M-NATO-FS-LTU-20180404,retained,recorded rank,other_four_star,other_four_star,0
+O0628,M-NATO-FS-LTU-20200623,retained,recorded rank,other_four_star,other_four_star,0
+O0629,M-NATO-FS-LTU-20200924,retained,recorded rank,other_four_star,other_four_star,0
+O0630,M-NATO-FS-LTU-20210617,retained,recorded rank,other_four_star,other_four_star,0
+O0631,M-NATO-FS-LTU-20220207,retained,recorded rank,other_four_star,other_four_star,0
+O0632,M-NATO-FS-LTU-20221026,retained,recorded rank,other_four_star,other_four_star,0
+O0633,M-NATO-FS-LTU-20230329,retained,recorded rank,other_four_star,other_four_star,0
+O0634,M-NATO-FS-LTU-20230424,retained,recorded rank,other_four_star,other_four_star,0
+O0635,M-NATO-FS-LTU-20230710,retained,recorded rank,other_four_star,other_four_star,0
+O0636,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0637,M-NATO-FS-LTU-20251114,retained,recorded rank,other_four_star,other_four_star,0
+O0638,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0639,M-NATO-FS-LUX-20100630,retained,recorded rank,other_four_star,other_four_star,0
+O0640,M-NATO-FS-LUX-20200129,retained,recorded rank,other_four_star,other_four_star,0
+O0641,M-NATO-FS-LUX-20240423,retained,recorded rank,other_four_star,other_four_star,0
+O0642,M-NATO-FS-LUX-20250605,retained,recorded rank,other_four_star,other_four_star,0
+O0643,M-NATO-FS-LUX-20260209,retained,recorded rank,other_four_star,other_four_star,0
+O0644,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0645,M-NATO-FS-LVA-20061128,retained,recorded rank,other_four_star,other_four_star,0
+O0646,M-NATO-FS-LVA-20080902,retained,rank or title verified,other_four_star,other_four_star,1
+O0647,M-NATO-FS-LVA-20090514,retained,rank or title verified,other_four_star,other_four_star,1
+O0648,M-NATO-FS-LVA-20100804,retained,recorded rank,other_four_star,other_four_star,0
+O0649,M-NATO-FS-LVA-20120718,retained,recorded rank,other_four_star,other_four_star,0
+O0650,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0651,M-NATO-FS-LVA-20121015,retained,recorded rank,other_four_star,other_four_star,0
+O0652,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0653,M-NATO-FS-LVA-20150217,retained,recorded rank,other_four_star,other_four_star,0
+O0654,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0655,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0656,M-NATO-FS-LVA-20160217,retained,recorded rank,other_four_star,other_four_star,0
+O0657,M-NATO-FS-LVA-20160411,retained,rank or title verified,other_four_star,other_four_star,1
+O0658,M-NATO-FS-LVA-20160414,retained,recorded rank,other_four_star,other_four_star,0
+O0659,M-NATO-FS-LVA-20170315,retained,recorded rank,other_four_star,other_four_star,0
+O0660,M-NATO-FS-LVA-20180501,retained,rank or title verified,other_four_star,other_four_star,1
+O0661,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0662,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0663,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0664,M-NATO-FS-LVA-20201107,retained,recorded rank,other_four_star,other_four_star,0
+O0665,M-NATO-FS-LVA-20210330,retained,rank or title verified,other_four_star,other_four_star,1
+O0666,M-NATO-FS-LVA-20240328,retained,recorded rank,other_four_star,other_four_star,0
+O0667,M-NATO-FS-LVA-20250715,retained,recorded rank,other_four_star,other_four_star,0
+O0668,M-NATO-FS-LVA-20250926,retained,recorded rank,other_four_star,other_four_star,0
+O0669,M-NATO-FS-LVA-20251112,retained,recorded rank,other_four_star,other_four_star,0
+O0670,M-NATO-FS-LVA-20261030,retained,recorded rank,other_four_star,other_four_star,0
+O0671,M-NATO-FS-MAR-20160129,retained,recorded rank,other_four_star,other_four_star,0
+O0672,M-NATO-FS-MAR-20240430,retained,recorded rank,other_four_star,other_four_star,0
+O0673,M-NATO-FS-MDA-20230517,retained,recorded rank,other_four_star,other_four_star,0
+O0674,M-NATO-FS-MDA-20260320,retained,recorded rank,other_four_star,other_four_star,0
+O0675,M-NATO-FS-MKD-20010820,retained,recorded rank,other_four_star,other_four_star,0
+O0676,M-NATO-FS-MKD-20011018,retained,recorded rank,other_four_star,other_four_star,0
+O0677,M-NATO-FS-MKD-20141106,retained,recorded rank,other_four_star,other_four_star,0
+O0678,M-NATO-FS-MKD-20200110,retained,recorded rank,other_four_star,other_four_star,0
+O0679,M-NATO-FS-MKD-20230905,retained,recorded rank,other_four_star,other_four_star,0
+O0680,M-NATO-FS-MKD-20230926,retained,recorded rank,other_four_star,other_four_star,0
+O0681,M-NATO-FS-MNE-20141027,retained,recorded rank,other_four_star,other_four_star,0
+O0682,M-NATO-FS-MNE-20160303,retained,recorded rank,other_four_star,other_four_star,0
+O0683,M-NATO-FS-MNE-20240123,retained,recorded rank,other_four_star,other_four_star,0
+O0684,M-NATO-FS-MNG-20240910,retained,recorded rank,other_four_star,other_four_star,0
+O0685,M-NATO-FS-MRT-20180528,retained,recorded rank,other_four_star,other_four_star,0
+O0686,M-NATO-FS-MRT-20240503,retained,recorded rank,other_four_star,other_four_star,0
+O0687,M-NATO-FS-NLD-20030725,retained,recorded rank,other_four_star,other_four_star,0
+O0688,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0689,M-NATO-FS-NLD-20111103,retained,recorded rank,other_four_star,other_four_star,0
+O0690,M-NATO-FS-NLD-20120320,retained,recorded rank,other_four_star,other_four_star,0
+O0691,M-NATO-FS-NLD-20180914,retained,recorded rank,other_four_star,other_four_star,0
+O0692,M-NATO-FS-NLD-20191212,retained,recorded rank,other_four_star,other_four_star,0
+O0693,M-NATO-FS-NLD-20221212,retained,recorded rank,other_four_star,other_four_star,0
+O0694,M-NATO-FS-NLD-20230323,retained,recorded rank,other_four_star,other_four_star,0
+O0695,M-NATO-FS-NLD-20240906,retained,recorded rank,other_four_star,other_four_star,0
+O0696,M-NATO-FS-NOR-20151014,retained,recorded rank,other_four_star,other_four_star,0
+O0697,M-NATO-FS-NOR-20200303,retained,recorded rank,other_four_star,other_four_star,0
+O0698,M-NATO-FS-NOR-20211110,retained,recorded rank,other_four_star,other_four_star,0
+O0699,M-NATO-FS-NOR-20220316,retained,recorded rank,other_four_star,other_four_star,0
+O0700,M-NATO-FS-NOR-20230914,retained,recorded rank,other_four_star,other_four_star,0
+O0701,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0702,M-NATO-FS-NOR-202402,retained,recorded rank,other_four_star,other_four_star,0
+O0703,M-NATO-FS-NOR-20260304,retained,recorded rank,other_four_star,other_four_star,0
+O0704,M-NATO-FS-NOR-202604,retained,recorded rank,other_four_star,other_four_star,0
+O0705,M-NATO-FS-NZL-20150218,retained,recorded rank,other_four_star,other_four_star,0
+O0706,M-NATO-FS-NZL-20170614,retained,recorded rank,other_four_star,other_four_star,0
+O0707,M-NATO-FS-NZL-20260825,retained,recorded rank,other_four_star,other_four_star,0
+O0708,M-NATO-FS-PAK-20130528,retained,recorded rank,other_four_star,other_four_star,0
+O0709,M-NATO-FS-PAK-20161007,retained,recorded rank,other_four_star,other_four_star,0
+O0710,M-NATO-FS-POL-20110509,retained,recorded rank,other_four_star,other_four_star,0
+O0711,M-NATO-FS-POL-20121107,retained,recorded rank,other_four_star,other_four_star,0
+O0712,M-NATO-FS-POL-20150617,retained,rank or title verified,other_four_star,other_four_star,1
+O0713,M-NATO-FS-POL-20150617-2,retained,recorded rank,other_four_star,other_four_star,0
+O0714,M-NATO-FS-POL-20160613,retained,recorded rank,other_four_star,other_four_star,0
+O0715,M-NATO-FS-POL-20180412,retained,rank or title verified,other_four_star,other_four_star,1
+O0716,M-NATO-FS-POL-20180928,retained,recorded rank,other_four_star,other_four_star,0
+O0717,M-NATO-FS-POL-20180929,retained,recorded rank,other_four_star,other_four_star,0
+O0718,M-NATO-FS-POL-20231004,retained,recorded rank,other_four_star,other_four_star,0
+O0719,M-NATO-FS-POL-20250211,retained,recorded rank,other_four_star,other_four_star,0
+O0720,M-NATO-FS-POL-20261012,retained,recorded rank,other_four_star,other_four_star,0
+O0721,M-NATO-FS-PRT-20010108,retained,recorded rank,other_four_star,other_four_star,0
+O0722,M-NATO-FS-PRT-20101126,retained,recorded rank,other_four_star,other_four_star,0
+O0723,M-NATO-FS-PRT-20111027,retained,recorded rank,other_four_star,other_four_star,0
+O0724,M-NATO-FS-PRT-20130301,retained,recorded rank,other_four_star,other_four_star,0
+O0725,M-NATO-FS-PRT-20180226,retained,recorded rank,other_four_star,other_four_star,0
+O0726,M-NATO-FS-PRT-20180226-2,retained,recorded rank,other_four_star,other_four_star,0
+O0727,M-NATO-FS-PRT-20181101,retained,recorded rank,other_four_star,other_four_star,0
+O0728,M-NATO-FS-PRT-20230120,retained,recorded rank,other_four_star,other_four_star,0
+O0729,M-NATO-FS-PRT-20240320,retained,recorded rank,other_four_star,other_four_star,0
+O0730,M-NATO-FS-PRT-20260325,retained,recorded rank,other_four_star,other_four_star,0
+O0731,M-NATO-FS-PRT-20261019,retained,recorded rank,other_four_star,other_four_star,0
+O0732,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0733,M-NATO-FS-QAT-20241104,retained,recorded rank,other_four_star,other_four_star,0
+O0734,M-NATO-FS-ROU-20030917,retained,recorded rank,other_four_star,other_four_star,0
+O0735,M-NATO-FS-ROU-20040323,retained,rank or title verified,other_four_star,other_four_star,1
+O0736,M-NATO-FS-ROU-20040615,retained,rank or title verified,other_four_star,other_four_star,1
+O0737,M-NATO-FS-ROU-20050112,retained,rank or title verified,other_four_star,other_four_star,1
+O0738,M-NATO-FS-ROU-20060311,retained,recorded rank,other_four_star,other_four_star,0
+O0739,M-NATO-FS-ROU-20070705,retained,recorded rank,other_four_star,other_four_star,0
+O0740,M-NATO-FS-ROU-20071003,retained,recorded rank,other_four_star,other_four_star,0
+O0741,M-NATO-FS-ROU-20100428,retained,recorded rank,other_four_star,other_four_star,0
+O0742,M-NATO-FS-ROU-20100513,retained,recorded rank,other_four_star,other_four_star,0
+O0743,M-NATO-FS-ROU-20110630,retained,recorded rank,other_four_star,other_four_star,0
+O0744,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0745,M-NATO-FS-ROU-20120914,retained,recorded rank,other_four_star,other_four_star,0
+O0746,M-NATO-FS-ROU-20140130,retained,recorded rank,other_four_star,other_four_star,0
+O0747,M-NATO-FS-ROU-20140422,retained,rank or title verified,other_four_star,other_four_star,1
+O0748,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0749,M-NATO-FS-ROU-20141126,retained,recorded rank,other_four_star,other_four_star,0
+O0750,M-NATO-FS-ROU-20150331,retained,recorded rank,other_four_star,other_four_star,0
+O0751,M-NATO-FS-ROU-20150505,retained,rank or title verified,other_four_star,other_four_star,1
+O0752,M-NATO-FS-ROU-20160921,retained,rank or title verified,other_four_star,other_four_star,1
+O0753,M-NATO-FS-ROU-20170713,retained,recorded rank,other_four_star,other_four_star,0
+O0754,M-NATO-FS-ROU-20180418,retained,recorded rank,other_four_star,other_four_star,0
+O0755,M-NATO-FS-ROU-20190904,retained,recorded rank,other_four_star,other_four_star,0
+O0756,M-NATO-FS-ROU-20200721,retained,rank or title verified,other_four_star,other_four_star,1
+O0757,M-NATO-FS-ROU-20200904,retained,recorded rank,other_four_star,other_four_star,0
+O0758,M-NATO-FS-ROU-20210903,retained,recorded rank,other_four_star,other_four_star,0
+O0759,M-NATO-FS-ROU-20211027,retained,rank or title verified,other_four_star,other_four_star,1
+O0760,M-NATO-FS-ROU-20220210,retained,rank or title verified,other_four_star,other_four_star,1
+O0761,M-NATO-FS-ROU-20220912,retained,recorded rank,other_four_star,other_four_star,0
+O0762,M-NATO-FS-ROU-20221010,retained,recorded rank,other_four_star,other_four_star,0
+O0763,M-NATO-FS-ROU-20230411,retained,recorded rank,other_four_star,other_four_star,0
+O0764,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0765,M-NATO-FS-ROU-20230608-2,retained,recorded rank,other_four_star,other_four_star,0
+O0766,M-NATO-FS-ROU-20240122,retained,recorded rank,other_four_star,other_four_star,0
+O0767,M-NATO-FS-ROU-20251104,retained,recorded rank,other_four_star,other_four_star,0
+O0768,M-NATO-FS-ROU-20260119,retained,recorded rank,other_four_star,other_four_star,0
+O0769,M-NATO-FS-ROU-20260402,retained,recorded rank,other_four_star,other_four_star,0
+O0770,M-NATO-FS-ROU-20260507,retained,recorded rank,other_four_star,other_four_star,0
+O0771,M-NATO-FS-RUS-20021022,retained,recorded rank,other_four_star,other_four_star,0
+O0772,M-NATO-FS-RUS-20040908,retained,recorded rank,other_four_star,other_four_star,0
+O0773,M-NATO-FS-RUS-20121212,retained,recorded rank,other_four_star,other_four_star,0
+O0774,M-NATO-FS-SGP-20140530,retained,recorded rank,other_four_star,other_four_star,0
+O0775,M-NATO-FS-SGP-20150529,retained,recorded rank,other_four_star,other_four_star,0
+O0776,M-NATO-FS-SGP-20160603,retained,recorded rank,other_four_star,other_four_star,0
+O0777,M-NATO-FS-SGP-20220609,retained,recorded rank,other_four_star,other_four_star,0
+O0778,M-NATO-FS-SGP-202306,retained,recorded rank,other_four_star,other_four_star,0
+O0779,M-NATO-FS-SGP-20240530,retained,recorded rank,other_four_star,other_four_star,0
+O0780,M-NATO-FS-SRB-20110614,retained,recorded rank,other_four_star,other_four_star,0
+O0781,M-NATO-FS-SRB-20110614-3,retained,recorded rank,other_four_star,other_four_star,0
+O0782,M-NATO-FS-SRB-20150417,retained,recorded rank,other_four_star,other_four_star,0
+O0783,M-NATO-FS-SRB-20180315,retained,recorded rank,other_four_star,other_four_star,0
+O0784,M-NATO-FS-SRB-20190717,retained,recorded rank,other_four_star,other_four_star,0
+O0785,M-NATO-FS-SRB-20190919,retained,recorded rank,other_four_star,other_four_star,0
+O0786,M-NATO-FS-SRB-20221027,retained,recorded rank,other_four_star,other_four_star,0
+O0787,M-NATO-FS-SRB-20260610,retained,recorded rank,other_four_star,other_four_star,0
+O0788,M-NATO-FS-SVK-20091023,retained,rank or title verified,other_four_star,other_four_star,1
+O0789,M-NATO-FS-SVK-20091023-2,retained,recorded rank,other_four_star,other_four_star,0
+O0790,M-NATO-FS-SVK-20160415,retained,recorded rank,other_four_star,other_four_star,0
+O0791,M-NATO-FS-SVK-20230623,retained,recorded rank,other_four_star,other_four_star,0
+O0792,M-NATO-FS-SVN-20141024,retained,recorded rank,other_four_star,other_four_star,0
+O0793,M-NATO-FS-SVN-20180410,retained,recorded rank,other_four_star,other_four_star,0
+O0794,M-NATO-FS-SVN-20190913,retained,recorded rank,other_four_star,other_four_star,0
+O0795,M-NATO-FS-SVN-20230220,retained,recorded rank,other_four_star,other_four_star,0
+O0796,M-NATO-FS-SVN-20240328,retained,recorded rank,other_four_star,other_four_star,0
+O0797,M-NATO-FS-SVN-20260714,retained,recorded rank,other_four_star,other_four_star,0
+O0798,M-NATO-FS-SWE-20160428,retained,recorded rank,other_four_star,other_four_star,0
+O0799,M-NATO-FS-SWE-20220902,retained,recorded rank,other_four_star,other_four_star,0
+O0800,M-NATO-FS-SWE-20231024,retained,recorded rank,other_four_star,other_four_star,0
+O0801,M-NATO-FS-SWE-20250326,retained,recorded rank,other_four_star,other_four_star,0
+O0802,M-NATO-FS-SWE-202601,retained,recorded rank,other_four_star,other_four_star,0
+O0803,M-NATO-FS-SWE-20260304,retained,recorded rank,other_four_star,other_four_star,0
+O0804,M-NATO-FS-THA-20250826,retained,recorded rank,other_four_star,other_four_star,0
+O0805,M-NATO-FS-TUN-20160129,retained,recorded rank,other_four_star,other_four_star,0
+O0806,M-NATO-FS-TUN-20240415,retained,recorded rank,other_four_star,other_four_star,0
+O0807,M-NATO-FS-TUR-20000915,retained,recorded rank,other_four_star,other_four_star,0
+O0808,M-NATO-FS-TUR-20000915-2,retained,rank or title verified,other_four_star,other_four_star,1
+O0809,M-NATO-FS-TUR-20021009,retained,recorded rank,other_four_star,other_four_star,0
+O0810,M-NATO-FS-TUR-20120216,retained,recorded rank,other_four_star,other_four_star,0
+O0811,M-NATO-FS-TUR-20150421,retained,recorded rank,other_four_star,other_four_star,0
+O0812,M-NATO-FS-TUR-20150911,retained,recorded rank,other_four_star,other_four_star,0
+O0813,M-NATO-FS-TUR-20160822,retained,recorded rank,other_four_star,other_four_star,0
+O0814,M-NATO-FS-TUR-20171214,retained,recorded rank,other_four_star,other_four_star,0
+O0815,M-NATO-FS-TUR-20180801,retained,recorded rank,other_four_star,other_four_star,0
+O0816,M-NATO-FS-TUR-20190220,retained,recorded rank,other_four_star,other_four_star,0
+O0817,M-NATO-FS-TUR-20200130,retained,recorded rank,other_four_star,other_four_star,0
+O0818,M-NATO-FS-TUR-20200907,retained,recorded rank,other_four_star,other_four_star,0
+O0819,M-NATO-FS-TUR-20210908,retained,recorded rank,other_four_star,other_four_star,0
+O0820,M-NATO-FS-TUR-20221020,retained,recorded rank,other_four_star,other_four_star,0
+O0821,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0822,M-NATO-FS-TUR-20250528,retained,recorded rank,other_four_star,other_four_star,0
+O0823,M-NATO-FS-TUR-20250619,retained,recorded rank,other_four_star,other_four_star,0
+O0824,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0825,M-NATO-FS-UKR-20120905,retained,recorded rank,other_four_star,other_four_star,0
+O0826,M-NATO-FS-UKR-20141120,retained,recorded rank,other_four_star,other_four_star,0
+O0827,M-NATO-FS-UKR-20160422,retained,recorded rank,other_four_star,other_four_star,0
+O0828,M-NATO-FS-UKR-20180418,retained,recorded rank,other_four_star,other_four_star,0
+O0829,M-NATO-FS-UKR-20210406,retained,recorded rank,other_four_star,other_four_star,0
+O0830,M-NATO-FS-UKR-20240320,retained,recorded rank,other_four_star,other_four_star,0
+O0831,M-NATO-FS-UKR-20250207,retained,recorded rank,other_four_star,other_four_star,0
+O0832,M-NATO-FS-UKR-20260424,retained,recorded rank,other_four_star,other_four_star,0
+O0833,M-NATO-FS-UKR-20260603,retained,recorded rank,other_four_star,other_four_star,0
+O0834,M-NATO-FS-UKR-20261006,retained,recorded rank,other_four_star,other_four_star,0
+O0835,M-NATO-FS-USA-20021007,retained,recorded rank,other_four_star,other_four_star,0
+O0836,M-NATO-FS-USA-20110410,retained,recorded rank,other_four_star,other_four_star,0
+O0837,M-NATO-FS-USA-20120229,retained,recorded rank,other_four_star,other_four_star,0
+O0838,M-NATO-FS-USA-20120229-2,retained,recorded rank,other_four_star,other_four_star,0
+O0839,M-NATO-FS-USA-20120928,retained,recorded rank,other_four_star,other_four_star,0
+O0840,M-NATO-FS-USA-20140930,retained,recorded rank,other_four_star,other_four_star,0
+O0841,M-NATO-FS-USA-20180313,retained,recorded rank,other_four_star,other_four_star,0
+O0842,M-NATO-FS-USA-20190311,retained,recorded rank,other_four_star,other_four_star,0
+O0843,M-NATO-FS-USA-20210923,retained,recorded rank,other_four_star,other_four_star,0
+O0844,M-NATO-FS-USA-20230228,retained,recorded rank,other_four_star,other_four_star,0
+O0845,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0846,M-NATO-FS-USA-20240918,retained,recorded rank,other_four_star,other_four_star,0
+O0847,M-NATO-FS-USA-20250303,retained,recorded rank,other_four_star,other_four_star,0
+O0848,M-NATO-FS-USA-20250505,retained,recorded rank,other_four_star,other_four_star,0
+O0849,M-NATO-FS-XKX-20060803,retained,recorded rank,other_four_star,other_four_star,0
+O0850,M-NATO-FS-XKX-20250310,retained,recorded rank,other_four_star,other_four_star,0
+O0851,M-NATO-FS-XKX-20260427,retained,recorded rank,other_four_star,other_four_star,0
+O0852,M-PAK-AR-CHN-20160803,retained,different officers,army_chief,army_chief,0
+O0853,M-PRK-FS-CHN-20030421,retained,rank or title verified,other_four_star,other_four_star,1
+O0854,M-PRK-FS-CHN-20130522,retained,rank or title verified,other_four_star,other_four_star,1
+O0855,M-PRK-FS-CHN-20190816,retained,rank or title verified,other_four_star,other_four_star,1
+O0856,M-PRK-FS-KOR-20141004,retained,rank or title verified,other_four_star,other_four_star,1
+O0857,M-PRK-FS-USA-20001010,retained,rank or title verified,other_four_star,other_four_star,1
+O0858,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O0859,M-THA-FS-USA-202409,retained,recorded rank,other_four_star,other_four_star,0
+O0860,M-USA-FS-SGP-20230412,combined,same visit,air_chief,other_four_star,1
+O0861,M-USA-FS-SGP-20251118,combined,same visit,air_chief,other_four_star,1
+O0862,M-USA-FS-AFG-20021129,retained,recorded rank,other_four_star,other_four_star,0
+O0863,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0864,M-USA-FS-AFG-20050828,retained,rank or title verified,other_four_star,other_four_star,1
+O0865,M-USA-FS-AFG-20070920,retained,recorded rank,other_four_star,other_four_star,0
+O0866,M-USA-FS-AFG-20090120,retained,recorded rank,other_four_star,other_four_star,0
+O0867,M-USA-FS-AFG-20140826,retained,recorded rank,other_four_star,other_four_star,0
+O0868,M-USA-FS-AFG-20180213,retained,recorded rank,other_four_star,other_four_star,0
+O0869,M-USA-FS-AGO-202607,retained,recorded rank,other_four_star,other_four_star,0
+O0870,M-USA-FS-ALB-20140725,retained,recorded rank,other_four_star,other_four_star,0
+O0871,M-USA-FS-ALB-20210503,retained,recorded rank,other_four_star,other_four_star,0
+O0872,M-USA-FS-ALB-20230609,retained,recorded rank,other_four_star,other_four_star,0
+O0873,M-USA-FS-ARE-20131209,retained,recorded rank,other_four_star,other_four_star,0
+O0874,M-USA-FS-ARE-20150921,retained,recorded rank,other_four_star,other_four_star,0
+O0875,M-USA-FS-ARE-20190428,retained,recorded rank,other_four_star,other_four_star,0
+O0876,M-USA-FS-ARG-20020919,retained,rank or title verified,other_four_star,other_four_star,1
+O0877,M-USA-FS-ARG-20030617,retained,rank or title verified,other_four_star,other_four_star,1
+O0878,M-USA-FS-ARG-20050608,retained,rank or title verified,other_four_star,other_four_star,1
+O0879,M-USA-FS-ARG-20070412,retained,recorded rank,other_four_star,other_four_star,0
+O0880,M-USA-FS-ARG-20080508,retained,recorded rank,other_four_star,other_four_star,0
+O0881,M-USA-FS-ARG-20160629,retained,recorded rank,other_four_star,other_four_star,0
+O0882,M-USA-FS-ARG-20190624,retained,recorded rank,other_four_star,other_four_star,0
+O0883,M-USA-FS-ARG-20210408,retained,recorded rank,other_four_star,other_four_star,0
+O0884,M-USA-FS-ARG-20220426,retained,recorded rank,other_four_star,other_four_star,0
+O0885,M-USA-FS-ARG-20230417,retained,recorded rank,other_four_star,other_four_star,0
+O0886,M-USA-FS-ARG-20240403,retained,recorded rank,other_four_star,other_four_star,0
+O0887,M-USA-FS-ARG-20240807,retained,recorded rank,other_four_star,other_four_star,0
+O0888,M-USA-FS-ARG-20250429,retained,recorded rank,other_four_star,other_four_star,0
+O0889,M-USA-FS-ARG-20250820,retained,recorded rank,other_four_star,other_four_star,0
+O0890,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0891,M-USA-FS-ATG-20251014,retained,recorded rank,other_four_star,other_four_star,0
+O0892,M-USA-FS-AUS-20070921,retained,recorded rank,other_four_star,other_four_star,0
+O0893,M-USA-FS-AUS-20101210,retained,recorded rank,other_four_star,other_four_star,0
+O0894,M-USA-FS-AUS-20121114,retained,recorded rank,other_four_star,other_four_star,0
+O0895,M-USA-FS-AUS-201403,retained,rank or title verified,other_four_star,other_four_star,1
+O0896,M-USA-FS-AUS-201502,retained,rank or title verified,other_four_star,other_four_star,1
+O0897,M-USA-FS-AUS-202203,retained,recorded rank,other_four_star,other_four_star,0
+O0898,M-USA-FS-AUS-20220728,retained,recorded rank,other_four_star,other_four_star,0
+O0899,M-USA-FS-AUT-20220719,retained,recorded rank,other_four_star,other_four_star,0
+O0900,M-USA-FS-AUT-202401,retained,recorded rank,other_four_star,other_four_star,0
+O0901,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O0902,M-USA-FS-AZE-20040728,retained,recorded rank,other_four_star,other_four_star,0
+O0903,M-USA-FS-AZE-20060519,retained,recorded rank,other_four_star,other_four_star,0
+O0904,M-USA-FS-AZE-20060617,retained,recorded rank,other_four_star,other_four_star,0
+O0905,M-USA-FS-AZE-20110513,retained,recorded rank,other_four_star,other_four_star,0
+O0906,M-USA-FS-AZE-20140822,retained,recorded rank,other_four_star,other_four_star,0
+O0907,M-USA-FS-AZE-20161216,retained,recorded rank,other_four_star,other_four_star,0
+O0908,M-USA-FS-AZE-20181109,retained,recorded rank,other_four_star,other_four_star,0
+O0909,M-USA-FS-AZE-20251018,retained,recorded rank,other_four_star,other_four_star,0
+O0910,M-USA-FS-BEN-20210922,retained,recorded rank,other_four_star,other_four_star,0
+O0911,M-USA-FS-BEN-20240506,retained,recorded rank,other_four_star,other_four_star,0
+O0912,M-USA-FS-BEN-202502,retained,recorded rank,other_four_star,other_four_star,0
+O0913,M-USA-FS-BEN-20250916,retained,recorded rank,other_four_star,other_four_star,0
+O0914,M-USA-FS-BFA-201909,retained,recorded rank,other_four_star,other_four_star,0
+O0915,M-USA-FS-BGD-20050416,retained,recorded rank,other_four_star,other_four_star,0
+O0916,M-USA-FS-BGD-20260804,retained,recorded rank,other_four_star,other_four_star,0
+O0917,M-USA-FS-BGR-20111130,retained,recorded rank,other_four_star,other_four_star,0
+O0918,M-USA-FS-BGR-20120427,retained,recorded rank,other_four_star,other_four_star,0
+O0919,M-USA-FS-BGR-20170411,retained,recorded rank,other_four_star,other_four_star,0
+O0920,M-USA-FS-BGR-20210603,retained,rank or title verified,other_four_star,other_four_star,1
+O0921,M-USA-FS-BGR-20211104,retained,recorded rank,other_four_star,other_four_star,0
+O0922,M-USA-FS-BGR-20220806,retained,rank or title verified,other_four_star,other_four_star,1
+O0923,M-USA-FS-BGR-20240425,retained,recorded rank,other_four_star,other_four_star,0
+O0924,M-USA-FS-BHR-20000730,retained,rank or title verified,other_four_star,other_four_star,1
+O0925,M-USA-FS-BHR-20130922,retained,recorded rank,other_four_star,other_four_star,0
+O0926,M-USA-FS-BHR-20140515,retained,recorded rank,other_four_star,other_four_star,0
+O0927,M-USA-FS-BHR-20150903,retained,recorded rank,other_four_star,other_four_star,0
+O0928,M-USA-FS-BHR-20160224,retained,recorded rank,other_four_star,other_four_star,0
+O0929,M-USA-FS-BHR-20160512,retained,recorded rank,other_four_star,other_four_star,0
+O0930,M-USA-FS-BHR-20210126,retained,recorded rank,other_four_star,other_four_star,0
+O0931,M-USA-FS-BHR-20261220,retained,recorded rank,other_four_star,other_four_star,0
+O0932,M-USA-FS-BHS-20110209,retained,recorded rank,other_four_star,other_four_star,0
+O0933,M-USA-FS-BHS-20170630,retained,recorded rank,other_four_star,other_four_star,0
+O0934,M-USA-FS-BHS-20190613,retained,recorded rank,other_four_star,other_four_star,0
+O0935,M-USA-FS-BIH-202105,retained,recorded rank,other_four_star,other_four_star,0
+O0936,M-USA-FS-BLZ-20261125,retained,recorded rank,other_four_star,other_four_star,0
+O0937,M-USA-FS-BRA-20100330,retained,recorded rank,other_four_star,other_four_star,0
+O0938,M-USA-FS-BRA-20190211,retained,recorded rank,other_four_star,other_four_star,0
+O0939,M-USA-FS-BRA-20211123,retained,recorded rank,other_four_star,other_four_star,0
+O0940,M-USA-FS-BRA-20230524,retained,recorded rank,other_four_star,other_four_star,0
+O0941,M-USA-FS-BRA-20240522,retained,recorded rank,other_four_star,other_four_star,0
+O0942,M-USA-FS-BRA-20250520,retained,recorded rank,other_four_star,other_four_star,0
+O0943,M-USA-FS-BRB-20130806,retained,recorded rank,other_four_star,other_four_star,0
+O0944,M-USA-FS-BRB-20210413,retained,recorded rank,other_four_star,other_four_star,0
+O0945,M-USA-FS-BRB-20210810,retained,recorded rank,other_four_star,other_four_star,0
+O0946,M-USA-FS-BRB-20220405,retained,recorded rank,other_four_star,other_four_star,0
+O0947,M-USA-FS-BRB-20251014,retained,recorded rank,other_four_star,other_four_star,0
+O0948,M-USA-FS-BRN-20130204,retained,recorded rank,other_four_star,other_four_star,0
+O0949,M-USA-FS-BRN-201411,retained,recorded rank,other_four_star,other_four_star,0
+O0950,M-USA-FS-BRN-20160410,retained,recorded rank,other_four_star,other_four_star,0
+O0951,M-USA-FS-BRN-20180220,retained,recorded rank,other_four_star,other_four_star,0
+O0952,M-USA-FS-BRN-20190909,retained,recorded rank,other_four_star,other_four_star,0
+O0953,M-USA-FS-BRN-20220807,retained,recorded rank,other_four_star,other_four_star,0
+O0954,M-USA-FS-BRN-20260206,retained,recorded rank,other_four_star,other_four_star,0
+O0955,M-USA-FS-BRN-20260915,retained,recorded rank,other_four_star,other_four_star,0
+O0956,M-USA-FS-BWA-20100428,retained,recorded rank,other_four_star,other_four_star,0
+O0957,M-USA-FS-BWA-20211121,retained,recorded rank,other_four_star,other_four_star,0
+O0958,M-USA-FS-BWA-20220410,retained,recorded rank,other_four_star,other_four_star,0
+O0959,M-USA-FS-BWA-20240625,retained,recorded rank,other_four_star,other_four_star,0
+O0960,M-USA-FS-CAN-20260831,retained,recorded rank,other_four_star,other_four_star,0
+O0961,M-USA-FS-CHL-20051010,retained,recorded rank,other_four_star,other_four_star,0
+O0962,M-USA-FS-CHL-20070411,retained,recorded rank,other_four_star,other_four_star,0
+O0963,M-USA-FS-CHL-200708,retained,recorded rank,other_four_star,other_four_star,0
+O0964,M-USA-FS-CHL-20080505,retained,recorded rank,other_four_star,other_four_star,0
+O0965,M-USA-FS-CHL-200906,retained,recorded rank,other_four_star,other_four_star,0
+O0966,M-USA-FS-CHL-20190626,retained,recorded rank,other_four_star,other_four_star,0
+O0967,M-USA-FS-CHL-20221024,retained,recorded rank,other_four_star,other_four_star,0
+O0968,M-USA-FS-CHL-202406,retained,recorded rank,other_four_star,other_four_star,0
+O0969,M-USA-FS-CHL-20240827,retained,recorded rank,other_four_star,other_four_star,0
+O0970,M-USA-FS-CHL-20250315,retained,recorded rank,other_four_star,other_four_star,0
+O0971,M-USA-FS-CHN-20000227,retained,recorded rank,other_four_star,other_four_star,0
+O0972,M-USA-FS-CHN-20000731,retained,recorded rank,other_four_star,other_four_star,0
+O0973,M-USA-FS-CHN-20010314,retained,recorded rank,other_four_star,other_four_star,0
+O0974,M-USA-FS-CHN-20021212,retained,recorded rank,other_four_star,other_four_star,0
+O0975,M-USA-FS-CHN-20040721,retained,recorded rank,other_four_star,other_four_star,0
+O0976,M-USA-FS-CHN-20050906,retained,recorded rank,other_four_star,other_four_star,0
+O0977,M-USA-FS-CHN-20060509,retained,recorded rank,other_four_star,other_four_star,0
+O0978,M-USA-FS-CHN-20060821,retained,recorded rank,other_four_star,other_four_star,0
+O0979,M-USA-FS-CHN-20061112,retained,recorded rank,other_four_star,other_four_star,0
+O0980,M-USA-FS-CHN-20070512,retained,recorded rank,other_four_star,other_four_star,0
+O0981,M-USA-FS-CHN-20070723,retained,recorded rank,other_four_star,other_four_star,0
+O0982,M-USA-FS-CHN-20080113,retained,recorded rank,other_four_star,other_four_star,0
+O0983,M-USA-FS-CHN-20080329,retained,recorded rank,other_four_star,other_four_star,0
+O0984,M-USA-FS-CHN-20100525,retained,recorded rank,other_four_star,other_four_star,0
+O0985,M-USA-FS-CHN-20120502,retained,recorded rank,other_four_star,other_four_star,0
+O0986,M-USA-FS-CHN-20120625,retained,recorded rank,other_four_star,other_four_star,0
+O0987,M-USA-FS-CHN-20130528,retained,recorded rank,other_four_star,other_four_star,0
+O0988,M-USA-FS-CHN-20130924,retained,recorded rank,other_four_star,other_four_star,0
+O0989,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O0990,M-USA-FS-CHN-20140422,retained,recorded rank,other_four_star,other_four_star,0
+O0991,M-USA-FS-CHN-20140708,retained,recorded rank,other_four_star,other_four_star,0
+O0992,M-USA-FS-CHN-20141108,retained,recorded rank,other_four_star,other_four_star,0
+O0993,M-USA-FS-CHN-201511,retained,rank or title verified,other_four_star,other_four_star,1
+O0994,M-USA-FS-CHN-20170616,retained,recorded rank,other_four_star,other_four_star,0
+O0995,M-USA-FS-CIV-202109,retained,recorded rank,other_four_star,other_four_star,0
+O0996,M-USA-FS-CIV-20220225,retained,recorded rank,other_four_star,other_four_star,0
+O0997,M-USA-FS-CMR-200402,retained,recorded rank,other_four_star,other_four_star,0
+O0998,M-USA-FS-CMR-20141211,retained,recorded rank,other_four_star,other_four_star,0
+O0999,M-USA-FS-CMR-20250919,retained,recorded rank,other_four_star,other_four_star,0
+O1000,M-USA-FS-COD-20150112,retained,recorded rank,other_four_star,other_four_star,0
+O1001,M-USA-FS-COL-20130508,retained,recorded rank,other_four_star,other_four_star,0
+O1002,M-USA-FS-COL-201407,retained,recorded rank,other_four_star,other_four_star,0
+O1003,M-USA-FS-COL-201510,retained,rank or title verified,other_four_star,other_four_star,1
+O1004,M-USA-FS-COL-20160419,retained,recorded rank,other_four_star,other_four_star,0
+O1005,M-USA-FS-COL-201702,retained,recorded rank,other_four_star,other_four_star,0
+O1006,M-USA-FS-COL-20171211,retained,rank or title verified,other_four_star,other_four_star,1
+O1007,M-USA-FS-COL-20190422,retained,recorded rank,other_four_star,other_four_star,0
+O1008,M-USA-FS-COL-20190805,retained,recorded rank,other_four_star,other_four_star,0
+O1009,M-USA-FS-COL-20210620,retained,recorded rank,other_four_star,other_four_star,0
+O1010,M-USA-FS-COL-20230521,retained,recorded rank,other_four_star,other_four_star,0
+O1011,M-USA-FS-COL-20230721,retained,recorded rank,other_four_star,other_four_star,0
+O1012,M-USA-FS-COL-20240528,retained,recorded rank,other_four_star,other_four_star,0
+O1013,M-USA-FS-COL-20260827,retained,recorded rank,other_four_star,other_four_star,0
+O1014,M-USA-FS-COM-20090121,retained,recorded rank,other_four_star,other_four_star,0
+O1015,M-USA-FS-CPV-20180730,retained,recorded rank,other_four_star,other_four_star,0
+O1016,M-USA-FS-CRI-20140911,retained,recorded rank,other_four_star,other_four_star,0
+O1017,M-USA-FS-CRI-20190724,retained,recorded rank,other_four_star,other_four_star,0
+O1018,M-USA-FS-CRI-20201023,retained,recorded rank,other_four_star,other_four_star,0
+O1019,M-USA-FS-CRI-20230206,retained,recorded rank,other_four_star,other_four_star,0
+O1020,M-USA-FS-CRI-20230821,retained,recorded rank,other_four_star,other_four_star,0
+O1021,M-USA-FS-CRI-20240322,retained,recorded rank,other_four_star,other_four_star,0
+O1022,M-USA-FS-CYP-20261105,retained,recorded rank,other_four_star,other_four_star,0
+O1023,M-USA-FS-CZE-20090522,retained,recorded rank,other_four_star,other_four_star,0
+O1024,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1025,M-USA-FS-DJI-20010723,retained,recorded rank,other_four_star,other_four_star,0
+O1026,M-USA-FS-DJI-20220828,retained,recorded rank,other_four_star,other_four_star,0
+O1027,M-USA-FS-DOM-20091208,retained,recorded rank,other_four_star,other_four_star,0
+O1028,M-USA-FS-DOM-20100301,retained,rank or title verified,other_four_star,other_four_star,1
+O1029,M-USA-FS-DOM-20130807,retained,recorded rank,other_four_star,other_four_star,0
+O1030,M-USA-FS-DOM-20191108,retained,recorded rank,other_four_star,other_four_star,0
+O1031,M-USA-FS-DOM-20210420,retained,recorded rank,other_four_star,other_four_star,0
+O1032,M-USA-FS-DOM-20221130,retained,recorded rank,other_four_star,other_four_star,0
+O1033,M-USA-FS-DOM-20230621,retained,recorded rank,other_four_star,other_four_star,0
+O1034,M-USA-FS-DOM-20250807,retained,recorded rank,other_four_star,other_four_star,0
+O1035,M-USA-FS-DZA-20110907,retained,recorded rank,other_four_star,other_four_star,0
+O1036,M-USA-FS-DZA-201805,retained,recorded rank,other_four_star,other_four_star,0
+O1037,M-USA-FS-DZA-20210927,retained,recorded rank,other_four_star,other_four_star,0
+O1038,M-USA-FS-DZA-20230208,retained,recorded rank,other_four_star,other_four_star,0
+O1039,M-USA-FS-DZA-20240723,retained,recorded rank,other_four_star,other_four_star,0
+O1040,M-USA-FS-DZA-20250122,retained,recorded rank,other_four_star,other_four_star,0
+O1041,M-USA-FS-DZA-20250507,retained,recorded rank,other_four_star,other_four_star,0
+O1042,M-USA-FS-DZA-20260428,retained,recorded rank,other_four_star,other_four_star,0
+O1043,M-USA-FS-DZA-20260609,retained,recorded rank,other_four_star,other_four_star,0
+O1044,M-USA-FS-ECU-20190425,retained,recorded rank,other_four_star,other_four_star,0
+O1045,M-USA-FS-ECU-202109,retained,recorded rank,other_four_star,other_four_star,0
+O1046,M-USA-FS-ECU-20220913,retained,recorded rank,other_four_star,other_four_star,0
+O1047,M-USA-FS-ECU-20240124,retained,recorded rank,other_four_star,other_four_star,0
+O1048,M-USA-FS-ECU-20250923,retained,recorded rank,other_four_star,other_four_star,0
+O1049,M-USA-FS-ECU-20260301,retained,recorded rank,other_four_star,other_four_star,0
+O1050,M-USA-FS-ECU-20260827,retained,recorded rank,other_four_star,other_four_star,0
+O1051,M-USA-FS-EGY-20120718,retained,recorded rank,other_four_star,other_four_star,0
+O1052,M-USA-FS-EGY-20180908,retained,recorded rank,other_four_star,other_four_star,0
+O1053,M-USA-FS-EGY-20190611,retained,recorded rank,other_four_star,other_four_star,0
+O1054,M-USA-FS-EGY-20200127,retained,recorded rank,other_four_star,other_four_star,0
+O1055,M-USA-FS-EGY-20210614,retained,recorded rank,other_four_star,other_four_star,0
+O1056,M-USA-FS-EGY-20210912,retained,recorded rank,other_four_star,other_four_star,0
+O1057,M-USA-FS-EGY-20220209,retained,recorded rank,other_four_star,other_four_star,0
+O1058,M-USA-FS-EGY-20220509,retained,recorded rank,other_four_star,other_four_star,0
+O1059,M-USA-FS-EGY-20220911,retained,recorded rank,other_four_star,other_four_star,0
+O1060,M-USA-FS-EGY-20231019,retained,recorded rank,other_four_star,other_four_star,0
+O1061,M-USA-FS-EGY-20240507,retained,recorded rank,other_four_star,other_four_star,0
+O1062,M-USA-FS-EGY-20240718,retained,recorded rank,other_four_star,other_four_star,0
+O1063,M-USA-FS-EGY-20250720,retained,recorded rank,other_four_star,other_four_star,0
+O1064,M-USA-FS-EGY-20251204,retained,recorded rank,other_four_star,other_four_star,0
+O1065,M-USA-FS-ERI-20010716,retained,recorded rank,other_four_star,other_four_star,0
+O1066,M-USA-FS-ERI-20020313,retained,recorded rank,other_four_star,other_four_star,0
+O1067,M-USA-FS-ESP-201802,retained,recorded rank,other_four_star,other_four_star,0
+O1068,M-USA-FS-ESP-20190805,retained,recorded rank,other_four_star,other_four_star,0
+O1069,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O1070,M-USA-FS-ESP-202604,retained,recorded rank,other_four_star,other_four_star,0
+O1071,M-USA-FS-EST-20081114,retained,recorded rank,other_four_star,other_four_star,0
+O1072,M-USA-FS-EST-20250827,retained,recorded rank,other_four_star,other_four_star,0
+O1073,M-USA-FS-ETH-20160331,retained,recorded rank,other_four_star,other_four_star,0
+O1074,M-USA-FS-ETH-20191106,retained,recorded rank,other_four_star,other_four_star,0
+O1075,M-USA-FS-ETH-20250620,retained,recorded rank,other_four_star,other_four_star,0
+O1076,M-USA-FS-ETH-20251124,retained,recorded rank,other_four_star,other_four_star,0
+O1077,M-USA-FS-ETH-20260128,retained,recorded rank,other_four_star,other_four_star,0
+O1078,M-USA-FS-ETH-20260727,retained,recorded rank,other_four_star,other_four_star,0
+O1079,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1080,M-USA-FS-FJI-20200131,retained,recorded rank,other_four_star,other_four_star,0
+O1081,M-USA-FS-FJI-20230131,retained,recorded rank,other_four_star,other_four_star,0
+O1082,M-USA-FS-FJI-20230814,retained,recorded rank,other_four_star,other_four_star,0
+O1083,M-USA-FS-FRA-20090209,retained,recorded rank,other_four_star,other_four_star,0
+O1084,M-USA-FS-FRA-20230413,retained,recorded rank,other_four_star,other_four_star,0
+O1085,M-USA-FS-FRA-20230619,retained,rank or title verified,other_four_star,other_four_star,1
+O1086,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1087,M-USA-FS-FSM-20080408,retained,recorded rank,other_four_star,other_four_star,0
+O1088,M-USA-FS-FSM-20110223,retained,recorded rank,other_four_star,other_four_star,0
+O1089,M-USA-FS-FSM-20120803,retained,recorded rank,other_four_star,other_four_star,0
+O1090,M-USA-FS-FSM-20181210,retained,recorded rank,other_four_star,other_four_star,0
+O1091,M-USA-FS-FSM-20230317,retained,recorded rank,other_four_star,other_four_star,0
+O1092,M-USA-FS-FSM-20250501,retained,recorded rank,other_four_star,other_four_star,0
+O1093,M-USA-FS-GAB-20230119,retained,recorded rank,other_four_star,other_four_star,0
+O1094,M-USA-FS-GAB-202411,retained,recorded rank,other_four_star,other_four_star,0
+O1095,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1096,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1097,M-USA-FS-GHA-20210223,retained,recorded rank,other_four_star,other_four_star,0
+O1098,M-USA-FS-GHA-202109,retained,recorded rank,other_four_star,other_four_star,0
+O1099,M-USA-FS-GHA-202302,retained,recorded rank,other_four_star,other_four_star,0
+O1100,M-USA-FS-GHA-20260224,retained,recorded rank,other_four_star,other_four_star,0
+O1101,M-USA-FS-GHA-20260420,retained,recorded rank,other_four_star,other_four_star,0
+O1102,M-USA-FS-GRC-202105,retained,recorded rank,other_four_star,other_four_star,0
+O1103,M-USA-FS-GRD-20131025,retained,recorded rank,other_four_star,other_four_star,0
+O1104,M-USA-FS-GRD-20251014,retained,recorded rank,other_four_star,other_four_star,0
+O1105,M-USA-FS-GTM-201901,retained,recorded rank,other_four_star,other_four_star,0
+O1106,M-USA-FS-GTM-20201020,retained,recorded rank,other_four_star,other_four_star,0
+O1107,M-USA-FS-GTM-20210713,retained,recorded rank,other_four_star,other_four_star,0
+O1108,M-USA-FS-GTM-20240416,retained,recorded rank,other_four_star,other_four_star,0
+O1109,M-USA-FS-GTM-20241023,retained,recorded rank,other_four_star,other_four_star,0
+O1110,M-USA-FS-GTM-20250522,retained,recorded rank,other_four_star,other_four_star,0
+O1111,M-USA-FS-GTM-20260603,retained,recorded rank,other_four_star,other_four_star,0
+O1112,M-USA-FS-GTM-20261124,retained,recorded rank,other_four_star,other_four_star,0
+O1113,M-USA-FS-GUY-20171206,retained,recorded rank,other_four_star,other_four_star,0
+O1114,M-USA-FS-GUY-20220829,retained,recorded rank,other_four_star,other_four_star,0
+O1115,M-USA-FS-GUY-20230725,retained,recorded rank,other_four_star,other_four_star,0
+O1116,M-USA-FS-GUY-20231211,retained,recorded rank,other_four_star,other_four_star,0
+O1117,M-USA-FS-GUY-20251106,retained,recorded rank,other_four_star,other_four_star,0
+O1118,M-USA-FS-HND-20160122,retained,recorded rank,other_four_star,other_four_star,0
+O1119,M-USA-FS-HND-20190121,retained,recorded rank,other_four_star,other_four_star,0
+O1120,M-USA-FS-HND-20201019,retained,recorded rank,other_four_star,other_four_star,0
+O1121,M-USA-FS-HND-20220223,retained,recorded rank,other_four_star,other_four_star,0
+O1122,M-USA-FS-HND-20220629,retained,recorded rank,other_four_star,other_four_star,0
+O1123,M-USA-FS-HND-20230727,retained,recorded rank,other_four_star,other_four_star,0
+O1124,M-USA-FS-HND-20240617,retained,recorded rank,other_four_star,other_four_star,0
+O1125,M-USA-FS-HND-20260617,retained,recorded rank,other_four_star,other_four_star,0
+O1126,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O1127,M-USA-FS-HRV-20110912,retained,recorded rank,other_four_star,other_four_star,0
+O1128,M-USA-FS-HRV-20111122,retained,recorded rank,other_four_star,other_four_star,0
+O1129,M-USA-FS-HRV-202105,retained,recorded rank,other_four_star,other_four_star,0
+O1130,M-USA-FS-HTI-20100213,retained,recorded rank,other_four_star,other_four_star,0
+O1131,M-USA-FS-HTI-20210826,retained,recorded rank,other_four_star,other_four_star,0
+O1132,M-USA-FS-IDN-20040211,retained,recorded rank,other_four_star,other_four_star,0
+O1133,M-USA-FS-IDN-20220321,retained,recorded rank,other_four_star,other_four_star,0
+O1134,M-USA-FS-IDN-20240423,retained,recorded rank,other_four_star,other_four_star,0
+O1135,M-USA-FS-IDN-20240613,retained,recorded rank,other_four_star,other_four_star,0
+O1136,M-USA-FS-IDN-20240821,retained,recorded rank,other_four_star,other_four_star,0
+O1137,M-USA-FS-IDN-20251117,retained,recorded rank,other_four_star,other_four_star,0
+O1138,M-USA-FS-IDN-20260625,retained,recorded rank,other_four_star,other_four_star,0
+O1139,M-USA-FS-IND-20000920,retained,recorded rank,other_four_star,other_four_star,0
+O1140,M-USA-FS-IND-20011127,retained,recorded rank,other_four_star,other_four_star,0
+O1141,M-USA-FS-IND-200303,retained,rank or title verified,other_four_star,other_four_star,1
+O1142,M-USA-FS-IND-200401,retained,rank or title verified,other_four_star,other_four_star,1
+O1143,M-USA-FS-IND-200504,retained,recorded rank,other_four_star,other_four_star,0
+O1144,M-USA-FS-IND-20070822,retained,recorded rank,other_four_star,other_four_star,0
+O1145,M-USA-FS-IND-20090513,retained,recorded rank,other_four_star,other_four_star,0
+O1146,M-USA-FS-IND-20091203,retained,recorded rank,other_four_star,other_four_star,0
+O1147,M-USA-FS-IND-20100907,retained,recorded rank,other_four_star,other_four_star,0
+O1148,M-USA-FS-IND-20121011,retained,recorded rank,other_four_star,other_four_star,0
+O1149,M-USA-FS-IND-20150302,retained,recorded rank,other_four_star,other_four_star,0
+O1150,M-USA-FS-IND-20160302,retained,recorded rank,other_four_star,other_four_star,0
+O1151,M-USA-FS-IND-201812,retained,recorded rank,other_four_star,other_four_star,0
+O1152,M-USA-FS-IND-201901,retained,recorded rank,other_four_star,other_four_star,0
+O1153,M-USA-FS-IND-20210730,retained,recorded rank,other_four_star,other_four_star,0
+O1154,M-USA-FS-IND-20210825,retained,recorded rank,other_four_star,other_four_star,0
+O1155,M-USA-FS-IND-20211013,retained,recorded rank,other_four_star,other_four_star,0
+O1156,M-USA-FS-IND-20220225,retained,recorded rank,other_four_star,other_four_star,0
+O1157,M-USA-FS-IND-20230303,retained,recorded rank,other_four_star,other_four_star,0
+O1158,M-USA-FS-IND-202503,retained,recorded rank,other_four_star,other_four_star,0
+O1159,M-USA-FS-IND-20261003,retained,recorded rank,other_four_star,other_four_star,0
+O1160,M-USA-FS-IRL-20240116,retained,recorded rank,other_four_star,other_four_star,0
+O1161,M-USA-FS-IRQ-20030720,retained,recorded rank,other_four_star,other_four_star,0
+O1162,M-USA-FS-IRQ-20061113,retained,recorded rank,other_four_star,other_four_star,0
+O1163,M-USA-FS-IRQ-20070325,retained,recorded rank,other_four_star,other_four_star,0
+O1164,M-USA-FS-IRQ-20160416,retained,recorded rank,other_four_star,other_four_star,0
+O1165,M-USA-FS-IRQ-20160713,retained,recorded rank,other_four_star,other_four_star,0
+O1166,M-USA-FS-IRQ-20161025,retained,recorded rank,other_four_star,other_four_star,0
+O1167,M-USA-FS-IRQ-20170511,retained,recorded rank,other_four_star,other_four_star,0
+O1168,M-USA-FS-IRQ-20170817,retained,recorded rank,other_four_star,other_four_star,0
+O1169,M-USA-FS-IRQ-20221214,retained,recorded rank,other_four_star,other_four_star,0
+O1170,M-USA-FS-IRQ-20250721,retained,recorded rank,other_four_star,other_four_star,0
+O1171,M-USA-FS-IRQ-20250902,retained,recorded rank,other_four_star,other_four_star,0
+O1172,M-USA-FS-ISL-20100922,retained,recorded rank,other_four_star,other_four_star,0
+O1173,M-USA-FS-ISL-20151030,retained,recorded rank,other_four_star,other_four_star,0
+O1174,M-USA-FS-ISR-20110926,retained,recorded rank,other_four_star,other_four_star,0
+O1175,M-USA-FS-ISR-20210128,retained,recorded rank,other_four_star,other_four_star,0
+O1176,M-USA-FS-ISR-20220717,retained,rank or title verified,other_four_star,other_four_star,1
+O1177,M-USA-FS-ISR-20231017,retained,recorded rank,other_four_star,other_four_star,0
+O1178,M-USA-FS-ISR-20250703,retained,recorded rank,other_four_star,other_four_star,0
+O1179,M-USA-FS-ISR-20260125,retained,recorded rank,other_four_star,other_four_star,0
+O1180,M-USA-FS-ITA-201111,retained,recorded rank,other_four_star,other_four_star,0
+O1181,M-USA-FS-ITA-2022,retained,rank or title verified,other_four_star,other_four_star,1
+O1182,M-USA-FS-ITA-20230302,retained,recorded rank,other_four_star,other_four_star,0
+O1183,M-USA-FS-JAM-20220120,retained,recorded rank,other_four_star,other_four_star,0
+O1184,M-USA-FS-JAM-20230607,retained,recorded rank,other_four_star,other_four_star,0
+O1185,M-USA-FS-JAM-20250509,retained,recorded rank,other_four_star,other_four_star,0
+O1186,M-USA-FS-JOR-20000802,retained,rank or title verified,other_four_star,other_four_star,1
+O1187,M-USA-FS-JOR-20160120,retained,recorded rank,other_four_star,other_four_star,0
+O1188,M-USA-FS-JOR-20161121,retained,recorded rank,other_four_star,other_four_star,0
+O1189,M-USA-FS-JOR-20180128,retained,recorded rank,other_four_star,other_four_star,0
+O1190,M-USA-FS-JOR-20190905,retained,recorded rank,other_four_star,other_four_star,0
+O1191,M-USA-FS-JOR-20220519,retained,recorded rank,other_four_star,other_four_star,0
+O1192,M-USA-FS-JOR-20241209,retained,recorded rank,other_four_star,other_four_star,0
+O1193,M-USA-FS-JOR-20250901,retained,recorded rank,other_four_star,other_four_star,0
+O1194,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1195,M-USA-FS-JOR-20260211,retained,recorded rank,other_four_star,other_four_star,0
+O1196,M-USA-FS-JPN-20020128,retained,recorded rank,other_four_star,other_four_star,0
+O1197,M-USA-FS-JPN-20110125,retained,recorded rank,other_four_star,other_four_star,0
+O1198,M-USA-FS-JPN-20150612,retained,recorded rank,other_four_star,other_four_star,0
+O1199,M-USA-FS-JPN-20160216,retained,recorded rank,other_four_star,other_four_star,0
+O1200,M-USA-FS-JPN-20170516,retained,recorded rank,other_four_star,other_four_star,0
+O1201,M-USA-FS-JPN-20191031,retained,recorded rank,other_four_star,other_four_star,0
+O1202,M-USA-FS-JPN-20201023,retained,recorded rank,other_four_star,other_four_star,0
+O1203,M-USA-FS-JPN-20201118,retained,recorded rank,other_four_star,other_four_star,0
+O1204,M-USA-FS-JPN-20210412,retained,recorded rank,other_four_star,other_four_star,0
+O1205,M-USA-FS-JPN-20210830,retained,recorded rank,other_four_star,other_four_star,0
+O1206,M-USA-FS-JPN-20211109,retained,recorded rank,other_four_star,other_four_star,0
+O1207,M-USA-FS-JPN-20211111,retained,recorded rank,other_four_star,other_four_star,0
+O1208,M-USA-FS-JPN-20220624,retained,recorded rank,other_four_star,other_four_star,0
+O1209,M-USA-FS-JPN-20220902,retained,recorded rank,other_four_star,other_four_star,0
+O1210,M-USA-FS-JPN-20221105,retained,recorded rank,other_four_star,other_four_star,0
+O1211,M-USA-FS-JPN-20230325,retained,rank or title verified,other_four_star,other_four_star,1
+O1212,M-USA-FS-JPN-20230418,retained,recorded rank,other_four_star,other_four_star,0
+O1213,M-USA-FS-JPN-20230420,retained,recorded rank,other_four_star,other_four_star,0
+O1214,M-USA-FS-JPN-20230421,retained,recorded rank,other_four_star,other_four_star,0
+O1215,M-USA-FS-JPN-20230515,retained,recorded rank,other_four_star,other_four_star,0
+O1216,M-USA-FS-JPN-20230904,retained,recorded rank,other_four_star,other_four_star,0
+O1217,M-USA-FS-JPN-20230928,retained,recorded rank,other_four_star,other_four_star,0
+O1218,M-USA-FS-JPN-20231218,retained,recorded rank,other_four_star,other_four_star,0
+O1219,M-USA-FS-JPN-20231219,retained,recorded rank,other_four_star,other_four_star,0
+O1220,M-USA-FS-JPN-20240415,retained,recorded rank,other_four_star,other_four_star,0
+O1221,M-USA-FS-JPN-20240424,retained,recorded rank,other_four_star,other_four_star,0
+O1222,M-USA-FS-JPN-20240529,retained,recorded rank,other_four_star,other_four_star,0
+O1223,M-USA-FS-JPN-20241007,retained,recorded rank,other_four_star,other_four_star,0
+O1224,M-USA-FS-JPN-20241021,retained,recorded rank,other_four_star,other_four_star,0
+O1225,M-USA-FS-JPN-20250321,retained,recorded rank,other_four_star,other_four_star,0
+O1226,M-USA-FS-JPN-20250520,retained,recorded rank,other_four_star,other_four_star,0
+O1227,M-USA-FS-JPN-20250606,retained,recorded rank,other_four_star,other_four_star,0
+O1228,M-USA-FS-JPN-20250910,retained,recorded rank,other_four_star,other_four_star,0
+O1229,M-USA-FS-JPN-20251027,retained,recorded rank,other_four_star,other_four_star,0
+O1230,M-USA-FS-JPN-20260414,retained,recorded rank,other_four_star,other_four_star,0
+O1231,M-USA-FS-JPN-20260428,retained,recorded rank,other_four_star,other_four_star,0
+O1232,M-USA-FS-JPN-20260817,retained,recorded rank,other_four_star,other_four_star,0
+O1233,M-USA-FS-KAZ-20020821,retained,recorded rank,other_four_star,other_four_star,0
+O1234,M-USA-FS-KAZ-20040802,retained,recorded rank,other_four_star,other_four_star,0
+O1235,M-USA-FS-KAZ-20051103,retained,recorded rank,other_four_star,other_four_star,0
+O1236,M-USA-FS-KAZ-20060724,retained,recorded rank,other_four_star,other_four_star,0
+O1237,M-USA-FS-KAZ-20090113,retained,recorded rank,other_four_star,other_four_star,0
+O1238,M-USA-FS-KAZ-20090504,retained,rank or title verified,other_four_star,other_four_star,1
+O1239,M-USA-FS-KAZ-20090813,retained,recorded rank,other_four_star,other_four_star,0
+O1240,M-USA-FS-KAZ-20100405,retained,recorded rank,other_four_star,other_four_star,0
+O1241,M-USA-FS-KAZ-20101118,retained,recorded rank,other_four_star,other_four_star,0
+O1242,M-USA-FS-KAZ-20210913,retained,recorded rank,other_four_star,other_four_star,0
+O1243,M-USA-FS-KEN-20200213,retained,recorded rank,other_four_star,other_four_star,0
+O1244,M-USA-FS-KEN-20220410,retained,recorded rank,other_four_star,other_four_star,0
+O1245,M-USA-FS-KEN-20220828,retained,recorded rank,other_four_star,other_four_star,0
+O1246,M-USA-FS-KEN-202401,retained,recorded rank,other_four_star,other_four_star,0
+O1247,M-USA-FS-KEN-20240912,retained,recorded rank,other_four_star,other_four_star,0
+O1248,M-USA-FS-KEN-20241125,retained,recorded rank,other_four_star,other_four_star,0
+O1249,M-USA-FS-KEN-202505,retained,recorded rank,other_four_star,other_four_star,0
+O1250,M-USA-FS-KEN-20250903,retained,recorded rank,other_four_star,other_four_star,0
+O1251,M-USA-FS-KEN-20260728,retained,recorded rank,other_four_star,other_four_star,0
+O1252,M-USA-FS-KGZ-20010516,retained,recorded rank,other_four_star,other_four_star,0
+O1253,M-USA-FS-KGZ-20020123,retained,recorded rank,other_four_star,other_four_star,0
+O1254,M-USA-FS-KGZ-200208,retained,recorded rank,other_four_star,other_four_star,0
+O1255,M-USA-FS-KGZ-20030812,retained,recorded rank,other_four_star,other_four_star,0
+O1256,M-USA-FS-KGZ-20040728,retained,recorded rank,other_four_star,other_four_star,0
+O1257,M-USA-FS-KGZ-20051101,retained,recorded rank,other_four_star,other_four_star,0
+O1258,M-USA-FS-KGZ-20060725,retained,recorded rank,other_four_star,other_four_star,0
+O1259,M-USA-FS-KGZ-20071105,retained,recorded rank,other_four_star,other_four_star,0
+O1260,M-USA-FS-KGZ-20100310,retained,recorded rank,other_four_star,other_four_star,0
+O1261,M-USA-FS-KHM-20060717,retained,recorded rank,other_four_star,other_four_star,0
+O1262,M-USA-FS-KHM-20070820,retained,recorded rank,other_four_star,other_four_star,0
+O1263,M-USA-FS-KHM-20250224,retained,recorded rank,other_four_star,other_four_star,0
+O1264,M-USA-FS-KHM-20260126,retained,recorded rank,other_four_star,other_four_star,0
+O1265,M-USA-FS-KHM-20260807,retained,recorded rank,other_four_star,other_four_star,0
+O1266,M-USA-FS-KIR-20130717,retained,recorded rank,other_four_star,other_four_star,0
+O1267,M-USA-FS-KNA-20150609,retained,recorded rank,other_four_star,other_four_star,0
+O1268,M-USA-FS-KOR-20020128,retained,recorded rank,other_four_star,other_four_star,0
+O1269,M-USA-FS-KOR-20110224,retained,recorded rank,other_four_star,other_four_star,0
+O1270,M-USA-FS-KOR-20161101,retained,recorded rank,other_four_star,other_four_star,0
+O1271,M-USA-FS-KOR-20170820,retained,recorded rank,other_four_star,other_four_star,0
+O1272,M-USA-FS-KOR-20170821,retained,rank or title verified,other_four_star,other_four_star,1
+O1273,M-USA-FS-KOR-20171027,retained,recorded rank,other_four_star,other_four_star,0
+O1274,M-USA-FS-KOR-20171109,retained,rank or title verified,other_four_star,other_four_star,1
+O1275,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1276,M-USA-FS-KOR-20181108,retained,recorded rank,other_four_star,other_four_star,0
+O1277,M-USA-FS-KOR-20190328,retained,recorded rank,other_four_star,other_four_star,0
+O1278,M-USA-FS-KOR-20190607,retained,recorded rank,other_four_star,other_four_star,0
+O1279,M-USA-FS-KOR-20191114,retained,recorded rank,other_four_star,other_four_star,0
+O1280,M-USA-FS-KOR-20191203,retained,recorded rank,other_four_star,other_four_star,0
+O1281,M-USA-FS-KOR-20200129,retained,rank or title verified,other_four_star,other_four_star,1
+O1282,M-USA-FS-KOR-20200202,retained,recorded rank,other_four_star,other_four_star,0
+O1283,M-USA-FS-KOR-20201019,retained,recorded rank,other_four_star,other_four_star,0
+O1284,M-USA-FS-KOR-20210524,retained,rank or title verified,other_four_star,other_four_star,1
+O1285,M-USA-FS-KOR-20210603,retained,recorded rank,other_four_star,other_four_star,0
+O1286,M-USA-FS-KOR-20210610,retained,recorded rank,other_four_star,other_four_star,0
+O1287,M-USA-FS-KOR-20210714,retained,rank or title verified,other_four_star,other_four_star,1
+O1288,M-USA-FS-KOR-20211201,retained,recorded rank,other_four_star,other_four_star,0
+O1289,M-USA-FS-KOR-20220221,retained,recorded rank,other_four_star,other_four_star,0
+O1290,M-USA-FS-KOR-20220621,retained,recorded rank,other_four_star,other_four_star,0
+O1291,M-USA-FS-KOR-20220818,retained,recorded rank,other_four_star,other_four_star,0
+O1292,M-USA-FS-KOR-20221007,retained,recorded rank,other_four_star,other_four_star,0
+O1293,M-USA-FS-KOR-20230511,retained,recorded rank,other_four_star,other_four_star,0
+O1294,M-USA-FS-KOR-20230829,retained,recorded rank,other_four_star,other_four_star,0
+O1295,M-USA-FS-KOR-202310,retained,recorded rank,other_four_star,other_four_star,0
+O1296,M-USA-FS-KOR-20231112,retained,recorded rank,other_four_star,other_four_star,0
+O1297,M-USA-FS-KOR-20240411,retained,recorded rank,other_four_star,other_four_star,0
+O1298,M-USA-FS-KOR-20240418,retained,recorded rank,other_four_star,other_four_star,0
+O1299,M-USA-FS-KOR-20240422,retained,recorded rank,other_four_star,other_four_star,0
+O1300,M-USA-FS-KOR-20240530,retained,recorded rank,other_four_star,other_four_star,0
+O1301,M-USA-FS-KOR-20241009,retained,recorded rank,other_four_star,other_four_star,0
+O1302,M-USA-FS-KOR-20241220,retained,recorded rank,other_four_star,other_four_star,0
+O1303,M-USA-FS-KOR-20250327,retained,recorded rank,other_four_star,other_four_star,0
+O1304,M-USA-FS-KOR-20250609,retained,recorded rank,other_four_star,other_four_star,0
+O1305,M-USA-FS-KOR-20250711,retained,recorded rank,other_four_star,other_four_star,0
+O1306,M-USA-FS-KOR-20250914,retained,recorded rank,other_four_star,other_four_star,0
+O1307,M-USA-FS-KOR-20251103,retained,recorded rank,other_four_star,other_four_star,0
+O1308,M-USA-FS-KOR-20260415,retained,recorded rank,other_four_star,other_four_star,0
+O1309,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1310,M-USA-FS-KWT-20030123,retained,recorded rank,other_four_star,other_four_star,0
+O1311,M-USA-FS-KWT-20141127,retained,recorded rank,other_four_star,other_four_star,0
+O1312,M-USA-FS-KWT-20160821,retained,recorded rank,other_four_star,other_four_star,0
+O1313,M-USA-FS-KWT-20170119,retained,rank or title verified,other_four_star,other_four_star,1
+O1314,M-USA-FS-KWT-20170604,retained,recorded rank,other_four_star,other_four_star,0
+O1315,M-USA-FS-KWT-20170619,retained,recorded rank,other_four_star,other_four_star,0
+O1316,M-USA-FS-KWT-20171211,retained,recorded rank,other_four_star,other_four_star,0
+O1317,M-USA-FS-KWT-20180123,retained,recorded rank,other_four_star,other_four_star,0
+O1318,M-USA-FS-KWT-20180912,retained,recorded rank,other_four_star,other_four_star,0
+O1319,M-USA-FS-KWT-20190424,retained,recorded rank,other_four_star,other_four_star,0
+O1320,M-USA-FS-KWT-20220719,retained,recorded rank,other_four_star,other_four_star,0
+O1321,M-USA-FS-KWT-20240417,retained,recorded rank,other_four_star,other_four_star,0
+O1322,M-USA-FS-KWT-20250724,retained,rank or title verified,other_four_star,other_four_star,1
+O1323,M-USA-FS-KWT-20250914,retained,recorded rank,other_four_star,other_four_star,0
+O1324,M-USA-FS-KWT-20261220,retained,recorded rank,other_four_star,other_four_star,0
+O1325,M-USA-FS-LAO-20010114,retained,recorded rank,other_four_star,other_four_star,0
+O1326,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O1327,M-USA-FS-LBN-20070829,retained,recorded rank,other_four_star,other_four_star,0
+O1328,M-USA-FS-LBN-20081202,retained,recorded rank,other_four_star,other_four_star,0
+O1329,M-USA-FS-LBN-201012,retained,recorded rank,other_four_star,other_four_star,0
+O1330,M-USA-FS-LBN-201605,retained,recorded rank,other_four_star,other_four_star,0
+O1331,M-USA-FS-LBN-201606,retained,rank or title verified,other_four_star,other_four_star,1
+O1332,M-USA-FS-LBN-201609,retained,recorded rank,other_four_star,other_four_star,0
+O1333,M-USA-FS-LBN-20170227,retained,rank or title verified,other_four_star,other_four_star,1
+O1334,M-USA-FS-LBN-20170607,retained,recorded rank,other_four_star,other_four_star,0
+O1335,M-USA-FS-LBN-20171213,retained,recorded rank,other_four_star,other_four_star,0
+O1336,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O1337,M-USA-FS-LBN-20190122,retained,recorded rank,other_four_star,other_four_star,0
+O1338,,excluded,rank or post outside scope,other_four_star,other_senior_officer,0
+O1339,M-USA-FS-LBN-20200708,retained,recorded rank,other_four_star,other_four_star,0
+O1340,M-USA-FS-LBN-20210315,retained,recorded rank,other_four_star,other_four_star,0
+O1341,M-USA-FS-LBN-20220520,retained,recorded rank,other_four_star,other_four_star,0
+O1342,M-USA-FS-LBN-20241212,retained,recorded rank,other_four_star,other_four_star,0
+O1343,M-USA-FS-LBN-20250113,retained,recorded rank,other_four_star,other_four_star,0
+O1344,M-USA-FS-LBN-20260629,retained,recorded rank,other_four_star,other_four_star,0
+O1345,M-USA-FS-LBR-20080829,retained,recorded rank,other_four_star,other_four_star,0
+O1346,M-USA-FS-LBR-20100324,retained,recorded rank,other_four_star,other_four_star,0
+O1347,M-USA-FS-LBR-202411,retained,recorded rank,other_four_star,other_four_star,0
+O1348,M-USA-FS-LBY-20200622,retained,recorded rank,other_four_star,other_four_star,0
+O1349,M-USA-FS-LBY-20210928,retained,recorded rank,other_four_star,other_four_star,0
+O1350,M-USA-FS-LBY-20240829,retained,recorded rank,other_four_star,other_four_star,0
+O1351,M-USA-FS-LBY-20251201,retained,recorded rank,other_four_star,other_four_star,0
+O1352,M-USA-FS-LKA-20241010,retained,recorded rank,other_four_star,other_four_star,0
+O1353,M-USA-FS-LKA-20250319,retained,recorded rank,other_four_star,other_four_star,0
+O1354,M-USA-FS-LKA-20260219,retained,recorded rank,other_four_star,other_four_star,0
+O1355,M-USA-FS-LKA-20260623,retained,recorded rank,other_four_star,other_four_star,0
+O1356,M-USA-FS-LTU-20151023,retained,recorded rank,other_four_star,other_four_star,0
+O1357,M-USA-FS-LTU-20210629,retained,recorded rank,other_four_star,other_four_star,0
+O1358,M-USA-FS-LTU-20210922,retained,recorded rank,other_four_star,other_four_star,0
+O1359,M-USA-FS-LTU-20230915,retained,recorded rank,other_four_star,other_four_star,0
+O1360,M-USA-FS-LTU-20250610,retained,recorded rank,other_four_star,other_four_star,0
+O1361,M-USA-FS-LTU-20260603,retained,recorded rank,other_four_star,other_four_star,0
+O1362,M-USA-FS-LTU-20260701,retained,recorded rank,other_four_star,other_four_star,0
+O1363,M-USA-FS-LVA-20061031,retained,recorded rank,other_four_star,other_four_star,0
+O1364,M-USA-FS-LVA-20061122,retained,recorded rank,other_four_star,other_four_star,0
+O1365,M-USA-FS-LVA-20090506,retained,rank or title verified,other_four_star,other_four_star,1
+O1366,M-USA-FS-LVA-20100505,retained,rank or title verified,other_four_star,other_four_star,1
+O1367,M-USA-FS-LVA-20140818,retained,recorded rank,other_four_star,other_four_star,0
+O1368,M-USA-FS-LVA-20160412,retained,rank or title verified,other_four_star,other_four_star,1
+O1369,M-USA-FS-LVA-20170914,retained,recorded rank,other_four_star,other_four_star,0
+O1370,M-USA-FS-LVA-20210628,retained,recorded rank,other_four_star,other_four_star,0
+O1371,M-USA-FS-LVA-20250910,retained,recorded rank,other_four_star,other_four_star,0
+O1372,M-USA-FS-LVA-20260603,retained,recorded rank,other_four_star,other_four_star,0
+O1373,M-USA-FS-MAR-200402,retained,recorded rank,other_four_star,other_four_star,0
+O1374,M-USA-FS-MAR-20180528,retained,recorded rank,other_four_star,other_four_star,0
+O1375,M-USA-FS-MAR-20190828,retained,recorded rank,other_four_star,other_four_star,0
+O1376,M-USA-FS-MAR-20221017,retained,recorded rank,other_four_star,other_four_star,0
+O1377,M-USA-FS-MAR-20240221,retained,recorded rank,other_four_star,other_four_star,0
+O1378,M-USA-FS-MAR-20251020,retained,recorded rank,other_four_star,other_four_star,0
+O1379,M-USA-FS-MAR-20261130,retained,recorded rank,other_four_star,other_four_star,0
+O1380,M-USA-FS-MDG-20090120,retained,recorded rank,other_four_star,other_four_star,0
+O1381,M-USA-FS-MDV-20101215,retained,rank or title verified,other_four_star,other_four_star,0
+O1382,M-USA-FS-MDV-20240121,retained,recorded rank,other_four_star,other_four_star,0
+O1383,M-USA-FS-MEX-20131125,retained,rank or title verified,other_four_star,other_four_star,1
+O1384,M-USA-FS-MEX-20160429,retained,rank or title verified,other_four_star,other_four_star,1
+O1385,M-USA-FS-MEX-20170424,retained,recorded rank,other_four_star,other_four_star,0
+O1386,M-USA-FS-MEX-20170424-2,retained,recorded rank,other_four_star,other_four_star,0
+O1387,M-USA-FS-MEX-20170711,retained,rank or title verified,other_four_star,other_four_star,1
+O1388,M-USA-FS-MEX-20220712,retained,rank or title verified,other_four_star,other_four_star,1
+O1389,M-USA-FS-MEX-20251119,retained,rank or title verified,other_four_star,other_four_star,1
+O1390,M-USA-FS-MEX-20260719,retained,rank or title verified,other_four_star,other_four_star,1
+O1391,M-USA-FS-MHL-20070829,retained,recorded rank,other_four_star,other_four_star,0
+O1392,M-USA-FS-MHL-20250918,retained,recorded rank,other_four_star,other_four_star,0
+O1393,M-USA-FS-MKD-202105,retained,recorded rank,other_four_star,other_four_star,0
+O1394,M-USA-FS-MLI-20190916,retained,recorded rank,other_four_star,other_four_star,0
+O1395,M-USA-FS-MLI-20201118,retained,recorded rank,other_four_star,other_four_star,0
+O1396,M-USA-FS-MLI-20261110,retained,recorded rank,other_four_star,other_four_star,0
+O1397,M-USA-FS-MMR-20080512,retained,recorded rank,other_four_star,other_four_star,0
+O1398,M-USA-FS-MNG-20000314,retained,recorded rank,other_four_star,other_four_star,0
+O1399,M-USA-FS-MNG-20040726,retained,recorded rank,other_four_star,other_four_star,0
+O1400,M-USA-FS-MNG-20190521,retained,recorded rank,other_four_star,other_four_star,0
+O1401,M-USA-FS-MOZ-20211116,retained,recorded rank,other_four_star,other_four_star,0
+O1402,M-USA-FS-MOZ-20230816,retained,recorded rank,other_four_star,other_four_star,0
+O1403,M-USA-FS-MRT-20110711,retained,recorded rank,other_four_star,other_four_star,0
+O1404,M-USA-FS-MRT-20120927,retained,recorded rank,other_four_star,other_four_star,0
+O1405,M-USA-FS-MRT-20130226,retained,recorded rank,other_four_star,other_four_star,0
+O1406,M-USA-FS-MRT-20150202,retained,recorded rank,other_four_star,other_four_star,0
+O1407,M-USA-FS-MRT-20231023,retained,recorded rank,other_four_star,other_four_star,0
+O1408,M-USA-FS-MRT-20241120,retained,recorded rank,other_four_star,other_four_star,0
+O1409,M-USA-FS-MUS-20090817,retained,recorded rank,other_four_star,other_four_star,0
+O1410,M-USA-FS-MYS-20020128,retained,recorded rank,other_four_star,other_four_star,0
+O1411,M-USA-FS-MYS-20220329,retained,recorded rank,other_four_star,other_four_star,0
+O1412,M-USA-FS-MYS-20251027,retained,recorded rank,other_four_star,other_four_star,0
+O1413,M-USA-FS-NAM-20100429,retained,recorded rank,other_four_star,other_four_star,0
+O1414,M-USA-FS-NER-20151013,retained,recorded rank,other_four_star,other_four_star,0
+O1415,M-USA-FS-NER-20161031,retained,rank or title verified,other_four_star,other_four_star,1
+O1416,M-USA-FS-NER-20180124,retained,recorded rank,other_four_star,other_four_star,0
+O1417,M-USA-FS-NER-20190918,retained,recorded rank,other_four_star,other_four_star,0
+O1418,M-USA-FS-NER-202011,retained,recorded rank,other_four_star,other_four_star,0
+O1419,M-USA-FS-NER-20220628,retained,recorded rank,other_four_star,other_four_star,0
+O1420,M-USA-FS-NGA-200402,retained,recorded rank,other_four_star,other_four_star,0
+O1421,M-USA-FS-NGA-201702,retained,recorded rank,other_four_star,other_four_star,0
+O1422,M-USA-FS-NGA-20210225,retained,recorded rank,other_four_star,other_four_star,0
+O1423,M-USA-FS-NGA-202411,retained,recorded rank,other_four_star,other_four_star,0
+O1424,M-USA-FS-NGA-20260208,retained,recorded rank,other_four_star,other_four_star,0
+O1425,M-USA-FS-NOR-202108,retained,recorded rank,other_four_star,other_four_star,0
+O1426,M-USA-FS-NOR-20220325,retained,recorded rank,other_four_star,other_four_star,0
+O1427,M-USA-FS-NPL-20220609,retained,recorded rank,other_four_star,other_four_star,0
+O1428,M-USA-FS-NZL-202506,retained,recorded rank,other_four_star,other_four_star,0
+O1429,M-USA-FS-NZL-202507,retained,recorded rank,other_four_star,other_four_star,0
+O1430,M-USA-FS-OMN-20040321,retained,rank or title verified,other_four_star,other_four_star,1
+O1431,M-USA-FS-OMN-20110223,retained,recorded rank,other_four_star,other_four_star,0
+O1432,M-USA-FS-OMN-20110223-2,retained,recorded rank,other_four_star,other_four_star,0
+O1433,M-USA-FS-OMN-20110223-3,retained,recorded rank,other_four_star,other_four_star,0
+O1434,M-USA-FS-OMN-20160510,retained,recorded rank,other_four_star,other_four_star,0
+O1435,M-USA-FS-OMN-20170822,retained,recorded rank,other_four_star,other_four_star,0
+O1436,M-USA-FS-OMN-20200202,retained,recorded rank,other_four_star,other_four_star,0
+O1437,M-USA-FS-OMN-20210221,retained,recorded rank,other_four_star,other_four_star,0
+O1438,M-USA-FS-OMN-20220619,retained,rank or title verified,other_four_star,other_four_star,1
+O1439,M-USA-FS-OMN-20221018,retained,recorded rank,other_four_star,other_four_star,0
+O1440,M-USA-FS-OMN-20250427,retained,recorded rank,other_four_star,other_four_star,0
+O1441,M-USA-FS-PAK-20011029,retained,recorded rank,other_four_star,other_four_star,0
+O1442,M-USA-FS-PAK-20020318,retained,recorded rank,other_four_star,other_four_star,0
+O1443,M-USA-FS-PAK-20021017,retained,recorded rank,other_four_star,other_four_star,0
+O1444,M-USA-FS-PAK-20030127,retained,recorded rank,other_four_star,other_four_star,0
+O1445,M-USA-FS-PAK-20030722,retained,recorded rank,other_four_star,other_four_star,0
+O1446,M-USA-FS-PAK-20040730,retained,recorded rank,other_four_star,other_four_star,0
+O1447,M-USA-FS-PAK-20041130,retained,recorded rank,other_four_star,other_four_star,0
+O1448,M-USA-FS-PAK-20050720,retained,recorded rank,other_four_star,other_four_star,0
+O1449,M-USA-FS-PAK-20070616,retained,recorded rank,other_four_star,other_four_star,0
+O1450,M-USA-FS-PAK-20080122,retained,recorded rank,other_four_star,other_four_star,0
+O1451,M-USA-FS-PAK-20081102,retained,recorded rank,other_four_star,other_four_star,0
+O1452,M-USA-FS-PAK-20090120,retained,recorded rank,other_four_star,other_four_star,0
+O1453,M-USA-FS-PAK-20100105,retained,recorded rank,other_four_star,other_four_star,0
+O1454,M-USA-FS-PAK-20100503,retained,recorded rank,other_four_star,other_four_star,0
+O1455,M-USA-FS-PAK-20100614,retained,recorded rank,other_four_star,other_four_star,0
+O1456,M-USA-FS-PAK-20100712,retained,recorded rank,other_four_star,other_four_star,0
+O1457,M-USA-FS-PAK-20101213,retained,recorded rank,other_four_star,other_four_star,0
+O1458,M-USA-FS-PAK-20110407,retained,recorded rank,other_four_star,other_four_star,0
+O1459,M-USA-FS-PAK-20110713,retained,recorded rank,other_four_star,other_four_star,0
+O1460,M-USA-FS-PAK-20110924,retained,recorded rank,other_four_star,other_four_star,0
+O1461,M-USA-FS-PAK-20111125,retained,recorded rank,other_four_star,other_four_star,0
+O1462,M-USA-FS-PAK-20120328,retained,recorded rank,other_four_star,other_four_star,0
+O1463,M-USA-FS-PAK-20120328-2,retained,recorded rank,other_four_star,other_four_star,0
+O1464,M-USA-FS-PAK-20120512,retained,recorded rank,other_four_star,other_four_star,0
+O1465,M-USA-FS-PAK-20120627,retained,recorded rank,other_four_star,other_four_star,0
+O1466,M-USA-FS-PAK-201208,retained,recorded rank,other_four_star,other_four_star,0
+O1467,M-USA-FS-PAK-20120802,retained,recorded rank,other_four_star,other_four_star,0
+O1468,M-USA-FS-PAK-20130401,retained,recorded rank,other_four_star,other_four_star,0
+O1469,M-USA-FS-PAK-20140219,retained,recorded rank,other_four_star,other_four_star,0
+O1470,M-USA-FS-PAK-20140320,retained,recorded rank,other_four_star,other_four_star,0
+O1471,M-USA-FS-PAK-20140501,retained,recorded rank,other_four_star,other_four_star,0
+O1472,M-USA-FS-PAK-20141223,retained,recorded rank,other_four_star,other_four_star,0
+O1473,M-USA-FS-PAK-20150112,retained,recorded rank,other_four_star,other_four_star,0
+O1474,M-USA-FS-PAK-20160321,retained,recorded rank,other_four_star,other_four_star,0
+O1475,M-USA-FS-PAK-20160720,retained,recorded rank,other_four_star,other_four_star,0
+O1476,M-USA-FS-PAK-20170116,retained,recorded rank,other_four_star,other_four_star,0
+O1477,M-USA-FS-PAK-20170818,retained,recorded rank,other_four_star,other_four_star,0
+O1478,M-USA-FS-PAK-20181227,retained,rank or title verified,other_four_star,other_four_star,1
+O1479,M-USA-FS-PAK-20200414,retained,recorded rank,other_four_star,other_four_star,0
+O1480,M-USA-FS-PAK-20200911,retained,recorded rank,other_four_star,other_four_star,0
+O1481,M-USA-FS-PAK-20220819,retained,recorded rank,other_four_star,other_four_star,0
+O1482,M-USA-FS-PAK-20221215,retained,recorded rank,other_four_star,other_four_star,0
+O1483,M-USA-FS-PAN-20220613,retained,recorded rank,other_four_star,other_four_star,0
+O1484,M-USA-FS-PAN-20221018,retained,recorded rank,other_four_star,other_four_star,0
+O1485,M-USA-FS-PAN-20230720,retained,recorded rank,other_four_star,other_four_star,0
+O1486,M-USA-FS-PAN-20240202,retained,recorded rank,other_four_star,other_four_star,0
+O1487,M-USA-FS-PAN-20250220,retained,recorded rank,other_four_star,other_four_star,0
+O1488,M-USA-FS-PAN-20250819,retained,recorded rank,other_four_star,other_four_star,0
+O1489,M-USA-FS-PAN-20260331,retained,recorded rank,other_four_star,other_four_star,0
+O1490,M-USA-FS-PAN-20260812,retained,recorded rank,other_four_star,other_four_star,0
+O1491,M-USA-FS-PER-20170822,retained,recorded rank,other_four_star,other_four_star,0
+O1492,M-USA-FS-PER-20190826,retained,recorded rank,other_four_star,other_four_star,0
+O1493,M-USA-FS-PER-20221026,retained,recorded rank,other_four_star,other_four_star,0
+O1494,M-USA-FS-PER-20230914,retained,recorded rank,other_four_star,other_four_star,0
+O1495,M-USA-FS-PER-20250319,retained,recorded rank,other_four_star,other_four_star,0
+O1496,M-USA-FS-PHL-20020415,retained,recorded rank,other_four_star,other_four_star,0
+O1497,M-USA-FS-PHL-20020516,retained,recorded rank,other_four_star,other_four_star,0
+O1498,M-USA-FS-PHL-20040627,retained,recorded rank,other_four_star,other_four_star,0
+O1499,M-USA-FS-PHL-20050329,retained,recorded rank,other_four_star,other_four_star,0
+O1500,M-USA-FS-PHL-20070626,retained,recorded rank,other_four_star,other_four_star,0
+O1501,M-USA-FS-PHL-20100818,retained,recorded rank,other_four_star,other_four_star,0
+O1502,M-USA-FS-PHL-20120716,retained,recorded rank,other_four_star,other_four_star,0
+O1503,M-USA-FS-PHL-20150825,retained,recorded rank,other_four_star,other_four_star,0
+O1504,M-USA-FS-PHL-20210910,retained,recorded rank,other_four_star,other_four_star,0
+O1505,M-USA-FS-PHL-20260508,retained,recorded rank,other_four_star,other_four_star,0
+O1506,M-USA-FS-PLW-201602,retained,recorded rank,other_four_star,other_four_star,0
+O1507,M-USA-FS-PLW-20210728,retained,recorded rank,other_four_star,other_four_star,0
+O1508,M-USA-FS-PLW-20260528,retained,recorded rank,other_four_star,other_four_star,0
+O1509,M-USA-FS-PNG-20160113,retained,recorded rank,other_four_star,other_four_star,0
+O1510,M-USA-FS-PNG-20230129,retained,recorded rank,other_four_star,other_four_star,0
+O1511,M-USA-FS-PNG-20261115,retained,recorded rank,other_four_star,other_four_star,0
+O1512,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1513,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1514,M-USA-FS-POL-20260707,retained,recorded rank,other_four_star,other_four_star,0
+O1515,M-USA-FS-PRT-20260505,retained,recorded rank,other_four_star,other_four_star,0
+O1516,M-USA-FS-PRY-20231211,retained,recorded rank,other_four_star,other_four_star,0
+O1517,M-USA-FS-QAT-20130919,retained,recorded rank,other_four_star,other_four_star,0
+O1518,M-USA-FS-QAT-20140327,retained,recorded rank,other_four_star,other_four_star,0
+O1519,M-USA-FS-QAT-20150124,retained,recorded rank,other_four_star,other_four_star,0
+O1520,M-USA-FS-QAT-20151206,retained,recorded rank,other_four_star,other_four_star,0
+O1521,M-USA-FS-QAT-20160125,retained,rank or title verified,other_four_star,other_four_star,1
+O1522,M-USA-FS-QAT-20160417,retained,recorded rank,other_four_star,other_four_star,0
+O1523,M-USA-FS-QAT-20160808,retained,recorded rank,other_four_star,other_four_star,0
+O1524,M-USA-FS-QAT-20170723,retained,recorded rank,other_four_star,other_four_star,0
+O1525,M-USA-FS-QAT-20180211,retained,recorded rank,other_four_star,other_four_star,0
+O1526,M-USA-FS-QAT-20180726,retained,recorded rank,other_four_star,other_four_star,0
+O1527,M-USA-FS-QAT-20190819,retained,recorded rank,other_four_star,other_four_star,0
+O1528,M-USA-FS-QAT-20200410,retained,recorded rank,other_four_star,other_four_star,0
+O1529,M-USA-FS-QAT-20201015,retained,recorded rank,other_four_star,other_four_star,0
+O1530,M-USA-FS-QAT-20201028,retained,recorded rank,other_four_star,other_four_star,0
+O1531,M-USA-FS-QAT-20210314,retained,recorded rank,other_four_star,other_four_star,0
+O1532,M-USA-FS-QAT-20210819,retained,recorded rank,other_four_star,other_four_star,0
+O1533,M-USA-FS-QAT-20211021,retained,recorded rank,other_four_star,other_four_star,0
+O1534,M-USA-FS-QAT-20220302,retained,recorded rank,other_four_star,other_four_star,0
+O1535,M-USA-FS-QAT-20221020,retained,rank or title verified,other_four_star,other_four_star,1
+O1536,M-USA-FS-QAT-20230522,retained,recorded rank,other_four_star,other_four_star,0
+O1537,M-USA-FS-QAT-20231115,retained,rank or title verified,other_four_star,other_four_star,1
+O1538,M-USA-FS-QAT-20240418,retained,recorded rank,other_four_star,other_four_star,0
+O1539,M-USA-FS-QAT-20241118,retained,recorded rank,other_four_star,other_four_star,0
+O1540,M-USA-FS-QAT-20250831,retained,recorded rank,other_four_star,other_four_star,0
+O1541,M-USA-FS-QAT-20250913,retained,recorded rank,other_four_star,other_four_star,0
+O1542,M-USA-FS-QAT-20251103,retained,recorded rank,other_four_star,other_four_star,0
+O1543,M-USA-FS-QAT-20251202,retained,recorded rank,other_four_star,other_four_star,0
+O1544,M-USA-FS-ROU-20030305,retained,rank or title verified,other_four_star,other_four_star,1
+O1545,M-USA-FS-ROU-20041110,retained,recorded rank,other_four_star,other_four_star,0
+O1546,M-USA-FS-ROU-20060221,retained,rank or title verified,other_four_star,other_four_star,1
+O1547,M-USA-FS-ROU-20060718,retained,rank or title verified,other_four_star,other_four_star,1
+O1548,M-USA-FS-ROU-20070313,retained,rank or title verified,other_four_star,other_four_star,1
+O1549,M-USA-FS-ROU-20070829,retained,rank or title verified,other_four_star,other_four_star,1
+O1550,M-USA-FS-ROU-20071031,retained,rank or title verified,other_four_star,other_four_star,1
+O1551,M-USA-FS-ROU-20081013,retained,rank or title verified,other_four_star,other_four_star,1
+O1552,M-USA-FS-ROU-20090824,retained,rank or title verified,other_four_star,other_four_star,1
+O1553,M-USA-FS-ROU-20120814,retained,rank or title verified,other_four_star,other_four_star,1
+O1554,M-USA-FS-ROU-20130430,retained,rank or title verified,other_four_star,other_four_star,1
+O1555,M-USA-FS-ROU-20151127,retained,rank or title verified,other_four_star,other_four_star,1
+O1556,M-USA-FS-ROU-20170411,retained,recorded rank,other_four_star,other_four_star,0
+O1557,M-USA-FS-ROU-20221123,retained,rank or title verified,other_four_star,other_four_star,1
+O1558,M-USA-FS-ROU-20221217,retained,recorded rank,other_four_star,other_four_star,0
+O1559,M-USA-FS-ROU-20230427,retained,rank or title verified,other_four_star,other_four_star,1
+O1560,,excluded,deputy or vice office,other_four_star,other_senior_officer,0
+O1561,M-USA-FS-ROU-20251112,retained,recorded rank,other_four_star,other_four_star,0
+O1562,M-USA-FS-RUS-20020320,retained,recorded rank,other_four_star,other_four_star,0
+O1563,M-USA-FS-RWA-20110109,retained,recorded rank,other_four_star,other_four_star,0
+O1564,M-USA-FS-SAU-20140105,retained,recorded rank,other_four_star,other_four_star,0
+O1565,M-USA-FS-SAU-20151207,retained,recorded rank,other_four_star,other_four_star,0
+O1566,M-USA-FS-SAU-20160127,retained,recorded rank,other_four_star,other_four_star,0
+O1567,M-USA-FS-SAU-20160511,retained,recorded rank,other_four_star,other_four_star,0
+O1568,M-USA-FS-SAU-20211021,retained,recorded rank,other_four_star,other_four_star,0
+O1569,M-USA-FS-SAU-202205,retained,recorded rank,other_four_star,other_four_star,0
+O1570,M-USA-FS-SAU-20230517,retained,recorded rank,other_four_star,other_four_star,0
+O1571,M-USA-FS-SAU-20250405,retained,recorded rank,other_four_star,other_four_star,0
+O1572,M-USA-FS-SAU-20250917,retained,recorded rank,other_four_star,other_four_star,0
+O1573,M-USA-FS-SAU-20260813,retained,recorded rank,other_four_star,other_four_star,0
+O1574,M-USA-FS-SAU-20260914,retained,recorded rank,other_four_star,other_four_star,0
+O1575,M-USA-FS-SAU-20261118,retained,recorded rank,other_four_star,other_four_star,0
+O1576,M-USA-FS-SEN-20180730,retained,recorded rank,other_four_star,other_four_star,0
+O1577,M-USA-FS-SEN-202011,retained,recorded rank,other_four_star,other_four_star,0
+O1578,M-USA-FS-SEN-20210426,retained,recorded rank,other_four_star,other_four_star,0
+O1579,M-USA-FS-SEN-202302,retained,recorded rank,other_four_star,other_four_star,0
+O1580,M-USA-FS-SEN-20261112,retained,recorded rank,other_four_star,other_four_star,0
+O1581,M-USA-FS-SGP-20020128,retained,recorded rank,other_four_star,other_four_star,0
+O1582,M-USA-FS-SGP-20051114,retained,recorded rank,other_four_star,other_four_star,0
+O1583,M-USA-FS-SGP-20060220,retained,rank or title verified,other_four_star,other_four_star,1
+O1584,M-USA-FS-SGP-20060310,retained,recorded rank,other_four_star,other_four_star,0
+O1585,M-USA-FS-SGP-20071119,retained,recorded rank,other_four_star,other_four_star,0
+O1586,M-USA-FS-SGP-20071202,retained,recorded rank,other_four_star,other_four_star,0
+O1587,M-USA-FS-SGP-20081126,retained,recorded rank,other_four_star,other_four_star,0
+O1588,M-USA-FS-SGP-20100304,retained,recorded rank,other_four_star,other_four_star,0
+O1589,M-USA-FS-SGP-20130531,retained,rank or title verified,other_four_star,other_four_star,1
+O1590,M-USA-FS-SGP-20130722,retained,recorded rank,other_four_star,other_four_star,0
+O1591,M-USA-FS-SGP-20140105,retained,recorded rank,other_four_star,other_four_star,0
+O1592,M-USA-FS-SGP-20140120,retained,recorded rank,other_four_star,other_four_star,0
+O1593,M-USA-FS-SGP-20140530,retained,recorded rank,other_four_star,other_four_star,0
+O1594,M-USA-FS-SGP-20140907,retained,recorded rank,other_four_star,other_four_star,0
+O1595,M-USA-FS-SGP-20150529,retained,recorded rank,other_four_star,other_four_star,0
+O1596,M-USA-FS-SGP-20150927,retained,recorded rank,other_four_star,other_four_star,0
+O1597,M-USA-FS-SGP-20170826,retained,recorded rank,other_four_star,other_four_star,0
+O1598,M-USA-FS-SGP-20171017,retained,recorded rank,other_four_star,other_four_star,0
+O1599,M-USA-FS-SGP-20180314,retained,recorded rank,other_four_star,other_four_star,0
+O1600,M-USA-FS-SGP-20190318,retained,recorded rank,other_four_star,other_four_star,0
+O1601,M-USA-FS-SGP-201906,retained,recorded rank,other_four_star,other_four_star,0
+O1602,M-USA-FS-SGP-20190603,retained,recorded rank,other_four_star,other_four_star,0
+O1603,M-USA-FS-SGP-20191024,retained,recorded rank,other_four_star,other_four_star,0
+O1604,M-USA-FS-SGP-20210416,retained,recorded rank,other_four_star,other_four_star,0
+O1605,M-USA-FS-SGP-20210707,retained,recorded rank,other_four_star,other_four_star,0
+O1606,M-USA-FS-SGP-20210718,retained,recorded rank,other_four_star,other_four_star,0
+O1607,M-USA-FS-SGP-20220320,retained,recorded rank,other_four_star,other_four_star,0
+O1608,M-USA-FS-SGP-20230321,retained,recorded rank,other_four_star,other_four_star,0
+O1609,M-USA-FS-SGP-20230412,retained,combined reports,other_four_star,other_four_star,0
+O1610,M-USA-FS-SGP-20230602,retained,recorded rank,other_four_star,other_four_star,0
+O1611,M-USA-FS-SGP-20240306,retained,recorded rank,other_four_star,other_four_star,0
+O1612,M-USA-FS-SGP-20240531,retained,recorded rank,other_four_star,other_four_star,0
+O1613,M-USA-FS-SGP-2025,retained,recorded rank,other_four_star,other_four_star,0
+O1614,M-USA-FS-SGP-20250322,retained,recorded rank,other_four_star,other_four_star,0
+O1615,M-USA-FS-SGP-20250503,retained,recorded rank,other_four_star,other_four_star,0
+O1616,M-USA-FS-SGP-20251118,retained,combined reports,other_four_star,other_four_star,0
+O1617,M-USA-FS-SGP-20260121,retained,recorded rank,other_four_star,other_four_star,0
+O1618,M-USA-FS-SGP-20260427,retained,recorded rank,other_four_star,other_four_star,0
+O1619,M-USA-FS-SGP-20260529,retained,recorded rank,other_four_star,other_four_star,0
+O1620,M-USA-FS-SLB-20110628,retained,recorded rank,other_four_star,other_four_star,0
+O1621,M-USA-FS-SLB-20120807,retained,recorded rank,other_four_star,other_four_star,0
+O1622,M-USA-FS-SLB-20120807-2,retained,recorded rank,other_four_star,other_four_star,0
+O1623,M-USA-FS-SLB-201601,retained,recorded rank,other_four_star,other_four_star,0
+O1624,M-USA-FS-SLB-20170807,retained,recorded rank,other_four_star,other_four_star,0
+O1625,M-USA-FS-SLV-20190125,retained,recorded rank,other_four_star,other_four_star,0
+O1626,M-USA-FS-SLV-20201021,retained,recorded rank,other_four_star,other_four_star,0
+O1627,M-USA-FS-SOM-20190807,retained,recorded rank,other_four_star,other_four_star,0
+O1628,M-USA-FS-SOM-20220525,retained,recorded rank,other_four_star,other_four_star,0
+O1629,M-USA-FS-SOM-20220828,retained,recorded rank,other_four_star,other_four_star,0
+O1630,M-USA-FS-SOM-20230621,retained,recorded rank,other_four_star,other_four_star,0
+O1631,M-USA-FS-SOM-20260729,retained,recorded rank,other_four_star,other_four_star,0
+O1632,M-USA-FS-SRB-20230607,retained,recorded rank,other_four_star,other_four_star,0
+O1633,M-USA-FS-SRB-20240621,retained,recorded rank,other_four_star,other_four_star,0
+O1634,M-USA-FS-SRB-20241217,retained,recorded rank,other_four_star,other_four_star,0
+O1635,M-USA-FS-SUR-20220831,retained,recorded rank,other_four_star,other_four_star,0
+O1636,M-USA-FS-SVN-20240507,retained,rank or title verified,other_four_star,other_four_star,1
+O1637,M-USA-FS-SYR-20160521,retained,recorded rank,other_four_star,other_four_star,0
+O1638,M-USA-FS-SYR-20250912,retained,recorded rank,other_four_star,other_four_star,0
+O1639,M-USA-FS-SYR-20251007,retained,recorded rank,other_four_star,other_four_star,0
+O1640,M-USA-FS-TCD-202011,retained,recorded rank,other_four_star,other_four_star,0
+O1641,M-USA-FS-TCD-202209,retained,recorded rank,other_four_star,other_four_star,0
+O1642,M-USA-FS-TCD-20240109,retained,recorded rank,other_four_star,other_four_star,0
+O1643,M-USA-FS-TGO-20210922,retained,recorded rank,other_four_star,other_four_star,0
+O1644,M-USA-FS-TGO-20230726,retained,recorded rank,other_four_star,other_four_star,0
+O1645,M-USA-FS-THA-20131206,retained,rank or title verified,other_four_star,other_four_star,1
+O1646,M-USA-FS-THA-201705,retained,recorded rank,other_four_star,other_four_star,0
+O1647,M-USA-FS-THA-20170605,retained,recorded rank,other_four_star,other_four_star,0
+O1648,M-USA-FS-THA-20180213,retained,recorded rank,other_four_star,other_four_star,0
+O1649,M-USA-FS-THA-20240117,retained,recorded rank,other_four_star,other_four_star,0
+O1650,M-USA-FS-THA-20250826,retained,recorded rank,other_four_star,other_four_star,0
+O1651,M-USA-FS-TJK-20011031,retained,recorded rank,other_four_star,other_four_star,0
+O1652,M-USA-FS-TJK-20020124,retained,recorded rank,other_four_star,other_four_star,0
+O1653,M-USA-FS-TJK-20020826,retained,recorded rank,other_four_star,other_four_star,0
+O1654,M-USA-FS-TJK-20030811,retained,recorded rank,other_four_star,other_four_star,0
+O1655,M-USA-FS-TJK-20050824,retained,recorded rank,other_four_star,other_four_star,0
+O1656,M-USA-FS-TJK-20070619,retained,recorded rank,other_four_star,other_four_star,0
+O1657,M-USA-FS-TJK-20071106,retained,recorded rank,other_four_star,other_four_star,0
+O1658,M-USA-FS-TJK-20080122,retained,recorded rank,other_four_star,other_four_star,0
+O1659,M-USA-FS-TJK-20130730,retained,rank or title verified,other_four_star,other_four_star,1
+O1660,M-USA-FS-TJK-20131122,retained,rank or title verified,other_four_star,other_four_star,1
+O1661,M-USA-FS-TJK-20140731,retained,recorded rank,other_four_star,other_four_star,0
+O1662,M-USA-FS-TJK-20150827,retained,recorded rank,other_four_star,other_four_star,0
+O1663,M-USA-FS-TJK-20160615,retained,recorded rank,other_four_star,other_four_star,0
+O1664,M-USA-FS-TJK-20170425,retained,rank or title verified,other_four_star,other_four_star,1
+O1665,M-USA-FS-TJK-20180511,retained,recorded rank,other_four_star,other_four_star,0
+O1666,M-USA-FS-TJK-20201022,retained,recorded rank,other_four_star,other_four_star,0
+O1667,M-USA-FS-TJK-20220615,retained,rank or title verified,other_four_star,other_four_star,1
+O1668,M-USA-FS-TKM-200208,retained,recorded rank,other_four_star,other_four_star,0
+O1669,M-USA-FS-TKM-20070620,retained,recorded rank,other_four_star,other_four_star,0
+O1670,M-USA-FS-TKM-20080125,retained,recorded rank,other_four_star,other_four_star,0
+O1671,M-USA-FS-TKM-20120330,retained,recorded rank,other_four_star,other_four_star,0
+O1672,M-USA-FS-TLS-202302,retained,recorded rank,other_four_star,other_four_star,0
+O1673,M-USA-FS-TLS-20250403,retained,recorded rank,other_four_star,other_four_star,0
+O1674,M-USA-FS-TON-201602,retained,recorded rank,other_four_star,other_four_star,0
+O1675,M-USA-FS-TON-20220915,retained,recorded rank,other_four_star,other_four_star,0
+O1676,M-USA-FS-TON-202611,retained,recorded rank,other_four_star,other_four_star,0
+O1677,M-USA-FS-TTO-20130206,retained,recorded rank,other_four_star,other_four_star,0
+O1678,M-USA-FS-TTO-20180426,retained,recorded rank,other_four_star,other_four_star,0
+O1679,M-USA-FS-TTO-20210810,retained,recorded rank,other_four_star,other_four_star,0
+O1680,M-USA-FS-TTO-202412,retained,recorded rank,other_four_star,other_four_star,0
+O1681,M-USA-FS-TTO-202505,retained,recorded rank,other_four_star,other_four_star,0
+O1682,M-USA-FS-TUN-20190516,retained,recorded rank,other_four_star,other_four_star,0
+O1683,M-USA-FS-TUN-20200909,retained,recorded rank,other_four_star,other_four_star,0
+O1684,M-USA-FS-TUN-20210928,retained,recorded rank,other_four_star,other_four_star,0
+O1685,M-USA-FS-TUN-20221019,retained,recorded rank,other_four_star,other_four_star,0
+O1686,M-USA-FS-TUN-20230919,retained,recorded rank,other_four_star,other_four_star,0
+O1687,M-USA-FS-TUN-20240828,retained,recorded rank,other_four_star,other_four_star,0
+O1688,M-USA-FS-TUN-20251112,retained,recorded rank,other_four_star,other_four_star,0
+O1689,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O1690,M-USA-FS-TUN-20260608,retained,recorded rank,other_four_star,other_four_star,0
+O1691,M-USA-FS-TUN-20260722,retained,recorded rank,other_four_star,other_four_star,0
+O1692,M-USA-FS-TUR-20081024,retained,recorded rank,other_four_star,other_four_star,0
+O1693,M-USA-FS-TUR-20090701,retained,recorded rank,other_four_star,other_four_star,0
+O1694,M-USA-FS-TUR-20120213,retained,recorded rank,other_four_star,other_four_star,0
+O1695,M-USA-FS-TUR-20160523,retained,recorded rank,other_four_star,other_four_star,0
+O1696,M-USA-FS-TUR-20171214-2,retained,recorded rank,other_four_star,other_four_star,0
+O1697,M-USA-FS-TUR-20250522,retained,recorded rank,other_four_star,other_four_star,0
+O1698,M-USA-FS-TWN-20010401,retained,recorded rank,other_four_star,other_four_star,0
+O1699,M-USA-FS-TZA-20210728,retained,recorded rank,other_four_star,other_four_star,0
+O1700,M-USA-FS-UGA-20080409,retained,recorded rank,other_four_star,other_four_star,0
+O1701,M-USA-FS-URY-20021017,retained,rank or title verified,other_four_star,other_four_star,1
+O1702,M-USA-FS-URY-20050623,retained,rank or title verified,other_four_star,other_four_star,1
+O1703,M-USA-FS-URY-200712,retained,recorded rank,other_four_star,other_four_star,0
+O1704,M-USA-FS-URY-20100505,retained,recorded rank,other_four_star,other_four_star,0
+O1705,M-USA-FS-URY-20210406,retained,recorded rank,other_four_star,other_four_star,0
+O1706,M-USA-FS-URY-20240205,retained,recorded rank,other_four_star,other_four_star,0
+O1707,M-USA-FS-URY-20250611,retained,recorded rank,other_four_star,other_four_star,0
+O1708,M-USA-FS-UZB-20020122,retained,recorded rank,other_four_star,other_four_star,0
+O1709,M-USA-FS-UZB-200208,retained,recorded rank,other_four_star,other_four_star,0
+O1710,M-USA-FS-UZB-20030813,retained,recorded rank,other_four_star,other_four_star,0
+O1711,M-USA-FS-UZB-20040726,retained,recorded rank,other_four_star,other_four_star,0
+O1712,M-USA-FS-UZB-20080124,retained,recorded rank,other_four_star,other_four_star,0
+O1713,,excluded,rank or post outside scope,other_four_star,other_senior_officer,1
+O1714,M-USA-FS-UZB-20090217,retained,recorded rank,other_four_star,other_four_star,0
+O1715,M-USA-FS-UZB-20090818,retained,recorded rank,other_four_star,other_four_star,0
+O1716,M-USA-FS-UZB-20100406,retained,recorded rank,other_four_star,other_four_star,0
+O1717,M-USA-FS-UZB-20120329,retained,recorded rank,other_four_star,other_four_star,0
+O1718,M-USA-FS-UZB-20150727,retained,recorded rank,other_four_star,other_four_star,0
+O1719,M-USA-FS-UZB-20160614,retained,recorded rank,other_four_star,other_four_star,0
+O1720,M-USA-FS-UZB-20170426,retained,recorded rank,other_four_star,other_four_star,0
+O1721,M-USA-FS-UZB-20180512,retained,recorded rank,other_four_star,other_four_star,0
+O1722,M-USA-FS-UZB-20190220,retained,recorded rank,other_four_star,other_four_star,0
+O1723,M-USA-FS-UZB-20201020,retained,recorded rank,other_four_star,other_four_star,0
+O1724,M-USA-FS-UZB-20220614,retained,recorded rank,other_four_star,other_four_star,0
+O1725,M-USA-FS-UZB-20230926,retained,recorded rank,other_four_star,other_four_star,0
+O1726,M-USA-FS-VEN-20260219,retained,recorded rank,other_four_star,other_four_star,0
+O1727,M-USA-FS-VEN-20260523,retained,recorded rank,other_four_star,other_four_star,0
+O1728,M-USA-FS-VNM-20020128,retained,recorded rank,other_four_star,other_four_star,0
+O1729,M-USA-FS-VNM-20040210,retained,recorded rank,other_four_star,other_four_star,0
+O1730,M-USA-FS-VNM-20060713,retained,recorded rank,other_four_star,other_four_star,0
+O1731,M-USA-FS-VNM-20100304,retained,recorded rank,other_four_star,other_four_star,0
+O1732,M-USA-FS-VNM-20100607,retained,recorded rank,other_four_star,other_four_star,0
+O1733,M-USA-FS-VNM-20131210,retained,rank or title verified,other_four_star,other_four_star,1
+O1734,M-USA-FS-VNM-20140317,retained,recorded rank,other_four_star,other_four_star,0
+O1735,M-USA-FS-VNM-20141216,retained,recorded rank,other_four_star,other_four_star,0
+O1736,M-USA-FS-VNM-20150119,retained,recorded rank,other_four_star,other_four_star,0
+O1737,M-USA-FS-VNM-20161026,retained,recorded rank,other_four_star,other_four_star,0
+O1738,M-USA-FS-VNM-20170222,retained,recorded rank,other_four_star,other_four_star,0
+O1739,M-USA-FS-VNM-20171005,retained,rank or title verified,other_four_star,other_four_star,1
+O1740,M-USA-FS-VNM-20171214,retained,rank or title verified,other_four_star,other_four_star,1
+O1741,M-USA-FS-VNM-20180820,retained,recorded rank,other_four_star,other_four_star,0
+O1742,M-USA-FS-VNM-20190416,retained,recorded rank,other_four_star,other_four_star,0
+O1743,M-USA-FS-VNM-20241219,retained,recorded rank,other_four_star,other_four_star,0
+O1744,M-USA-FS-VNM-20260805,retained,recorded rank,other_four_star,other_four_star,0
+O1745,M-USA-FS-VNM-20261211,retained,recorded rank,other_four_star,other_four_star,0
+O1746,M-USA-FS-WSM-201602,retained,recorded rank,other_four_star,other_four_star,0
+O1747,M-USA-FS-WSM-20251030,retained,recorded rank,other_four_star,other_four_star,0
+O1748,M-USA-FS-XKX-202105,retained,recorded rank,other_four_star,other_four_star,0
+O1749,M-USA-FS-YEM-20000528,retained,recorded rank,other_four_star,other_four_star,0
+O1750,M-USA-FS-YEM-20010815,retained,recorded rank,other_four_star,other_four_star,0
+O1751,M-USA-FS-YEM-20020210,retained,recorded rank,other_four_star,other_four_star,0
+O1752,M-USA-FS-YEM-20040320,retained,recorded rank,other_four_star,other_four_star,0
+O1753,M-USA-FS-YEM-20060618,retained,recorded rank,other_four_star,other_four_star,0
+O1754,M-USA-FS-YEM-20081129,retained,recorded rank,other_four_star,other_four_star,0
+O1755,M-USA-FS-YEM-20090726,retained,recorded rank,other_four_star,other_four_star,0
+O1756,M-USA-FS-YEM-20100102,retained,recorded rank,other_four_star,other_four_star,0
+O1757,M-USA-FS-YEM-201206,retained,recorded rank,other_four_star,other_four_star,0
+O1758,M-USA-FS-YEM-20180905,retained,recorded rank,other_four_star,other_four_star,0
+O1759,M-USA-FS-ZAF-200402,retained,recorded rank,other_four_star,other_four_star,0
+O1760,M-USA-FS-ZAF-201310,retained,recorded rank,other_four_star,other_four_star,0
+O1761,M-USA-FS-ZAF-202111,retained,recorded rank,other_four_star,other_four_star,0
+O1762,M-VNM-FS-PRK-20080923,retained,rank or title verified,other_four_star,other_four_star,1
+O1763,O-BTN-SO-IND-20111118-2,restored,chief by office,other_senior_officer,army_chief,0
+O1764,O-BTN-SO-IND-20130912-2,restored,chief by office,other_senior_officer,army_chief,0
+O1765,O-MAR-SO-ESP-20180906-2,restored,chief by office,other_senior_officer,chief_of_defence,0

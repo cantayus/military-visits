@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the dataset and specify version 8. See SOURCES.md for the underlying publications and the treaty data."
+type: dataset
+title: "Visits abroad by defence ministers and military chiefs, 2000 to 2026"
+authors:
+  - family-names: Caliskan
+    given-names: Cantay
+    affiliation: University of Rochester
+version: "8"
+license: CC-BY-4.0
+abstract: >-
+  This dataset records 22,041 reported visits by defence ministers and senior military officers
+  to foreign destinations from 1 January 2000 through 22 December 2026. It links visits to
+  source metadata and documents the selection of records, evidence grades and validation results.
+keywords:
+  - military diplomacy
+  - international relations
+  - bilateral visits
+  - defence ministers
+  - military chiefs

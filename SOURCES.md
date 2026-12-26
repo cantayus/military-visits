@@ -1,0 +1,29 @@
+# Sources and acknowledgements
+
+The unit of observation is a visit by one official to one foreign destination. A trip with three stops can therefore contribute three observations. Several publications may describe a single stop. The project reconciled their accounts, classified offices and assigned dates and destinations. The acknowledgements below identify major sources and the terms that apply to the originals. The repository licence covers the project's own contributions. It grants no rights to republish another author's articles, photographs, databases or other source material.
+
+## Public records
+
+- **United Kingdom.** Ministry of Defence [ministerial travel and meetings](https://www.gov.uk/government/collections/mod-ministerial-overseas-travel-and-meetings), [senior staff expenses](https://www.gov.uk/government/collections/senior-staff-business-expenses) and [senior officers’ expenses](https://www.gov.uk/government/publications/senior-officers-of-the-armed-forces-business-expenses). Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+- **Canada.** Government of Canada, [Proactive Disclosure of Travel Expenses](https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce). Contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada/).
+- **Australia.** Based on Commonwealth of Australia data from the Independent Parliamentary Expenses Authority, *Current and Former Parliamentarians’ Expenditure*. The project identified overseas visits in the [quarterly returns](https://data.gov.au/data/dataset/d6a574d3-665e-43ac-94b7-5c2db3b39421). The original collection notes identify the licence as [Creative Commons Attribution 3.0 Australia](https://creativecommons.org/licenses/by/3.0/au/).
+- **Japan.** The project coded defence exchanges from the Ministry of Defense’s [annual white papers](https://www.mod.go.jp/en/publ/w_paper/index.html), [earlier editions](https://www.clearing.mod.go.jp/hakusho_data/) and [Joint Staff reports](https://www.mod.go.jp/js/about/topics-en.html). These classifications are the author's own. See the ministry’s [terms of use](https://www.mod.go.jp/en/notice.html).
+- **India.** The Ministry of Defence’s annual reports, [Press Information Bureau releases](https://www.pib.gov.in/) and [Ministry of External Affairs reports](https://www.mea.gov.in/) supplied dates, offices and destinations.
+- **United States.** Historical Office, Office of the Secretary of Defense, [Secretary of Defense Travels](https://history.defense.gov/DOD-DOW-History/Secretary-of-Defense-Travels/).
+
+## Research datasets and archives
+
+- Phillip C. Saunders and Melodie Ha (2025). [*Chinese Military Diplomacy*](https://digitalcommons.ndu.edu/china-strategic-perspectives/19/). China Strategic Perspectives 19, National Defense University Press. The visit study used the updated database, version 6.0.
+- Tiziana Corda, Valeria Bellotti, Alberto Brusadelli, Yiwei Gao, Andrea Panza and Andrea Zanoni (2023). [*Italy’s Diplomatic Outreach (Ministers of Defence)*](https://doi.org/10.7910/DVN/V562U3), version 2.0. Harvard Dataverse. [CC0 1.0](https://api.datacite.org/dois/10.7910/DVN/V562U3).
+- Tiziana Corda (2021). [*Diplomatic Outreach Dataset v.1.1 (Horn of Africa)*](https://doi.org/10.7910/DVN/NFAEVY). Harvard Dataverse. [CC0 1.0](https://api.datacite.org/dois/10.7910/DVN/NFAEVY).
+- J Andrés Gannon (2026). [*Military Doctrines: A Corpus of National Security Strategy Documents*](https://militarydoctrines.com/), version 2026.12. The corpus supplied text copies of some national reports. See also Gannon, *Measuring Expressed Relations: Salience and Affinity in National Security Strategies*, working paper.
+- [The GDELT Project](https://www.gdeltproject.org/) supplied a news index for identifying candidate visits. See the [GDELT attribution terms](https://www.gdeltproject.org/about.html). The underlying stories belong to their respective publishers.
+- Additional sources include the [Institute of Developing Economies, JETRO, Asian chronologies](https://d-arch.ide.go.jp/Doukou), Pacific Forum’s [*Comparative Connections*](https://cc.pacforum.org/), government archives, news agencies and local newspapers. This release omits the publishers’ text and archived articles. The [IDE-JETRO terms](https://www.ide.go.jp/English/legal.html) govern use of the original chronologies.
+
+## Geography and treaty comparisons
+
+The project used [GeoNames](https://www.geonames.org/export/) under [CC BY 4.0](https://download.geonames.org/export/dump/readme.txt) to match places to coordinates, with manual additions for some bases and islands. Region and country identifiers draw on Konstantin Stadler’s [country converter](https://doi.org/10.21105/joss.00332). The numeric identifiers use Gleditsch–Ward codes with adjustments to follow [Correlates of War country codes](https://correlatesofwar.org/data-sets/cow-country-codes-2/).
+
+The outline map in `assets/world.geojson` comes from [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/). It is the public domain 1:110 million country layer distributed with earlier editions of GeoPandas. The figures use a Robinson projection and add point symbols for small countries. Map boundaries serve only to locate visits.
+
+The treaty comparison uses the [Alliance Treaty Obligations and Provisions data, version 5.1](https://www.atopdata.org/data.html), obtained separately. Users of the treaty comparison should also cite Brett Ashley Leeds, Jeffrey M. Ritter, Sara McLaughlin Mitchell and Andrew G. Long (2002), [“Alliance Treaty Obligations and Provisions, 1815–1944”](https://doi.org/10.1080/03050620213653), *International Interactions* 28, 237–260.

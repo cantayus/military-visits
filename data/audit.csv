@@ -1,0 +1,715 @@
+case_id,audit_round,target_version,query,kind,first_audit,period,office_class,visitor_region,event,visitor_own_sources,page_date_only,rule_match,matched,visit_id
+A001,1,3,2,confirmed,,2013-2019,military chief,Asia,bilateral,news or release archive read,,1,1,
+A002,1,3,3,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A003,1,3,3,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A004,1,3,3,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A005,1,3,4,confirmed,,2013-2019,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A006,1,3,4,confirmed,,2020-2026,military chief,Asia,bilateral,news or release archive read,,1,1,
+A007,1,3,6,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A008,1,3,6,confirmed,,2020-2026,military chief,America,multilateral,read in part,,1,1,
+A009,1,3,6,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A010,1,3,7,confirmed,,2000-2012,defence minister,Europe,bilateral,news or release archive read,,0,0,
+A011,1,3,7,confirmed,,2000-2012,defence minister,Europe,multilateral,news or release archive read,,0,0,
+A012,1,3,9,confirmed,,2020-2026,defence minister,Africa,bilateral,news or release archive read,,1,1,
+A013,1,3,9,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A014,1,3,8,confirmed,,2020-2026,military chief,Africa,bilateral,read in part,,0,0,
+A015,1,3,8,confirmed,,2020-2026,defence minister,Europe,bilateral,refused automated reading,,0,0,
+A016,1,3,8,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,0,0,
+A017,1,3,8,confirmed,,2020-2026,defence minister,Europe,multilateral,refused automated reading,,1,1,
+A018,1,3,8,confirmed,,2020-2026,defence minister,Europe,multilateral,read in part,,1,1,
+A019,1,3,8,confirmed,,2020-2026,defence minister,Europe,multilateral,read in part,,1,1,
+A020,1,3,11,confirmed,,2013-2019,military chief,International organisation,bilateral,not applicable,,0,0,
+A021,1,3,11,confirmed,,2000-2012,military chief,Europe,bilateral,news or release archive read,,1,1,
+A022,1,3,11,confirmed,,2013-2019,defence minister,Europe,bilateral,read in part,,0,0,
+A023,1,3,12,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A024,1,3,12,confirmed,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,0,1,
+A025,1,3,13,confirmed,,2013-2019,military chief,America,bilateral,read in part,,1,1,
+A026,1,3,15,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A027,1,3,16,confirmed,,2000-2012,defence minister,America,bilateral,read in part,,0,0,
+A028,1,3,16,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A029,1,3,17,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,1,1,
+A030,1,3,17,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A031,1,3,17,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,1,1,
+A032,1,3,19,confirmed,,2000-2012,defence minister,Asia,bilateral,refused automated reading,,1,1,
+A033,1,3,19,confirmed,,2000-2012,defence minister,Asia,bilateral,refused automated reading,,0,0,
+A034,1,3,20,confirmed,,2013-2019,military chief,Asia,bilateral,news or release archive read,,1,1,
+A035,1,3,20,confirmed,,2013-2019,military chief,Asia,bilateral,refused automated reading,,1,1,
+A036,1,3,21,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,1,1,
+A037,1,3,23,confirmed,,2020-2026,defence minister,America,multilateral,read in part,,1,1,
+A038,1,3,23,confirmed,,2020-2026,military chief,America,multilateral,read in part,,0,0,
+A039,1,3,24,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,1,1,
+A040,1,3,24,confirmed,,2020-2026,defence minister,Africa,bilateral,no own source recorded,,1,1,
+A041,1,3,24,confirmed,,2020-2026,defence minister,Africa,bilateral,no own source recorded,,1,1,
+A042,1,3,27,confirmed,,2020-2026,military chief,Africa,bilateral,no own source recorded,,1,1,
+A043,1,3,28,confirmed,,2000-2012,defence minister,America,bilateral,read in part,,1,1,
+A044,1,3,29,confirmed,,2020-2026,defence minister,Africa,bilateral,no own source recorded,,0,0,
+A045,1,3,29,confirmed,,2020-2026,military chief,Asia,bilateral,read in part,,1,1,
+A046,1,3,30,confirmed,,2020-2026,military chief,Africa,bilateral,read in part,,1,1,
+A047,1,3,30,confirmed,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,1,1,
+A048,1,3,31,confirmed,,2000-2012,military chief,Asia,bilateral,read in part,,1,1,
+A049,1,3,32,confirmed,,2013-2019,military chief,Asia,bilateral,read in part,,1,1,
+A050,1,3,32,confirmed,,2013-2019,military chief,Asia,bilateral,read in part,,1,1,
+A051,1,3,32,confirmed,,2013-2019,defence minister,America,bilateral,read in part,,1,1,
+A052,1,3,32,confirmed,,2013-2019,defence minister,Asia,bilateral,refused automated reading,,1,1,
+A053,1,3,33,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,1,1,
+A054,1,3,33,confirmed,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,1,1,
+A055,1,3,33,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,0,0,
+A056,1,3,33,confirmed,,2020-2026,defence minister,Europe,bilateral,refused automated reading,,0,0,
+A057,1,3,33,confirmed,,2020-2026,military chief,Europe,bilateral,refused automated reading,,0,0,
+A058,1,3,33,confirmed,,2020-2026,defence minister,Asia,bilateral,refused automated reading,,0,0,
+A059,1,3,33,confirmed,,2020-2026,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A060,1,3,34,confirmed,,2000-2012,defence minister,Europe,bilateral,news or release archive read,,0,0,
+A061,1,3,35,confirmed,,2020-2026,defence minister,Africa,bilateral,no own source recorded,,1,1,
+A062,1,3,35,confirmed,,2013-2019,defence minister,Africa,multilateral,no own source recorded,,1,1,
+A063,1,3,35,confirmed,,2013-2019,defence minister,Africa,multilateral,no own source recorded,,0,0,
+A064,1,3,36,confirmed,,2020-2026,military chief,Africa,bilateral,no own source recorded,,1,1,
+A065,1,3,37,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A066,1,3,38,confirmed,,2013-2019,military chief,Africa,bilateral,no own source recorded,,0,0,
+A067,1,3,38,confirmed,,2013-2019,military chief,Africa,bilateral,no own source recorded,,1,1,
+A068,1,3,39,confirmed,,2020-2026,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A069,1,3,39,confirmed,,2020-2026,military chief,Asia,bilateral,news or release archive read,,1,1,
+A070,1,3,39,confirmed,,2020-2026,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A071,1,3,41,confirmed,,2020-2026,military chief,Asia,bilateral,no own source recorded,,1,1,
+A072,1,3,44,confirmed,,2013-2019,defence minister,Europe,bilateral,read in part,,0,0,
+A073,1,3,44,confirmed,,2013-2019,military chief,Europe,bilateral,read in part,,1,1,
+A074,1,3,45,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A075,1,3,47,confirmed,,2013-2019,defence minister,Europe,bilateral,read in part,,1,1,
+A076,1,3,49,confirmed,,2020-2026,military chief,Asia,bilateral,news or release archive read,,1,1,
+A077,1,3,50,confirmed,,2013-2019,military chief,International organisation,bilateral,not applicable,,1,1,
+A078,1,3,50,confirmed,,2013-2019,defence minister,America,bilateral,read in part,,1,1,
+A079,1,3,51,confirmed,,2020-2026,defence minister,Asia,bilateral,no answer,,1,1,
+A080,1,3,52,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A081,1,3,52,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A082,1,3,52,confirmed,,2000-2012,defence minister,America,bilateral,read in part,,1,1,
+A083,1,3,53,confirmed,,2013-2019,military chief,Asia,bilateral,refused automated reading,,1,1,
+A084,1,3,53,confirmed,,2013-2019,military chief,Europe,bilateral,read in part,,1,1,
+A085,1,3,66,confirmed,,2020-2026,military chief,Asia,bilateral,read in part,,1,1,
+A086,1,3,66,confirmed,,2020-2026,military chief,Europe,bilateral,refused automated reading,,1,1,
+A087,1,3,69,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,1,1,
+A088,1,3,69,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,0,0,
+A089,1,3,69,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,1,1,
+A090,1,3,63,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A091,1,3,64,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A092,1,3,64,confirmed,,2013-2019,military chief,International organisation,bilateral,not applicable,,1,1,
+A093,1,3,73,confirmed,,2000-2012,defence minister,Europe,bilateral,read in part,,1,1,
+A094,1,3,73,confirmed,,2000-2012,defence minister,Europe,bilateral,read in part,,0,0,
+A095,1,3,73,confirmed,,2000-2012,defence minister,Europe,bilateral,read in part,,0,0,
+A096,1,3,75,confirmed,,2020-2026,military chief,Asia,bilateral,news or release archive read,,1,1,
+A097,1,3,75,confirmed,,2020-2026,military chief,Asia,bilateral,read in part,,1,1,
+A098,1,3,85,confirmed,,2000-2012,military chief,Asia,bilateral,read in part,,0,0,
+A099,1,3,72,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,1,1,
+A100,1,3,62,confirmed,,2013-2019,defence minister,Asia,bilateral,read in part,,1,1,
+A101,1,3,87,confirmed,,2020-2026,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A102,1,3,87,confirmed,,2020-2026,defence minister,Asia,multilateral,news or release archive read,,1,1,
+A103,1,3,87,confirmed,,2013-2019,military chief,Asia,bilateral,no answer,,1,1,
+A104,1,3,92,confirmed,,2013-2019,military chief,Europe,bilateral,news or release archive read,,0,0,
+A105,1,3,92,confirmed,,2013-2019,military chief,America,bilateral,no own source recorded,,1,1,
+A106,1,3,26,confirmed,,2013-2019,military chief,Asia,bilateral,refused automated reading,,1,1,
+A107,1,3,41,confirmed,,2020-2026,military chief,Asia,bilateral,news or release archive read,,1,1,
+A108,1,3,45,confirmed,,2020-2026,defence minister,America,bilateral,news or release archive read,,1,1,
+A109,1,3,46,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A110,1,3,106,confirmed,,2013-2019,defence minister,Europe,bilateral,read in part,,1,1,
+A111,1,3,110,confirmed,,2013-2019,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A112,1,3,111,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A113,1,3,120,confirmed,,2020-2026,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A114,1,3,130,confirmed,,2000-2012,military chief,International organisation,bilateral,not applicable,,1,1,
+A115,1,3,130,confirmed,,2000-2012,military chief,International organisation,bilateral,not applicable,,1,1,
+A116,1,3,138,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A117,1,3,140,confirmed,,2013-2019,defence minister,Asia,bilateral,news or release archive read,,0,0,
+A118,1,3,143,confirmed,,2013-2019,military chief,International organisation,bilateral,not applicable,,1,1,
+A119,1,3,145,confirmed,,2000-2012,defence minister,Asia,bilateral,read in part,,0,0,
+A120,1,3,146,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,1,1,
+A121,1,3,142,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A122,1,3,152,confirmed,,2020-2026,military chief,Africa,bilateral,no own source recorded,,1,1,
+A123,1,3,164,announced,,2013-2019,defence minister,Africa,bilateral,read in part,,1,1,
+A124,1,3,165,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,1,1,
+A125,1,3,161,confirmed,,2013-2019,military chief,Europe,bilateral,news or release archive read,,0,0,
+A126,1,3,168,confirmed,,2020-2026,defence minister,Asia,bilateral,refused automated reading,,1,1,
+A127,1,3,185,confirmed,,2013-2019,defence minister,America,bilateral,read in part,,1,1,
+A128,1,3,186,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A129,1,3,189,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A130,1,3,189,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A131,1,3,195,confirmed,,2020-2026,defence minister,Africa,bilateral,refused automated reading,,1,1,
+A132,1,3,195,announced,,2020-2026,defence minister,Africa,bilateral,read in part,,1,1,
+A133,1,3,155,confirmed,,2013-2019,defence minister,America,bilateral,no answer,,1,1,
+A134,1,3,80,confirmed,,2013-2019,military chief,Asia,bilateral,news or release archive read,,1,1,
+A135,1,3,48,confirmed,,2020-2026,defence minister,America,bilateral,no own source recorded,,0,0,
+A136,1,3,49,confirmed,,2020-2026,military chief,America,bilateral,read in part,,0,1,
+A137,1,3,50,confirmed,,2013-2019,defence minister,Asia,bilateral,refused automated reading,,0,0,
+A138,1,3,51,confirmed,,2020-2026,defence minister,America,bilateral,read in part,,1,1,
+A139,1,3,57,confirmed,,2020-2026,military chief,Africa,bilateral,refused automated reading,,1,1,
+A140,1,3,58,confirmed,,2000-2012,military chief,Europe,bilateral,refused automated reading,,0,0,
+A141,1,3,58,confirmed,,2000-2012,military chief,Europe,bilateral,refused automated reading,,0,0,
+A142,1,3,60,confirmed,,2013-2019,military chief,Africa,bilateral,no own source recorded,,0,0,
+A143,1,3,61,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A144,1,3,61,confirmed,,2013-2019,defence minister,Europe,bilateral,read in part,,0,0,
+A145,1,3,62,confirmed,,2013-2019,defence minister,Asia,bilateral,read in part,,1,1,
+A146,1,3,65,announced,,2013-2019,military chief,Oceania,bilateral,refused automated reading,,0,0,
+A147,1,3,65,confirmed,,2013-2019,military chief,America,bilateral,read in part,,1,1,
+A148,1,3,65,announced,,2013-2019,defence minister,Asia,bilateral,"opened, nothing usable",,0,0,
+A149,1,3,65,confirmed,,2013-2019,defence minister,America,bilateral,read in part,,1,1,
+A150,1,3,67,announced,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A151,1,3,67,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A152,1,3,67,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A153,1,3,68,announced,,2013-2019,defence minister,America,bilateral,no own source recorded,,0,0,
+A154,1,3,69,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,0,0,
+A155,1,3,70,confirmed,,2000-2012,defence minister,Asia,bilateral,read in part,,0,0,
+A156,1,3,54,confirmed,,2020-2026,defence minister,Africa,bilateral,no own source recorded,,1,1,
+A157,1,3,54,confirmed,,2020-2026,military chief,Africa,bilateral,no own source recorded,,1,1,
+A158,1,3,54,confirmed,,2020-2026,military chief,Africa,bilateral,no answer,,1,1,
+A159,1,3,71,confirmed,,2013-2019,defence minister,Asia,bilateral,no answer,,0,0,
+A160,1,3,72,confirmed,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,1,1,
+A161,1,3,72,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,1,1,
+A162,1,3,72,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,1,1,
+A163,1,3,75,confirmed,,2020-2026,military chief,Asia,bilateral,refused automated reading,,1,1,
+A164,1,3,76,confirmed,,2000-2012,defence minister,Europe,bilateral,news or release archive read,,0,0,
+A165,1,3,78,confirmed,,2020-2026,military chief,Asia,multilateral,"opened, nothing usable",,0,0,
+A166,1,3,78,confirmed,,2020-2026,military chief,Africa,multilateral,news or release archive read,,1,1,
+A167,1,3,78,confirmed,,2020-2026,defence minister,Europe,multilateral,refused automated reading,,0,0,
+A168,1,3,78,confirmed,,2020-2026,defence minister,Europe,bilateral,refused automated reading,,0,0,
+A169,1,3,80,confirmed,,2013-2019,military chief,International organisation,bilateral,not applicable,,1,1,
+A170,1,3,81,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,1,1,
+A171,1,3,83,confirmed,,2013-2019,defence minister,Europe,bilateral,read in part,,1,1,
+A172,1,3,84,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A173,1,3,84,confirmed,,2020-2026,defence minister,Africa,bilateral,no own source recorded,,0,0,
+A174,1,3,86,confirmed,,2020-2026,defence minister,America,bilateral,no own source recorded,,0,0,
+A175,1,3,86,confirmed,,2020-2026,military chief,America,bilateral,no own source recorded,,0,0,
+A176,1,3,88,confirmed,,2000-2012,defence minister,Asia,bilateral,read in part,,1,1,
+A177,1,3,88,confirmed,,2000-2012,defence minister,Asia,multilateral,read in part,,0,0,
+A178,1,3,93,confirmed,,2013-2019,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A179,1,3,93,confirmed,,2013-2019,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A180,1,3,93,confirmed,,2013-2019,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A181,1,3,93,confirmed,,2013-2019,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A182,1,3,93,announced,,2020-2026,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A183,1,3,93,announced,,2020-2026,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A184,1,3,96,confirmed,,2020-2026,military chief,Asia,bilateral,refused automated reading,,1,1,
+A185,1,3,96,confirmed,,2020-2026,military chief,Asia,bilateral,read in part,,1,1,
+A186,1,3,97,confirmed,,2000-2012,defence minister,Africa,bilateral,no own source recorded,,0,0,
+A187,1,3,97,confirmed,,2020-2026,military chief,Africa,bilateral,no own source recorded,,1,1,
+A188,1,3,98,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,1,1,
+A189,1,3,82,confirmed,,2020-2026,defence minister,Asia,bilateral,no own source recorded,,1,1,
+A190,1,3,99,confirmed,,2020-2026,military chief,Oceania,multilateral,refused automated reading,,1,1,
+A191,1,3,99,confirmed,,2020-2026,military chief,Oceania,multilateral,refused automated reading,,1,1,
+A192,1,3,100,confirmed,,2000-2012,defence minister,America,multilateral,read in part,,1,1,
+A193,1,3,101,confirmed,,2013-2019,military chief,Asia,bilateral,read in part,,1,1,
+A194,1,3,102,confirmed,,2020-2026,military chief,America,multilateral,news or release archive read,,1,1,
+A195,1,3,103,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A196,1,3,103,confirmed,,2000-2012,military chief,Europe,bilateral,news or release archive read,,0,0,
+A197,1,3,104,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A198,1,3,104,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A199,1,3,105,confirmed,,2020-2026,defence minister,Europe,bilateral,refused automated reading,,1,1,
+A200,1,3,106,confirmed,,2020-2026,military chief,Africa,bilateral,read in part,,1,1,
+A201,1,3,107,announced,,2020-2026,defence minister,Oceania,bilateral,refused automated reading,,1,1,
+A202,1,3,108,confirmed,,2020-2026,defence minister,Africa,bilateral,no own source recorded,,0,0,
+A203,1,3,110,confirmed,,2013-2019,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A204,1,3,111,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,1,1,
+A205,1,3,111,confirmed,,2020-2026,defence minister,Europe,bilateral,no own source recorded,,1,1,
+A206,1,3,112,confirmed,,2000-2012,military chief,Europe,bilateral,news or release archive read,,0,0,
+A207,1,3,112,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A208,1,3,113,confirmed,,2013-2019,defence minister,America,bilateral,read in part,,1,1,
+A209,1,3,113,confirmed,,2013-2019,defence minister,Asia,bilateral,refused automated reading,,1,1,
+A210,1,3,116,confirmed,,2000-2012,military chief,Africa,bilateral,"opened, nothing usable",,0,0,
+A211,1,3,117,confirmed,,2020-2026,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A212,1,3,117,confirmed,,2020-2026,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A213,1,3,117,confirmed,,2020-2026,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A214,1,3,117,confirmed,,2020-2026,military chief,Oceania,bilateral,refused automated reading,,1,1,
+A215,1,3,117,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A216,1,3,118,confirmed,,2020-2026,military chief,Africa,bilateral,no own source recorded,,1,1,
+A217,1,3,119,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A218,1,3,120,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,0,1,
+A219,1,3,121,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A220,1,3,123,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A221,1,3,124,confirmed,,2000-2012,defence minister,America,bilateral,news or release archive read,,0,0,
+A222,1,3,126,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,0,0,
+A223,1,3,126,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,1,1,
+A224,1,3,126,confirmed,,2020-2026,military chief,Europe,multilateral,read in part,,0,0,
+A225,1,3,126,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,0,0,
+A226,1,3,126,confirmed,,2020-2026,defence minister,Europe,multilateral,read in part,,0,0,
+A227,1,3,126,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,1,1,
+A228,1,3,126,confirmed,,2020-2026,defence minister,Europe,multilateral,read in part,,0,0,
+A229,1,3,126,confirmed,,2020-2026,military chief,Europe,multilateral,read in part,,0,0,
+A230,1,3,126,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,1,1,
+A231,1,3,126,confirmed,,2020-2026,defence minister,Europe,multilateral,read in part,,0,0,
+A232,1,3,126,confirmed,,2020-2026,defence minister,Europe,multilateral,read in part,,0,0,
+A233,1,3,126,confirmed,,2020-2026,military chief,Europe,multilateral,read in part,,0,0,
+A234,1,3,126,confirmed,,2020-2026,defence minister,Europe,bilateral,read in part,,0,0,
+A235,1,3,126,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,0,0,
+A236,1,3,126,confirmed,,2020-2026,military chief,Europe,multilateral,read in part,,0,0,
+A237,1,3,129,confirmed,,2020-2026,military chief,America,bilateral,read in part,,0,0,
+A238,1,3,132,confirmed,,2020-2026,military chief,America,bilateral,read in part,,0,0,
+A239,1,3,132,announced,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A240,1,3,132,confirmed,,2020-2026,defence minister,Asia,bilateral,no answer,,0,0,
+A241,1,3,134,confirmed,,2020-2026,military chief,Europe,bilateral,read in part,,0,1,
+A242,1,3,134,confirmed,,2013-2019,military chief,America,bilateral,read in part,,0,0,
+A243,1,3,135,confirmed,,2020-2026,defence minister,Europe,multilateral,news or release archive read,,1,1,
+A244,1,3,135,announced,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,0,0,
+A245,1,3,135,announced,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,0,0,
+A246,1,3,135,confirmed,,2020-2026,military chief,Africa,bilateral,read in part,,1,1,
+A247,1,3,136,confirmed,,2000-2012,military chief,Oceania,bilateral,read in part,,1,1,
+A248,1,3,136,confirmed,,2013-2019,defence minister,Oceania,bilateral,refused automated reading,,0,0,
+A249,1,3,137,confirmed,,2013-2019,defence minister,Europe,bilateral,refused automated reading,,0,0,
+A250,1,3,137,confirmed,,2013-2019,defence minister,Europe,bilateral,refused automated reading,,0,0,
+A251,1,3,137,confirmed,,2013-2019,defence minister,Europe,bilateral,news or release archive read,,1,1,
+A252,1,3,138,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,1,1,
+A253,1,3,139,confirmed,,2000-2012,military chief,Europe,bilateral,read in part,,0,0,
+A254,1,3,139,confirmed,,2000-2012,defence minister,Europe,bilateral,read in part,,0,0,
+A255,1,3,139,confirmed,,2000-2012,defence minister,Europe,bilateral,read in part,,0,0,
+A256,1,3,140,confirmed,,2013-2019,military chief,Asia,bilateral,refused automated reading,,1,1,
+A257,1,3,140,confirmed,,2013-2019,military chief,Asia,bilateral,news or release archive read,,1,1,
+A258,1,3,141,confirmed,,2020-2026,military chief,Africa,bilateral,no own source recorded,,0,0,
+A259,1,3,141,confirmed,,2020-2026,defence minister,Africa,multilateral,no own source recorded,,0,0,
+A260,1,3,141,confirmed,,2020-2026,defence minister,Africa,multilateral,no own source recorded,,0,0,
+A261,1,3,143,confirmed,,2013-2019,defence minister,Asia,bilateral,no own source recorded,,0,0,
+A262,1,3,145,confirmed,,2000-2012,military chief,Oceania,multilateral,refused automated reading,,0,0,
+A263,1,3,145,confirmed,,2000-2012,military chief,Oceania,bilateral,refused automated reading,,0,0,
+A264,1,3,145,confirmed,,2000-2012,military chief,Oceania,bilateral,refused automated reading,,0,0,
+A265,1,3,145,confirmed,,2000-2012,military chief,Oceania,multilateral,refused automated reading,,0,0,
+A266,1,3,145,confirmed,,2000-2012,military chief,Oceania,multilateral,refused automated reading,,0,0,
+A267,1,3,145,confirmed,,2000-2012,military chief,Asia,bilateral,read in part,,0,0,
+A268,1,3,145,confirmed,,2000-2012,military chief,Asia,multilateral,read in part,,0,0,
+A269,1,3,145,confirmed,,2000-2012,military chief,Asia,bilateral,read in part,,0,0,
+A270,1,3,145,confirmed,,2000-2012,military chief,Asia,bilateral,read in part,,0,0,
+A271,1,3,145,confirmed,,2000-2012,military chief,Asia,bilateral,read in part,,0,0,
+A272,1,3,145,confirmed,,2000-2012,military chief,Oceania,bilateral,refused automated reading,,0,0,
+A273,1,3,147,confirmed,,2020-2026,defence minister,America,bilateral,news or release archive read,,1,1,
+A274,1,3,148,confirmed,,2000-2012,defence minister,America,bilateral,news or release archive read,,0,0,
+A275,1,3,152,confirmed,,2013-2019,military chief,Africa,bilateral,no own source recorded,,0,0,
+A276,1,3,153,confirmed,,2020-2026,defence minister,Asia,bilateral,read in part,,1,1,
+A277,1,3,153,confirmed,,2020-2026,defence minister,Asia,bilateral,read in part,,1,1,
+A278,1,3,157,confirmed,,2000-2012,defence minister,Africa,bilateral,no own source recorded,,1,1,
+A279,1,3,157,confirmed,,2000-2012,defence minister,Africa,bilateral,no own source recorded,,0,1,
+A280,1,3,157,confirmed,,2000-2012,defence minister,Africa,bilateral,read in part,,0,0,
+A281,1,3,158,confirmed,,2013-2019,defence minister,Asia,bilateral,read in part,,1,1,
+A282,1,3,158,confirmed,,2013-2019,defence minister,Asia,multilateral,read in part,,1,1,
+A283,1,3,158,confirmed,,2013-2019,defence minister,Asia,bilateral,news or release archive read,,1,1,
+A284,1,3,158,confirmed,,2013-2019,military chief,Asia,bilateral,news or release archive read,,0,1,
+A285,1,3,159,confirmed,,2020-2026,military chief,America,multilateral,read in part,,1,1,
+A286,1,3,159,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,0,0,
+A287,1,3,159,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,0,0,
+A288,1,3,161,confirmed,,2013-2019,defence minister,Europe,bilateral,news or release archive read,,1,1,
+A289,1,3,161,confirmed,,2013-2019,defence minister,Europe,bilateral,read in part,,1,1,
+A290,1,3,162,confirmed,,2020-2026,defence minister,America,bilateral,read in part,,1,1,
+A291,1,3,162,confirmed,,2020-2026,defence minister,America,bilateral,no own source recorded,,1,1,
+A292,1,3,163,confirmed,,2020-2026,military chief,America,bilateral,read in part,,0,0,
+A293,1,3,163,confirmed,,2013-2019,military chief,America,bilateral,read in part,,0,0,
+A294,1,3,164,confirmed,,2013-2019,military chief,Africa,bilateral,no own source recorded,,0,0,
+A295,1,3,165,confirmed,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,1,1,
+A296,1,3,165,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A297,1,3,166,confirmed,,2000-2012,defence minister,Europe,bilateral,refused automated reading,,0,0,
+A298,1,3,167,confirmed,,2013-2019,military chief,America,bilateral,read in part,,1,1,
+A299,1,3,167,confirmed,,2013-2019,defence minister,Asia,bilateral,read in part,,1,1,
+A300,1,3,167,announced,,2013-2019,military chief,America,bilateral,read in part,,1,1,
+A301,1,3,168,confirmed,,2020-2026,defence minister,Asia,bilateral,refused automated reading,,0,0,
+A302,1,3,168,confirmed,,2020-2026,military chief,America,bilateral,read in part,,0,0,
+A303,1,3,168,confirmed,,2020-2026,defence minister,Asia,bilateral,refused automated reading,,1,1,
+A304,1,3,84,confirmed,,2020-2026,military chief,Asia,bilateral,refused automated reading,,1,1,
+A305,1,3,168,confirmed,,2020-2026,military chief,Asia,bilateral,refused automated reading,,0,1,
+A306,1,3,169,announced,,2000-2012,defence minister,America,bilateral,news or release archive read,,0,0,
+A307,1,3,170,confirmed,,2013-2019,military chief,Africa,bilateral,read in part,,1,1,
+A308,1,3,170,confirmed,,2013-2019,military chief,Africa,bilateral,read in part,,1,1,
+A309,1,3,171,confirmed,,2020-2026,military chief,Asia,bilateral,read in part,,0,1,
+A310,1,3,173,confirmed,,2020-2026,defence minister,Oceania,bilateral,refused automated reading,,1,1,
+A311,1,3,173,announced,,2020-2026,defence minister,Oceania,bilateral,refused automated reading,,1,1,
+A312,1,3,173,announced,,2020-2026,military chief,Asia,bilateral,news or release archive read,,1,1,
+A313,1,3,175,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A314,1,3,176,confirmed,,2013-2019,military chief,International organisation,bilateral,not applicable,,0,0,
+A315,1,3,177,confirmed,,2020-2026,military chief,Asia,bilateral,news or release archive read,,1,1,
+A316,1,3,177,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A317,1,3,177,confirmed,,2020-2026,defence minister,America,bilateral,read in part,,1,1,
+A318,1,3,178,confirmed,,2000-2012,defence minister,Europe,bilateral,refused automated reading,,0,0,
+A319,1,3,178,confirmed,,2000-2012,defence minister,Europe,bilateral,refused automated reading,,0,0,
+A320,1,3,178,confirmed,,2000-2012,military chief,Europe,bilateral,refused automated reading,,0,0,
+A321,1,3,178,confirmed,,2000-2012,military chief,Europe,bilateral,refused automated reading,,0,0,
+A322,1,3,178,confirmed,,2013-2019,military chief,Europe,bilateral,refused automated reading,,0,0,
+A323,1,3,180,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A324,1,3,174,confirmed,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,1,1,
+A325,1,3,174,confirmed,,2020-2026,military chief,Europe,bilateral,news or release archive read,,1,1,
+A326,1,3,174,confirmed,,2020-2026,military chief,International organisation,bilateral,not applicable,,1,1,
+A327,1,3,182,confirmed,,2000-2012,defence minister,Africa,multilateral,no answer,,0,0,
+A328,1,3,182,confirmed,,2000-2012,military chief,America,bilateral,read in part,,0,0,
+A329,1,3,183,confirmed,,2020-2026,military chief,America,bilateral,read in part,,0,0,
+A330,1,3,183,confirmed,,2020-2026,military chief,America,multilateral,read in part,,0,0,
+A331,1,3,183,confirmed,,2020-2026,military chief,America,bilateral,read in part,,0,1,
+A332,1,3,183,confirmed,,2020-2026,defence minister,America,bilateral,read in part,,1,1,
+A333,1,3,183,confirmed,,2020-2026,defence minister,America,multilateral,read in part,,1,1,
+A334,1,3,183,confirmed,,2020-2026,defence minister,America,bilateral,read in part,,0,1,
+A335,1,3,183,confirmed,,2020-2026,military chief,America,bilateral,read in part,,0,1,
+A336,1,3,183,confirmed,,2020-2026,military chief,Asia,bilateral,refused automated reading,,1,1,
+A337,1,3,183,confirmed,,2020-2026,military chief,Oceania,bilateral,refused automated reading,,1,0,
+A338,1,3,184,confirmed,,2020-2026,military chief,America,bilateral,read in part,,1,1,
+A339,1,3,185,confirmed,,2013-2019,defence minister,America,bilateral,read in part,,1,1,
+A340,1,3,189,confirmed,,2020-2026,defence minister,Asia,bilateral,refused automated reading,,1,1,
+A341,1,3,189,confirmed,,2020-2026,military chief,Asia,bilateral,refused automated reading,,0,0,
+A342,1,3,192,confirmed,,2020-2026,military chief,America,bilateral,news or release archive read,,0,1,
+A343,1,3,195,confirmed,,2020-2026,military chief,Africa,bilateral,read in part,,1,1,
+A344,1,3,197,confirmed,,2013-2019,military chief,America,bilateral,news or release archive read,,0,0,
+A345,1,3,189,confirmed,,2020-2026,defence minister,Europe,bilateral,news or release archive read,,1,1,
+A346,1,3,197,confirmed,,2013-2019,defence minister,America,bilateral,news or release archive read,,1,1,
+A347,1,3,197,confirmed,,2013-2019,military chief,America,bilateral,news or release archive read,,0,0,
+A348,1,3,197,confirmed,,2013-2019,defence minister,America,bilateral,news or release archive read,,0,0,
+B001,2,8,1,confirmed,0,2013-2019,military chief,Europe,bilateral,read in part,1,1,1,M-SRB-CD-RUS-20130530
+B002,2,8,1,confirmed,0,2013-2019,military chief,Europe,bilateral,read in part,1,1,0,
+B003,2,8,1,confirmed,0,2013-2019,military chief,International organisation,bilateral,not applicable,0,0,0,
+B004,2,8,3,confirmed,0,2000-2012,defence minister,Africa,bilateral,no own source recorded,0,1,1,M-MOZ-DM-ZAF-20071120
+B005,2,8,3,confirmed,0,2000-2012,defence minister,Africa,bilateral,no own source recorded,0,1,1,M-MOZ-DM-VNM-20110323
+B006,2,8,1,confirmed,0,2013-2019,military chief,Europe,bilateral,read in part,1,1,1,M-SRB-CD-ITA-20130409
+B007,2,8,3,confirmed,0,2020-2026,military chief,Africa,bilateral,read in part,0,0,0,
+B008,2,8,4,confirmed,1,2013-2019,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-IND-DM-MUS-201612
+B009,2,8,5,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-JPN-20250905
+B010,2,8,5,confirmed,0,2020-2026,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-JPN-DM-PHL-20250222
+B011,2,8,6,confirmed,0,2000-2012,military chief,America,bilateral,read in part,0,0,0,
+B012,2,8,7,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B013,2,8,7,confirmed,0,2013-2019,military chief,Europe,bilateral,news or release archive read,0,0,0,
+B014,2,8,8,confirmed,0,2020-2026,military chief,Africa,bilateral,no own source recorded,0,0,0,
+B015,2,8,8,confirmed,0,2020-2026,defence minister,Africa,multilateral,no own source recorded,1,0,0,
+B016,2,8,9,confirmed,0,2000-2012,military chief,Asia,bilateral,read in part,0,1,1,M-KWT-NV-PAK-20120927
+B017,2,8,9,confirmed,0,2020-2026,defence minister,Asia,bilateral,read in part,1,0,0,
+B018,2,8,9,confirmed,0,2020-2026,military chief,Asia,bilateral,read in part,1,0,0,
+B019,2,8,11,confirmed,0,2020-2026,military chief,Europe,bilateral,refused automated reading,0,0,0,
+B020,2,8,12,confirmed,0,2000-2012,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-TUN-20060210
+B021,2,8,12,confirmed,0,2000-2012,defence minister,America,multilateral,read in part,0,1,1,M-USA-DM-ITA-20060208
+B022,2,8,12,announced,0,2000-2012,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-DZA-20060212
+B023,2,8,12,announced,0,2000-2012,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-MAR-20060212
+B024,2,8,14,confirmed,0,2020-2026,defence minister,America,bilateral,refused automated reading,0,0,0,
+B025,2,8,16,announced,0,2013-2019,military chief,America,bilateral,read in part,0,1,1,M-CHL-AR-CAN-201604
+B026,2,8,16,confirmed,0,2013-2019,defence minister,America,multilateral,read in part,0,0,0,
+B027,2,8,16,confirmed,0,2013-2019,defence minister,America,bilateral,read in part,0,0,0,
+B028,2,8,17,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-ESP-20220630
+B029,2,8,17,confirmed,0,2020-2026,defence minister,Europe,bilateral,news or release archive read,1,1,1,M-GBR-DM-ESP-20220525
+B030,2,8,19,confirmed,0,2020-2026,defence minister,Asia,bilateral,refused automated reading,0,1,1,M-SAU-DM-CHN-20240625
+B031,2,8,20,confirmed,0,2020-2026,military chief,Asia,bilateral,refused automated reading,0,1,1,M-MDV-CD-IND-202207
+B032,2,8,22,confirmed,0,2013-2019,military chief,Asia,bilateral,refused automated reading,0,1,1,M-MMR-CD-IND-20150726
+B033,2,8,20,confirmed,0,2020-2026,military chief,Asia,bilateral,news or release archive read,1,1,1,M-IND-NV-MDV-20220419
+B034,2,8,25,confirmed,0,2013-2019,military chief,Europe,bilateral,no own source recorded,0,1,1,M-BEL-CD-SRB-20150611
+B035,2,8,25,confirmed,0,2013-2019,defence minister,Europe,multilateral,no own source recorded,0,0,0,
+B036,2,8,25,confirmed,0,2013-2019,military chief,Europe,bilateral,no own source recorded,0,0,0,
+B037,2,8,25,confirmed,0,2013-2019,military chief,Europe,bilateral,no own source recorded,0,1,1,M-BEL-CD-LUX-20160428
+B038,2,8,26,confirmed,0,2020-2026,military chief,Asia,bilateral,news or release archive read,0,1,1,M-IND-AR-NPL-20260816
+B039,2,8,27,confirmed,0,2000-2012,defence minister,Europe,bilateral,read in part,0,1,1,M-FRA-DM-CAF-20031230
+B040,2,8,27,confirmed,0,2000-2012,military chief,Europe,bilateral,read in part,0,0,0,
+B041,2,8,33,confirmed,0,2000-2012,defence minister,Asia,bilateral,read in part,1,1,1,M-CYP-DM-ISR-20120109
+B042,2,8,33,announced,0,2000-2012,defence minister,Asia,bilateral,refused automated reading,0,0,0,
+B043,2,8,34,confirmed,0,2013-2019,defence minister,Europe,multilateral,news or release archive read,0,1,1,M-HUN-DM-USA-20190326
+B044,2,8,35,confirmed,0,2020-2026,defence minister,Africa,bilateral,no own source recorded,1,0,0,
+B045,2,8,36,confirmed,0,2013-2019,military chief,Europe,bilateral,news or release archive read,0,0,0,
+B046,2,8,36,confirmed,0,2013-2019,military chief,Europe,bilateral,news or release archive read,0,0,0,
+B047,2,8,39,confirmed,0,2000-2012,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-ARM-DM-BEL-20080528
+B048,2,8,44,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-LUX-20240423
+B049,2,8,45,confirmed,1,2020-2026,military chief,America,bilateral,read in part,1,1,1,M-USA-FS-ARG-20240403
+B050,2,8,47,confirmed,0,2020-2026,defence minister,Asia,bilateral,news or release archive read,1,1,1,M-AZE-DM-SVK-20241104
+B051,2,8,47,confirmed,0,2020-2026,defence minister,Asia,multilateral,news or release archive read,0,0,0,
+B052,2,8,55,confirmed,0,2013-2019,defence minister,Europe,bilateral,single pages only,0,0,0,
+B053,2,8,56,confirmed,1,2020-2026,defence minister,Africa,bilateral,refused automated reading,0,1,1,M-COD-DM-ZAF-20250324
+B054,2,8,63,confirmed,0,2013-2019,military chief,Europe,bilateral,refused automated reading,1,0,0,
+B055,2,8,63,announced,0,2000-2012,military chief,Europe,bilateral,refused automated reading,0,1,1,M-CHE-CD-ROU-20070711
+B056,2,8,30,confirmed,0,2000-2012,defence minister,Europe,bilateral,read in part,1,1,1,M-FRA-DM-DZA-20040717
+B057,2,8,34,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,1,1,1,M-HUN-DM-CHN-20191126
+B058,2,8,34,confirmed,0,2013-2019,defence minister,Europe,multilateral,news or release archive read,0,1,1,M-HUN-DM-BEL-20191111
+B059,2,8,34,confirmed,0,2013-2019,military chief,Europe,bilateral,read in part,1,1,1,M-SRB-CD-HUN-20191107
+B060,2,8,34,confirmed,0,2013-2019,defence minister,Europe,multilateral,news or release archive read,0,1,1,M-HUN-DM-BEL-20191024
+B061,2,8,53,confirmed,0,2020-2026,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-TJK-DM-PAK-20251112
+B062,2,8,64,confirmed,1,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-MRT-20240503
+B063,2,8,64,confirmed,1,2013-2019,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-MRT-20180528
+B064,2,8,66,confirmed,0,2020-2026,military chief,Asia,bilateral,read in part,0,1,1,M-LBN-CD-GBR-20260624
+B065,2,8,69,announced,0,2000-2012,defence minister,Europe,bilateral,read in part,0,1,1,M-PRT-DM-ROU-20060605
+B066,2,8,69,confirmed,0,2013-2019,military chief,International organisation,bilateral,not applicable,1,1,1,M-NATO-FS-PRT-20130301
+B067,2,8,69,confirmed,1,2020-2026,military chief,Europe,bilateral,news or release archive read,1,1,1,M-ROU-CD-PRT-20260202
+B068,2,8,70,confirmed,0,2013-2019,military chief,Africa,bilateral,read in part,0,1,1,M-EGY-CD-GBR-20170131
+B069,2,8,70,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-GBR-DM-EGY-20160918
+B070,2,8,71,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,0,1,1,M-RUS-DM-PRK-20230725
+B071,2,8,73,confirmed,0,2013-2019,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-EST-20171215
+B072,2,8,75,confirmed,0,2000-2012,defence minister,Asia,bilateral,refused automated reading,0,0,0,
+B073,2,8,75,announced,0,2000-2012,defence minister,Asia,bilateral,read in part,0,0,0,
+B074,2,8,75,confirmed,0,2000-2012,defence minister,Asia,bilateral,read in part,0,0,0,
+B075,2,8,75,confirmed,0,2000-2012,military chief,America,bilateral,read in part,0,0,0,
+B076,2,8,84,confirmed,0,2013-2019,defence minister,Europe,bilateral,single pages only,0,1,1,M-HRV-DM-MAR-20140411
+B077,2,8,92,confirmed,0,2020-2026,military chief,Asia,bilateral,read in part,1,1,1,M-LBN-CD-GBR-20201008
+B078,2,8,92,confirmed,0,2020-2026,military chief,Europe,bilateral,news or release archive read,0,1,1,M-GBR-CD-PAK-20201019
+B079,2,8,96,confirmed,0,2000-2012,defence minister,Asia,bilateral,refused automated reading,1,0,0,
+B080,2,8,98,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,0,1,1,M-MKD-DM-SVN-20221017
+B081,2,8,98,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-MKD-20230905
+B082,2,8,79,confirmed,0,2013-2019,defence minister,Europe,multilateral,news or release archive read,0,0,0,
+B083,2,8,83,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,0,1,1,M-SWE-DM-DEU-20250923
+B084,2,8,95,confirmed,0,2020-2026,defence minister,Europe,bilateral,news or release archive read,1,1,1,M-ROU-DM-SVN-20230629
+B085,2,8,106,confirmed,1,2013-2019,defence minister,Europe,bilateral,read in part,0,1,1,M-PRT-DM-STP-20161116
+B086,2,8,109,confirmed,0,2013-2019,defence minister,America,bilateral,read in part,0,0,0,
+B087,2,8,113,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-MNG-20240910
+B088,2,8,120,confirmed,1,2020-2026,military chief,Europe,bilateral,read in part,1,1,1,M-BLR-CD-UZB-20240427
+B089,2,8,130,confirmed,0,2013-2019,defence minister,Europe,multilateral,news or release archive read,0,1,1,M-UKR-DM-BEL-20180607
+B090,2,8,130,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-UKR-DM-GBR-20181120
+B091,2,8,130,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,1,1,1,M-GBR-DM-UKR-20180916
+B092,2,8,28,confirmed,0,2013-2019,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-KAZ-DM-KGZ-20180725
+B093,2,8,29,confirmed,1,2020-2026,defence minister,Africa,bilateral,no own source recorded,0,1,1,M-ZMB-DM-DEU-20230612
+B094,2,8,29,confirmed,0,2020-2026,military chief,Africa,bilateral,no own source recorded,0,0,0,
+B095,2,8,30,confirmed,0,2000-2012,military chief,Africa,bilateral,read in part,0,0,0,
+B096,2,8,30,confirmed,0,2000-2012,military chief,Africa,bilateral,read in part,0,0,0,
+B097,2,8,30,confirmed,0,2000-2012,military chief,Africa,bilateral,read in part,0,0,0,
+B098,2,8,31,confirmed,0,2020-2026,military chief,Asia,bilateral,read in part,0,1,1,M-BGD-AR-IND-20230427
+B099,2,8,31,announced,0,2020-2026,defence minister,Asia,bilateral,refused automated reading,0,0,1,M-CHN-DM-BGD-20210427
+B100,2,8,31,announced,0,2020-2026,defence minister,Asia,bilateral,refused automated reading,0,0,1,M-CHN-DM-LKA-20210422
+B101,2,8,31,confirmed,0,2013-2019,military chief,Asia,bilateral,read in part,0,1,1,M-BGD-AR-CHN-201911
+B102,2,8,31,confirmed,0,2020-2026,military chief,Asia,bilateral,news or release archive read,0,0,1,M-IND-AR-BGD-20210408
+B103,2,8,32,confirmed,0,2020-2026,defence minister,Asia,bilateral,read in part,0,1,1,M-LAO-DM-VNM-20221207
+B104,2,8,32,confirmed,0,2020-2026,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-IND-DM-VNM-20220608
+B105,2,8,33,confirmed,0,2013-2019,defence minister,Europe,bilateral,refused automated reading,0,0,0,
+B106,2,8,35,confirmed,1,2020-2026,defence minister,Africa,bilateral,no own source recorded,1,0,1,M-SDN-DM-IDN-20260909
+B107,2,8,126,confirmed,1,2020-2026,defence minister,Europe,bilateral,read in part,1,1,1,M-XKX-DM-USA-202501
+B108,2,8,126,confirmed,1,2020-2026,military chief,Europe,bilateral,read in part,1,1,1,M-XKX-CD-USA-202501
+B109,2,8,128,confirmed,0,2020-2026,defence minister,Africa,bilateral,no own source recorded,1,1,1,M-GNQ-DM-UGA-20220302
+B110,2,8,138,confirmed,0,2000-2012,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-DNK-DM-SRB-20110110
+B111,2,8,139,confirmed,0,2013-2019,military chief,Europe,bilateral,read in part,0,1,1,M-BLR-CD-AZE-20160713
+B112,2,8,139,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,1,1,1,M-BLR-DM-RUS-20260602
+B113,2,8,140,confirmed,0,2020-2026,military chief,Asia,bilateral,news or release archive read,0,1,1,M-QAT-CD-PAK-20231012
+B114,2,8,142,confirmed,1,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-JAM-20220120
+B115,2,8,142,confirmed,0,2013-2019,military chief,America,multilateral,read in part,0,0,0,
+B116,2,8,143,confirmed,0,2020-2026,military chief,Europe,bilateral,news or release archive read,1,1,1,M-GBR-AR-PAK-202611
+B117,2,8,146,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-MDA-20230517
+B118,2,8,147,confirmed,0,2000-2012,defence minister,America,bilateral,news or release archive read,0,0,0,
+B119,2,8,155,confirmed,0,2020-2026,military chief,Asia,bilateral,read in part,0,1,1,M-VNM-CD-CUB-20250615
+B120,2,8,161,confirmed,0,2020-2026,military chief,Europe,bilateral,news or release archive read,0,1,1,M-AUT-CD-SVK-20210505
+B121,2,8,161,confirmed,0,2020-2026,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B122,2,8,162,confirmed,0,2000-2012,defence minister,America,bilateral,no own source recorded,0,1,1,M-SLV-DM-TWN-20101026
+B123,2,8,163,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,1,1,1,M-GBR-DM-OMN-20150304
+B124,2,8,163,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-GBR-DM-OMN-20150927
+B125,2,8,164,confirmed,0,2013-2019,defence minister,Africa,bilateral,no own source recorded,0,0,0,
+B126,2,8,164,confirmed,0,2013-2019,military chief,Africa,bilateral,no own source recorded,0,0,0,
+B127,2,8,165,confirmed,1,2020-2026,military chief,International organisation,bilateral,not applicable,1,1,1,M-NATO-FS-MNE-20240123
+B128,2,8,152,confirmed,1,2020-2026,military chief,Africa,bilateral,no own source recorded,0,1,1,M-LBY-CD-PAK-20250718
+B129,2,8,165,confirmed,0,2000-2012,military chief,International organisation,bilateral,not applicable,1,0,0,
+B130,2,8,167,confirmed,0,2020-2026,defence minister,Asia,bilateral,refused automated reading,0,1,1,M-CHN-DM-SRB-20210327
+B131,2,8,176,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-NLD-20240906
+B132,2,8,181,confirmed,0,2013-2019,military chief,America,bilateral,no own source recorded,1,0,1,M-BLZ-CD-GBR-20140107
+B133,2,8,185,confirmed,0,2020-2026,military chief,Asia,bilateral,refused automated reading,0,1,1,M-PAK-AR-AFG-20200609
+B134,2,8,186,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,1,0,0,
+B135,2,8,193,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,1,0,0,
+B136,2,8,38,confirmed,1,2013-2019,military chief,Africa,bilateral,no own source recorded,0,1,1,M-TZA-AR-DEU-20150709
+B137,2,8,38,confirmed,1,2020-2026,military chief,Africa,bilateral,no own source recorded,0,1,1,M-TZA-CD-RWA-20210823
+B138,2,8,40,confirmed,0,2020-2026,defence minister,Africa,bilateral,read in part,0,1,1,M-SOM-DM-PAK-20260804
+B139,2,8,40,confirmed,0,2020-2026,military chief,Africa,bilateral,read in part,0,0,0,
+B140,2,8,41,confirmed,1,2020-2026,military chief,Asia,bilateral,no own source recorded,0,1,1,M-BTN-AR-IND-20250201
+B141,2,8,42,confirmed,0,2020-2026,defence minister,Africa,bilateral,no own source recorded,0,0,0,
+B142,2,8,38,confirmed,0,2013-2019,military chief,Africa,bilateral,no own source recorded,0,0,0,
+B143,2,8,41,confirmed,1,2020-2026,military chief,Asia,bilateral,news or release archive read,0,1,1,M-IND-AR-BTN-20250630
+B144,2,8,43,confirmed,0,2020-2026,defence minister,Africa,bilateral,read in part,1,1,1,M-NGA-DM-BEN-20260804
+B145,2,8,43,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,0,1,M-USA-FS-BEN-20240506
+B146,2,8,45,confirmed,0,2000-2012,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B147,2,8,45,confirmed,0,2000-2012,defence minister,America,bilateral,news or release archive read,0,0,0,
+B148,2,8,46,confirmed,0,2013-2019,defence minister,Africa,multilateral,no own source recorded,1,0,0,
+B149,2,8,46,confirmed,1,2000-2012,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-MDG-20090120
+B150,2,8,47,confirmed,0,2020-2026,military chief,Asia,bilateral,news or release archive read,1,1,1,M-AZE-CD-ITA-20240919
+B151,2,8,48,confirmed,0,2020-2026,defence minister,America,multilateral,no own source recorded,0,0,0,
+B152,2,8,48,confirmed,0,2020-2026,military chief,America,bilateral,no own source recorded,0,0,0,
+B153,2,8,49,confirmed,0,2020-2026,military chief,Asia,bilateral,news or release archive read,0,0,0,
+B154,2,8,49,confirmed,1,2020-2026,military chief,America,bilateral,read in part,1,0,1,M-USA-FS-PLW-20260528
+B155,2,8,49,confirmed,0,2020-2026,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-PLW-20200828
+B156,2,8,50,confirmed,0,2020-2026,defence minister,Asia,multilateral,refused automated reading,1,0,0,
+B157,2,8,50,confirmed,0,2020-2026,defence minister,Asia,multilateral,refused automated reading,1,0,0,
+B158,2,8,50,confirmed,0,2020-2026,military chief,Asia,multilateral,refused automated reading,1,0,0,
+B159,2,8,50,confirmed,0,2020-2026,defence minister,Asia,multilateral,news or release archive read,1,1,1,M-AZE-DM-TUR-20260520
+B160,2,8,51,confirmed,0,2000-2012,military chief,America,bilateral,no own source recorded,0,0,0,
+B161,2,8,51,confirmed,0,2000-2012,military chief,America,bilateral,no own source recorded,0,0,0,
+B162,2,8,52,confirmed,1,2000-2012,military chief,America,bilateral,read in part,1,1,1,M-USA-FS-DJI-20010723
+B163,2,8,52,confirmed,1,2000-2012,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-ERI-20010716
+B164,2,8,52,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-ETH-20251124
+B165,2,8,52,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,0,0,
+B166,2,8,52,confirmed,0,2013-2019,military chief,America,bilateral,read in part,0,0,0,
+B167,2,8,54,confirmed,0,2020-2026,defence minister,Europe,bilateral,no own source recorded,1,1,1,M-BEL-DM-RWA-20240408
+B168,2,8,54,confirmed,0,2000-2012,military chief,America,bilateral,read in part,0,0,0,
+B169,2,8,57,confirmed,0,2000-2012,defence minister,Europe,bilateral,no own source recorded,0,0,0,
+B170,2,8,50,confirmed,0,2020-2026,defence minister,Asia,multilateral,refused automated reading,1,0,0,
+B171,2,8,62,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-KHM-20250224
+B172,2,8,65,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,0,0,
+B173,2,8,62,confirmed,0,2020-2026,military chief,Asia,bilateral,read in part,0,1,1,M-VNM-CD-KHM-20250604
+B174,2,8,62,confirmed,0,2020-2026,defence minister,Asia,bilateral,read in part,0,1,1,M-KHM-DM-LAO-20251013
+B175,2,8,63,confirmed,0,2000-2012,defence minister,Europe,bilateral,refused automated reading,0,0,0,
+B176,2,8,66,confirmed,0,2000-2012,defence minister,Asia,bilateral,read in part,0,0,1,M-LBN-DM-USA-200905
+B177,2,8,66,confirmed,0,2000-2012,military chief,Asia,bilateral,read in part,0,0,0,
+B178,2,8,67,confirmed,0,2000-2012,military chief,Africa,bilateral,no answer,0,1,1,M-BWA-CD-RWA-20110322
+B179,2,8,67,confirmed,0,2020-2026,defence minister,Africa,bilateral,no answer,0,1,1,M-BWA-DM-RWA-20220427
+B180,2,8,72,announced,0,2000-2012,defence minister,Europe,bilateral,read in part,0,0,0,
+B181,2,8,72,confirmed,0,2000-2012,defence minister,America,bilateral,news or release archive read,0,0,0,
+B182,2,8,73,confirmed,0,2013-2019,military chief,International organisation,bilateral,not applicable,0,0,0,
+B183,2,8,73,confirmed,0,2013-2019,defence minister,Europe,bilateral,read in part,0,0,0,
+B184,2,8,76,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-ITA-DM-LBN-20130516
+B185,2,8,76,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-ITA-DM-LBN-20130619
+B186,2,8,76,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-ITA-DM-LBN-20131225
+B187,2,8,76,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B188,2,8,76,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B189,2,8,76,confirmed,0,2013-2019,military chief,Europe,bilateral,news or release archive read,1,0,0,
+B190,2,8,76,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-ITA-DM-XKX-20131216
+B191,2,8,78,confirmed,0,2000-2012,military chief,Asia,bilateral,refused automated reading,1,0,0,
+B192,2,8,78,confirmed,0,2000-2012,defence minister,Asia,multilateral,news or release archive read,1,0,0,
+B193,2,8,78,confirmed,0,2000-2012,defence minister,Africa,multilateral,no own source recorded,1,0,0,
+B194,2,8,78,confirmed,0,2000-2012,military chief,Asia,bilateral,"opened, nothing usable",0,0,0,
+B195,2,8,79,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B196,2,8,81,confirmed,0,2000-2012,defence minister,Asia,bilateral,refused automated reading,0,1,1,M-CHN-DM-RUS-20031215
+B197,2,8,82,confirmed,0,2013-2019,defence minister,Asia,bilateral,no own source recorded,0,0,0,
+B198,2,8,85,confirmed,0,2013-2019,military chief,Asia,bilateral,news or release archive read,0,0,0,
+B199,2,8,86,confirmed,1,2020-2026,defence minister,America,bilateral,no own source recorded,0,1,1,M-HND-DM-USA-20250422
+B200,2,8,86,confirmed,1,2020-2026,military chief,America,bilateral,no own source recorded,0,1,1,M-HND-CD-USA-20250422
+B201,2,8,86,confirmed,0,2020-2026,defence minister,America,bilateral,no own source recorded,0,1,1,M-HND-DM-USA-20241007
+B202,2,8,88,confirmed,0,2013-2019,military chief,Asia,bilateral,read in part,0,1,1,M-LAO-CD-VNM-20180513
+B203,2,8,88,confirmed,0,2013-2019,defence minister,Asia,bilateral,read in part,0,1,1,M-VNM-DM-LAO-20160523
+B204,2,8,90,confirmed,1,2020-2026,military chief,Africa,bilateral,no answer,0,1,1,M-AGO-CD-RWA-20210728
+B205,2,8,90,announced,0,2000-2012,military chief,America,bilateral,read in part,0,0,0,
+B206,2,8,90,confirmed,0,2000-2012,military chief,America,bilateral,read in part,0,0,0,
+B207,2,8,91,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-PER-20230914
+B208,2,8,91,confirmed,0,2013-2019,military chief,America,bilateral,news or release archive read,0,1,1,M-PER-AR-USA-201902
+B209,2,8,93,confirmed,1,2013-2019,military chief,Oceania,bilateral,refused automated reading,0,1,1,M-AUS-CD-VUT-20190120
+B210,2,8,93,confirmed,1,2013-2019,military chief,Oceania,bilateral,refused automated reading,0,1,1,M-AUS-CD-TON-20190120
+B211,2,8,93,confirmed,1,2013-2019,military chief,Oceania,bilateral,refused automated reading,0,1,1,M-AUS-CD-FJI-20190120
+B212,2,8,93,confirmed,1,2013-2019,military chief,Oceania,bilateral,refused automated reading,0,1,1,M-AUS-CD-SLB-20190120
+B213,2,8,93,confirmed,0,2020-2026,defence minister,Oceania,bilateral,refused automated reading,1,1,1,M-AUS-DM-VUT-20240918
+B214,2,8,93,confirmed,0,2020-2026,military chief,Oceania,bilateral,refused automated reading,1,0,0,
+B215,2,8,93,confirmed,0,2020-2026,military chief,Oceania,bilateral,refused automated reading,1,0,0,
+B216,2,8,94,confirmed,0,2020-2026,military chief,Africa,bilateral,read in part,1,0,0,
+B217,2,8,95,confirmed,0,2020-2026,military chief,Europe,bilateral,news or release archive read,0,1,1,M-ROU-CD-MDA-20240625
+B218,2,8,96,confirmed,0,2000-2012,military chief,Asia,bilateral,read in part,0,1,1,M-MYS-CD-SGP-20070527
+B219,2,8,96,confirmed,0,2000-2012,military chief,Asia,bilateral,read in part,0,0,0,
+B220,2,8,97,confirmed,1,2000-2012,defence minister,Africa,bilateral,no own source recorded,0,1,1,M-BFA-DM-DEU-20100930
+B221,2,8,97,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-TUN-20251112
+B222,2,8,97,confirmed,0,2013-2019,military chief,Africa,bilateral,no own source recorded,0,1,1,M-BFA-CD-RWA-20130706
+B223,2,8,98,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-NATO-FS-MKD-20230926
+B224,2,8,99,confirmed,0,2013-2019,military chief,Oceania,bilateral,refused automated reading,0,0,0,
+B225,2,8,99,confirmed,0,2013-2019,military chief,Oceania,bilateral,refused automated reading,0,0,0,
+B226,2,8,101,confirmed,0,2020-2026,defence minister,Asia,bilateral,read in part,0,1,1,M-MYS-DM-BRN-20240708
+B227,2,8,101,confirmed,0,2020-2026,military chief,Asia,bilateral,"opened, nothing usable",0,1,1,M-THA-CD-BRN-20240619
+B228,2,8,103,confirmed,0,2013-2019,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-JOR-20150721
+B229,2,8,103,confirmed,0,2013-2019,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-SAU-20150722
+B230,2,8,103,confirmed,0,2013-2019,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-ISR-20150719
+B231,2,8,103,confirmed,0,2013-2019,defence minister,Europe,bilateral,refused automated reading,0,1,1,M-GRC-DM-JOR-20160121
+B232,2,8,104,confirmed,0,2020-2026,military chief,America,multilateral,no own source recorded,0,0,0,
+B233,2,8,104,confirmed,1,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-GRD-20251014
+B234,2,8,104,confirmed,1,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-ATG-20251014
+B235,2,8,105,confirmed,0,2013-2019,defence minister,Europe,bilateral,read in part,1,0,1,M-FRA-DM-MLI-20130307
+B236,2,8,105,confirmed,0,2013-2019,defence minister,Europe,bilateral,read in part,1,0,0,
+B237,2,8,105,confirmed,0,2013-2019,defence minister,Europe,bilateral,read in part,0,0,0,
+B238,2,8,105,announced,0,2013-2019,defence minister,Europe,bilateral,read in part,0,0,0,
+B239,2,8,105,announced,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B240,2,8,106,confirmed,1,2020-2026,military chief,Africa,bilateral,read in part,1,1,1,M-STP-CD-NGA-20220122
+B241,2,8,106,confirmed,0,2000-2012,defence minister,Africa,bilateral,read in part,0,0,0,
+B242,2,8,106,confirmed,0,2000-2012,military chief,America,bilateral,read in part,0,0,0,
+B243,2,8,107,announced,1,2020-2026,defence minister,Oceania,bilateral,refused automated reading,1,1,1,M-AUS-DM-KIR-202501
+B244,2,8,107,announced,0,2020-2026,defence minister,Oceania,bilateral,refused automated reading,1,1,1,M-AUS-DM-SLB-202501
+B245,2,8,108,confirmed,0,2020-2026,military chief,Europe,bilateral,read in part,0,0,0,
+B246,2,8,108,announced,0,2020-2026,defence minister,Europe,bilateral,read in part,0,1,1,M-PRT-DM-GNB-20211214
+B247,2,8,110,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,1,1,1,M-RUS-DM-KAZ-20201016
+B248,2,8,111,announced,0,2000-2012,defence minister,Europe,bilateral,read in part,0,0,0,
+B249,2,8,112,confirmed,0,2013-2019,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B250,2,8,114,confirmed,0,2013-2019,military chief,America,bilateral,read in part,0,0,0,
+B251,2,8,116,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-SEN-202302
+B252,2,8,116,confirmed,0,2020-2026,military chief,Africa,bilateral,"opened, nothing usable",0,1,1,M-SEN-CD-RWA-20240506
+B253,2,8,117,confirmed,0,2000-2012,military chief,Asia,multilateral,read in part,0,0,0,
+B254,2,8,117,announced,0,2013-2019,defence minister,Europe,bilateral,read in part,0,1,1,M-PRT-DM-TLS-20141125
+B255,2,8,118,confirmed,1,2020-2026,military chief,Africa,bilateral,no own source recorded,0,1,1,M-SWZ-CD-RWA-20230816
+B256,2,8,119,confirmed,1,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-CRI-20230206
+B257,2,8,120,confirmed,0,2000-2012,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-UZB-20120329
+B258,2,8,121,confirmed,1,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-EU-FS-MLT-20240904
+B259,2,8,121,confirmed,0,2013-2019,defence minister,Europe,bilateral,refused automated reading,0,0,0,
+B260,2,8,121,confirmed,0,2013-2019,military chief,Europe,bilateral,refused automated reading,0,0,0,
+B261,2,8,123,confirmed,0,2000-2012,defence minister,Africa,bilateral,no own source recorded,0,1,1,M-GAB-DM-CHN-20010401
+B262,2,8,124,confirmed,0,2013-2019,military chief,Europe,bilateral,news or release archive read,1,0,0,
+B263,2,8,126,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,1,1,1,M-XKX-DM-ALB-20230908
+B264,2,8,126,confirmed,0,2020-2026,defence minister,Europe,multilateral,read in part,1,0,0,
+B265,2,8,126,confirmed,0,2020-2026,military chief,Europe,multilateral,read in part,1,1,1,M-XKX-CD-GBR-202309
+B266,2,8,126,confirmed,0,2020-2026,defence minister,Europe,multilateral,read in part,1,0,0,
+B267,2,8,126,confirmed,0,2020-2026,military chief,Europe,multilateral,read in part,1,1,1,M-XKX-CD-DEU-202309
+B268,2,8,126,confirmed,0,2020-2026,military chief,Europe,multilateral,read in part,1,1,1,M-XKX-CD-MKD-202309
+B269,2,8,126,confirmed,0,2000-2012,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B270,2,8,127,confirmed,0,2020-2026,defence minister,Asia,bilateral,refused automated reading,1,0,0,
+B271,2,8,129,confirmed,0,2013-2019,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-VAT-20130115
+B272,2,8,129,confirmed,0,2013-2019,defence minister,America,bilateral,read in part,0,1,1,M-USA-DM-ITA-20130116
+B273,2,8,132,confirmed,0,2000-2012,military chief,America,bilateral,read in part,0,0,0,
+B274,2,8,132,confirmed,0,2000-2012,defence minister,Asia,bilateral,read in part,0,1,1,M-KOR-DM-USA-20121024
+B275,2,8,134,confirmed,0,2020-2026,defence minister,Africa,bilateral,news or release archive read,0,1,1,M-ETH-DM-SOM-20250102
+B276,2,8,134,confirmed,0,2020-2026,military chief,America,bilateral,read in part,1,1,1,M-USA-FS-ETH-20260128
+B277,2,8,134,confirmed,0,2020-2026,military chief,Africa,bilateral,news or release archive read,0,1,1,M-ETH-CD-RWA-20250415
+B278,2,8,134,confirmed,0,2020-2026,military chief,Africa,bilateral,read in part,0,1,1,M-RWA-CD-ETH-20250313
+B279,2,8,135,confirmed,1,2013-2019,military chief,Africa,bilateral,read in part,1,1,1,M-NGA-CD-NER-201604
+B280,2,8,135,confirmed,1,2013-2019,military chief,Africa,bilateral,read in part,1,1,1,M-NGA-CD-CMR-201604
+B281,2,8,135,confirmed,0,2000-2012,defence minister,Europe,bilateral,read in part,0,1,1,M-FRA-DM-NER-20110110
+B282,2,8,136,confirmed,0,2013-2019,defence minister,Oceania,multilateral,read in part,1,0,0,
+B283,2,8,137,confirmed,0,2020-2026,defence minister,Europe,bilateral,refused automated reading,0,0,0,
+B284,2,8,137,confirmed,0,2020-2026,military chief,Europe,bilateral,refused automated reading,0,0,0,
+B285,2,8,138,confirmed,0,2000-2012,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B286,2,8,138,confirmed,0,2000-2012,defence minister,Europe,bilateral,news or release archive read,1,1,1,M-DNK-DM-AFG-201103
+B287,2,8,138,confirmed,0,2000-2012,military chief,Europe,bilateral,news or release archive read,0,1,1,M-DNK-CD-SRB-20110720
+B288,2,8,139,announced,0,2013-2019,military chief,Asia,bilateral,news or release archive read,0,0,0,
+B289,2,8,140,confirmed,0,2020-2026,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-QAT-DM-UZB-20230609
+B290,2,8,141,confirmed,0,2020-2026,military chief,Africa,bilateral,no own source recorded,0,1,1,M-MWI-CD-USA-20240220
+B291,2,8,143,confirmed,0,2020-2026,military chief,Asia,bilateral,refused automated reading,0,1,1,M-PAK-CD-TUR-20210331
+B292,2,8,143,confirmed,0,2020-2026,military chief,Asia,bilateral,refused automated reading,0,1,1,M-PAK-AR-QAT-20210127
+B293,2,8,143,confirmed,0,2020-2026,defence minister,Asia,bilateral,refused automated reading,1,1,1,M-CHN-DM-PAK-20201202
+B294,2,8,143,confirmed,0,2020-2026,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-TJK-DM-PAK-20210714
+B295,2,8,145,announced,0,2013-2019,military chief,Oceania,bilateral,refused automated reading,0,0,0,
+B296,2,8,146,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,0,0,
+B297,2,8,146,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,0,0,
+B298,2,8,146,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,0,0,
+B299,2,8,146,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,0,0,
+B300,2,8,146,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,0,0,
+B301,2,8,146,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,0,0,0,
+B302,2,8,147,confirmed,0,2000-2012,defence minister,America,bilateral,news or release archive read,0,0,0,
+B303,2,8,149,confirmed,1,2020-2026,defence minister,Africa,bilateral,no own source recorded,0,1,1,M-ZWE-DM-RWA-20210802
+B304,2,8,151,confirmed,0,2013-2019,military chief,International organisation,bilateral,not applicable,0,0,0,
+B305,2,8,151,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,1,1,M-EU-FS-BIH-20211028
+B306,2,8,152,confirmed,0,2020-2026,military chief,Asia,bilateral,read in part,0,1,1,M-TUR-CD-LBY-20240714
+B307,2,8,155,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-NIC-CD-CUB-20251006
+B308,2,8,155,confirmed,0,2020-2026,defence minister,America,bilateral,no answer,0,1,1,M-CUB-DM-VNM-20230622
+B309,2,8,155,confirmed,0,2020-2026,military chief,Europe,bilateral,read in part,1,1,1,M-BLR-CD-CUB-20250804
+B310,2,8,155,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,0,1,1,M-BLR-DM-CUB-20240130
+B311,2,8,156,confirmed,0,2013-2019,military chief,Africa,bilateral,refused automated reading,0,0,0,
+B312,2,8,157,confirmed,1,2000-2012,defence minister,Africa,bilateral,no own source recorded,0,1,1,M-BDI-DM-TZA-20000705
+B313,2,8,157,confirmed,0,2000-2012,defence minister,Africa,bilateral,no own source recorded,0,0,1,M-TZA-DM-BDI-2000
+B314,2,8,157,confirmed,0,2013-2019,military chief,Africa,bilateral,no own source recorded,1,1,1,M-BDI-CD-RWA-20130618
+B315,2,8,158,confirmed,0,2020-2026,defence minister,Asia,multilateral,refused automated reading,0,1,1,M-PHL-DM-SGP-20230603
+B316,2,8,158,confirmed,0,2020-2026,military chief,Asia,multilateral,refused automated reading,0,1,1,M-PHL-CD-SGP-20230602
+B317,2,8,158,confirmed,0,2020-2026,defence minister,Europe,multilateral,news or release archive read,0,1,1,M-GBR-DM-SGP-20230531
+B318,2,8,158,confirmed,0,2020-2026,defence minister,America,multilateral,news or release archive read,0,1,1,M-CAN-DM-SGP-20230530
+B319,2,8,158,confirmed,0,2020-2026,military chief,Oceania,multilateral,refused automated reading,0,1,1,M-AUS-CD-SGP-20230602
+B320,2,8,158,confirmed,0,2020-2026,military chief,Asia,multilateral,news or release archive read,0,1,1,M-JPN-CD-SGP-20230602
+B321,2,8,158,confirmed,0,2020-2026,military chief,America,multilateral,read in part,0,1,0,
+B322,2,8,159,confirmed,0,2000-2012,defence minister,Europe,bilateral,news or release archive read,0,1,1,M-DNK-DM-ISL-200903
+B323,2,8,159,confirmed,0,2013-2019,military chief,Europe,bilateral,no own source recorded,0,0,0,
+B324,2,8,160,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-TGO-20210922
+B325,2,8,160,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-BEN-20210922
+B326,2,8,161,confirmed,0,2020-2026,military chief,International organisation,bilateral,not applicable,0,0,0,
+B327,2,8,161,confirmed,0,2020-2026,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B328,2,8,161,confirmed,0,2020-2026,military chief,Europe,bilateral,news or release archive read,0,0,0,
+B329,2,8,164,confirmed,0,2020-2026,defence minister,Africa,bilateral,no own source recorded,0,0,0,
+B330,2,8,164,confirmed,0,2020-2026,defence minister,Africa,multilateral,no own source recorded,0,0,0,
+B331,2,8,164,announced,0,2020-2026,defence minister,Africa,bilateral,no own source recorded,0,0,0,
+B332,2,8,164,confirmed,0,2020-2026,defence minister,Africa,bilateral,no own source recorded,0,0,0,
+B333,2,8,165,announced,0,2000-2012,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B334,2,8,166,confirmed,0,2020-2026,military chief,America,bilateral,read in part,1,0,0,
+B335,2,8,167,confirmed,0,2020-2026,defence minister,Asia,bilateral,refused automated reading,0,1,1,M-CHN-DM-VNM-20210424
+B336,2,8,168,confirmed,0,2000-2012,military chief,Asia,bilateral,refused automated reading,0,1,1,M-ISR-CD-IND-20091208
+B337,2,8,168,confirmed,0,2000-2012,military chief,Asia,bilateral,news or release archive read,0,1,1,M-IND-AR-ISR-20091108
+B338,2,8,172,confirmed,0,2013-2019,military chief,International organisation,bilateral,not applicable,0,0,0,
+B339,2,8,173,confirmed,0,2020-2026,defence minister,Oceania,bilateral,refused automated reading,1,1,1,M-AUS-DM-SLB-202405
+B340,2,8,174,confirmed,0,2000-2012,defence minister,Europe,bilateral,news or release archive read,0,0,0,
+B341,2,8,174,confirmed,0,2000-2012,defence minister,Europe,bilateral,read in part,0,1,1,M-ALB-DM-BEL-20050307
+B342,2,8,174,confirmed,0,2000-2012,defence minister,Europe,bilateral,read in part,0,0,0,
+B343,2,8,175,confirmed,0,2020-2026,military chief,Africa,bilateral,news or release archive read,0,1,1,M-UGA-CD-RWA-20240812
+B344,2,8,175,confirmed,0,2020-2026,military chief,Africa,bilateral,news or release archive read,1,1,1,M-UGA-CD-RWA-20250320
+B345,2,8,176,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,0,0,0,
+B346,2,8,177,confirmed,0,2000-2012,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-IND-DM-USA-20050628
+B347,2,8,177,confirmed,0,2000-2012,defence minister,Asia,bilateral,news or release archive read,0,1,1,M-IND-DM-RUS-20051115
+B348,2,8,177,confirmed,0,2000-2012,defence minister,Asia,bilateral,read in part,0,1,1,M-SGP-DM-IND-20050315
+B349,2,8,181,confirmed,0,2013-2019,military chief,America,bilateral,no own source recorded,0,1,1,M-BLZ-CD-USA-20151022
+B350,2,8,183,confirmed,0,2000-2012,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-SGP-20051114
+B351,2,8,186,confirmed,0,2020-2026,defence minister,Europe,bilateral,read in part,0,1,1,M-CZE-DM-DEU-20260609
+B352,2,8,186,confirmed,0,2000-2012,military chief,Europe,multilateral,read in part,0,0,0,
+B353,2,8,188,confirmed,0,2020-2026,military chief,America,bilateral,read in part,0,1,1,M-USA-FS-TON-20220915
+B354,2,8,188,confirmed,0,2020-2026,defence minister,Oceania,multilateral,refused automated reading,0,1,1,M-AUS-DM-TON-20221017
+B355,2,8,188,confirmed,0,2020-2026,defence minister,Oceania,multilateral,no own source recorded,0,0,0,
+B356,2,8,188,confirmed,0,2020-2026,defence minister,Oceania,multilateral,refused automated reading,0,0,0,
+B357,2,8,189,confirmed,0,2000-2012,defence minister,Asia,bilateral,refused automated reading,0,0,0,
+B358,2,8,189,confirmed,0,2020-2026,military chief,Asia,bilateral,refused automated reading,0,1,1,M-SAU-CD-IRQ-20210302
+B359,2,8,190,confirmed,0,2020-2026,military chief,Europe,bilateral,news or release archive read,0,0,0,
+B360,2,8,192,announced,0,2000-2012,defence minister,Oceania,bilateral,refused automated reading,1,0,0,
+B361,2,8,192,announced,0,2000-2012,defence minister,Oceania,bilateral,refused automated reading,1,0,0,
+B362,2,8,177,confirmed,0,2000-2012,defence minister,Asia,bilateral,news or release archive read,0,0,1,M-UZB-DM-IND-20050405
+B363,2,8,192,confirmed,0,2000-2012,defence minister,Oceania,bilateral,refused automated reading,0,0,0,
+B364,2,8,193,confirmed,0,2013-2019,military chief,Africa,bilateral,no own source recorded,1,0,0,
+B365,2,8,197,confirmed,0,2020-2026,defence minister,America,multilateral,news or release archive read,0,1,1,M-CAN-DM-BEL-20260210
+B366,2,8,197,confirmed,0,2020-2026,defence minister,America,multilateral,news or release archive read,0,1,1,M-CAN-DM-DEU-20260210

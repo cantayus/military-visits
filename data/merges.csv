@@ -1,0 +1,111 @@
+retired_id,visit_id,issue,assessment
+M-AFG-AR-IND-20160823,M-AFG-CD-IND-20160830,office,supported
+M-AUT-AR-CHN-200409,M-AUT-CD-CHN-20040918,office,supported
+M-BEN-AR-RWA-20220723,M-BEN-CD-RWA-20220723,office,supported
+M-BGD-NV-IND-201710,M-BGD-NV-IND-20170826,date or repeated report,supported
+M-AZE-CD-BLR-20160713,M-BLR-CD-AZE-20160713,direction,supported
+M-PRY-DM-BRA-20260715,M-BRA-DM-PRY-20260715,direction,supported
+M-CHN-AR-AFG-20160301,M-CHN-CD-AFG-201602,office,supported
+M-CHN-AR-USA-20140512,M-CHN-CD-USA-20140513,office,supported
+M-IDN-DM-CHN-20260821,M-CHN-DM-IDN-20260821,direction,supported
+M-CHN-DM-IND-20180726,M-CHN-DM-IND-20180819,date or repeated report,supported
+M-CHN-DM-LAO-202412,M-CHN-DM-LAO-20241122,date or repeated report,supported
+M-CHN-FS-CHL-201009,M-CHN-FS-CHL-201008,date or repeated report,supported
+M-CZE-AR-MKD-20160614,M-CZE-CD-MKD-20160614,office,supported
+M-DEU-DM-POL-20181107,M-DEU-DM-POL-20181102,date or repeated report,supported
+M-EGY-CD-PAK-20150407,M-EGY-DM-PAK-20150406,office,probable
+M-ETH-AR-SOM-20250223,M-ETH-CD-SOM-20250222,office,supported
+M-UGA-CD-ETH-20240702,M-ETH-CD-UGA-20240702,direction,supported
+M-GBR-AF-JPN-202309,M-GBR-AF-JPN-20231003,date or repeated report,supported
+M-GBR-CD-CHN-201011,M-GBR-AR-CHN-201011,office,supported
+M-GBR-AR-IND-202308,M-GBR-AR-IND-20230925,date or repeated report,supported
+M-GBR-AR-CHN-201503,M-GBR-CD-CHN-201503,office,supported
+M-GBR-AR-ISR-20190415,M-GBR-CD-ISR-20190416,office,supported
+M-GRC-AR-BEL-202501,M-GRC-CD-BEL-202501,office,supported
+M-HRV-DM-QAT-20160216,M-HRV-CD-QAT-20160215,office,supported
+M-IDN-DM-KHM-20220616,M-IDN-DM-KHM-20220621,date or repeated report,supported
+M-IND-AF-ZAF-20240614,M-IND-AF-ZAF-20240505,date or repeated report,supported
+M-IND-AR-BGD-20170322,M-IND-AR-BGD-20170329,date or repeated report,supported
+M-IND-AR-NPL-20170319,M-IND-AR-NPL-20170328,date or repeated report,supported
+M-IND-AR-NPL-20201023,M-IND-AR-NPL-20201103,date or repeated report,supported
+M-IND-AR-NPL-20201125,M-IND-AR-NPL-20201103,date or repeated report,supported
+M-IND-AR-SAU-20201204,M-IND-AR-SAU-20201213,date or repeated report,supported
+M-IND-CD-JPN-20231210,M-IND-CD-JPN-20231215,date or repeated report,supported
+M-IND-DM-EGY-20221017,M-IND-DM-EGY-20220917,date or repeated report,supported
+M-IND-NV-JPN-201611,M-IND-NV-JPN-20161218,date or repeated report,probable
+M-IND-NV-JPN-20221110,M-IND-NV-JPN-20221105,date or repeated report,supported
+M-ISR-DM-MAR-20211115,M-ISR-DM-MAR-20211123,date or repeated report,supported
+M-ITA-CD-AUS-20240813,M-ITA-CD-AUS-20240731,date or repeated report,supported
+M-ITA-CD-BEL-20260210,M-ITA-CD-BEL-20260121,date or repeated report,supported
+M-ITA-CD-LBY-20250114,M-ITA-CD-LBY-20241223,date or repeated report,supported
+M-ITA-CD-SAU-20260116,M-ITA-CD-SAU-202512,date or repeated report,supported
+M-ITA-DM-GBR-20260806,M-ITA-DM-GBR-20260721,date or repeated report,supported
+M-ITA-DM-QAT-20260107,M-ITA-DM-QAT-20251120,date or repeated report,supported
+M-ITA-DM-SRB-202012,M-ITA-DM-SRB-20201215,date or repeated report,supported
+M-JOR-CD-NGA-20170925,M-JOR-AF-NGA-20170925,office,supported
+M-JPN-CD-AUS-202206,M-JPN-CD-AUS-20220723,date or repeated report,supported
+M-JPN-CD-IND-202203,M-JPN-CD-IND-202204,date or repeated report,supported
+M-JPN-CD-LAO-201612,M-JPN-CD-LAO-20161127,date or repeated report,probable
+M-JPN-AR-MMR-20140527,M-JPN-CD-MMR-20140527,office,supported
+M-JPN-DM-CHE-202602,M-JPN-DM-CHE-20260120,date or repeated report,supported
+M-JPN-NV-AUS-202310,M-JPN-NV-AUS-20231107,date or repeated report,supported
+M-JPN-NV-AUS-202312,M-JPN-NV-AUS-20231107,date or repeated report,supported
+M-JPN-NV-USA-202511,M-JPN-NV-USA-202510,date or repeated report,supported
+M-KEN-AR-PAK-20210622,M-KEN-CD-PAK-20210622,office,supported
+M-KEN-AR-RWA-20230628,M-KEN-CD-RWA-20230627,office,supported
+M-KEN-AR-SOM-20191224,M-KEN-CD-SOM-20191222,office,supported
+M-KHM-AR-CHN-20141116,M-KHM-CD-CHN-201411,office,supported
+M-KWT-AR-FRA-20181024,M-KWT-CD-FRA-20181022,office,supported
+M-KWT-AR-SDN-20180213,M-KWT-CD-SDN-20180211,office,supported
+M-LBN-CD-FRA-202406,M-LBN-CD-FRA-20240419,date or repeated report,supported
+M-LBN-AR-SAU-20190624,M-LBN-CD-SAU-20190618,office,supported
+M-MMR-CD-IND-20131210,M-MMR-AR-IND-20131211,office,supported
+M-MNE-AR-BGR-20141120,M-MNE-CD-BGR-20141119,office,supported
+M-MYS-AR-BHR-20170417,M-MYS-CD-BHR-20170414,office,supported
+M-NIC-DM-CUB-20251008,M-NIC-CD-CUB-20251006,office,supported
+M-NIC-AR-TWN-20180312,M-NIC-CD-TWN-20180312,office,supported
+M-NPL-AR-CHN-20130727,M-NPL-AR-CHN-20130719,date or repeated report,supported
+M-NPL-AR-GBR-20261014,M-NPL-AR-GBR-20261007,date or repeated report,supported
+M-NPL-AR-IND-20130920,M-NPL-AR-IND-20130929,date or repeated report,supported
+M-NPL-AR-IND-20180612,M-NPL-AR-IND-20180605,date or repeated report,supported
+M-QAT-CD-OMN-20230504,M-OMN-CD-QAT-20230504,direction,supported
+M-ITA-DM-OMN-20170920,M-OMN-DM-ITA-20170920,direction,supported
+M-PAK-CD-IRN-20171106,M-PAK-AR-IRN-20171105,office,supported
+M-PAK-CD-IRN-20260415,M-PAK-AR-IRN-20260415,office,supported
+M-PAK-CD-IRN-20260522,M-PAK-AR-IRN-20260522,office,supported
+M-PAK-AR-USA-20141122,M-PAK-AR-USA-20141116,date or repeated report,supported
+M-PAK-AR-JOR-20140602,M-PAK-CD-JOR-20140527,office,supported
+M-POL-AR-LTU-20221104,M-POL-CD-LTU-20221103,office,supported
+M-QAT-CD-RWA-20220317,M-QAT-CD-RWA-20220302,date or repeated report,supported
+M-ROU-AR-FRA-20231121,M-ROU-CD-FRA-20231116,office,supported
+M-ROU-CD-GRC-20060623,M-ROU-CD-GRC-20060524,date or repeated report,supported
+M-ROU-CD-USA-20090808,M-ROU-CD-USA-20090803,date or repeated report,supported
+M-RWA-AR-BGD-20240612,M-RWA-CD-BGD-20240612,office,supported
+M-RWA-AR-DZA-20220912,M-RWA-CD-DZA-20220912,office,supported
+M-RWA-AR-DZA-20250422,M-RWA-CD-DZA-20250422,office,supported
+M-RWA-AR-FRA-20220315,M-RWA-CD-FRA-20220315,office,supported
+M-RWA-AR-QAT-20261217,M-RWA-CD-QAT-20261217,office,supported
+M-SAU-AR-IRN-20241111,M-SAU-CD-IRN-20241110,office,supported
+M-SAU-AR-PAK-20210816,M-SAU-CD-PAK-20210818,office,supported
+M-CHN-DM-SAU-20160901,M-SAU-DM-CHN-20160831,direction,supported
+M-NZL-DM-SGP-20180313,M-SGP-DM-NZL-20180313,direction,supported
+M-SOM-AR-EGY-20261201,M-SOM-CD-EGY-20261130,office,supported
+M-SOM-AR-TUR-20260810,M-SOM-CD-TUR-20260810,office,supported
+M-SSD-AR-RWA-20150908,M-SSD-CD-RWA-20150909,office,supported
+M-THA-CD-JPN-201804,M-THA-CD-JPN-20180517,date or repeated report,supported
+M-UGA-AR-RWA-20260727,M-UGA-CD-RWA-20260725,office,supported
+M-USA-CD-ARE-20151223,M-USA-AR-ARE-20151221,office,supported
+M-USA-AR-AFG-20140502,M-USA-CD-AFG-20140501,office,probable
+M-USA-AR-ISR-20130814,M-USA-CD-ISR-20130812,office,supported
+M-USA-AR-ISR-20151018,M-USA-CD-ISR-20151017,office,supported
+M-USA-AR-ISR-20170508,M-USA-CD-ISR-20170508,office,probable
+M-USA-AR-TUR-20161106,M-USA-CD-TUR-20161106,office,supported
+M-USA-DM-PHL-20250322,M-USA-DM-PHL-20250328,date or repeated report,supported
+M-USA-CD-GUY-20251106,M-USA-FS-GUY-20251106,office,supported
+M-JPN-CD-USA-20241007,M-USA-FS-JPN-20241007,direction,supported
+M-USA-CD-QAT-20220302,M-USA-FS-QAT-20220302,office,supported
+M-USA-AF-VNM-20140317,M-USA-FS-VNM-20140317,office,supported
+M-VNM-AR-CHN-201204,M-VNM-CD-CHN-20120416,office,supported
+M-VNM-DM-IND-20130925,M-VNM-CD-IND-20130924,office,supported
+M-VNM-DM-USA-20130620,M-VNM-CD-USA-20130620,office,supported
+M-ZWE-AR-CHN-20171116,M-ZWE-CD-CHN-20171115,office,supported

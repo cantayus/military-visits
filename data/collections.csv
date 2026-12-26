@@ -1,0 +1,53 @@
+collection_id,stage,description,records_coded,years_covered
+C01,country,Country searches,,
+C02,archive,Archive searches,,
+C03,website,Website searches,,
+C04,update,December 2026 update,,
+C05,linkage,Additional reports found during linkage,,
+C06,audit,First audit,,
+C07,round_1,South American defence press digests,318,2001 to 2026
+C08,round_1,RFE/RL Newsline,459,2000 to 2008
+C09,round_1,IDE-JETRO daily chronologies,578,2000 to 2025
+C10,round_1,French public speeches,166,2000 to 2026
+C11,round_1,South Korean press releases,205,2008 to 2026
+C12,round_1,The Express Tribune,69,2010 to 2026
+C13,round_1,Hürriyet Daily News,32,2009 to 2026
+C14,round_1,People's Daily,59,2000 to 2004
+C15,round_1,Voice of America,94,2001 to 2024
+C16,round_1,RFE/RL articles,65,2008 to 2026
+C17,round_1,South African government archive,21,2006 to 2025
+C18,round_1,Jewish Telegraphic Agency archive,23,2000 to 2008
+C19,round_1,The Daily Star,29,2003 to 2007
+C20,round_1,Nautilus daily report,15,January to October 2000
+C21,round_1,Web searches by country,7,2000 to 2012
+C22,round_2,KCNA,41,dates of the records coded: 2000 to 2024
+C23,round_2,The Jerusalem Post,205,dates of the records coded: 2005 to 2021
+C24,round_2,Infodefensa,115,dates of the records coded: 2015 to 2026
+C25,round_2,Nhan Dan,123,dates of the records coded: 2014 to 2026
+C26,round_2,Nepali press,60,dates of the records coded: 2009 to 2026
+C27,round_2,Dutch ministers' diaries,63,dates of the records coded: 2024 to 2026
+C28,round_2,Jordan News,12,dates of the records coded: 2021 to 2026
+C29,round_2,Saudi Gazette,60,dates of the records coded: 2016 to 2026
+C30,round_2,Egypt Today,45,dates of the records coded: 2017 to 2026
+C31,round_2,Swedish and Norwegian armed forces,17,dates of the records coded: 2021 to 2026
+C32,round_2,Diario Libre,10,dates of the records coded: 2020 to 2026
+C33,round_2,Other local press,61,dates of the records coded: 2010 to 2026
+C34,round_3,Comparative Connections,229,dates of the records coded: 2000 to 2024
+C35,round_3,Pioneer Singapore,212,dates of the records coded: 2005 to 2016
+C36,round_3,The Tribune,124,dates of the records coded: 2000 to 2012
+C37,round_3,Radio Prague International,66,dates of the records coded: 2002 to 2026
+C38,round_3,Sarajevo Times,65,dates of the records coded: 2013 to 2026
+C39,round_3,Emirates 24/7,35,dates of the records coded: 2010 to 2025
+C40,round_3,Minivan News,4,dates of the records coded: 2010 to 2013
+C41,round_3,The Baltic Times,37,dates of the records coded: 2004 to 2026
+C42,round_3,"The New Times (Rwanda), headlines",44,dates of the records coded: 2007 to 2026
+C43,round_3,Central Asia-Caucasus Analyst,29,dates of the records coded: 2001 to 2009
+C44,round_3,Dominican press,22,dates of the records coded: 2004 to 2025
+C45,round_3,Yemen Times,5,dates of the records coded: 2000 to 2006
+C46,round_3,Gulf Times,20,dates of the records coded: 2022 to 2026
+C47,round_3,Lenta.ru,19,dates of the records coded: 2000 to 2010
+C48,round_3,A1+ (Armenia),17,dates of the records coded: 2002 to 2012
+C49,round_3,Cyprus Mail,13,dates of the records coded: 2021 to 2026
+C50,round_3,Trend,8,dates of the records coded: 2006 to 2026
+C51,round_3,Modern Ghana,2,dates of the records coded: 2013 to 2021
+C52,round_3,Naharnet,1,dates of the records coded: 2024 to 2024
